@@ -15,13 +15,13 @@ Comment se concluent les achats à distance.
 
 ## Informations documentées
 
-**F1. Un e-commerçant interrogé par Forbes Afrique décrit surtout du « social commerce » et des achats par carte très rares.**
+**F1. Un e-commerçant actif dans plus de dix pays, interrogé par Forbes Afrique, décrit surtout du « social commerce » et des achats par carte très rares, sans viser la Côte d'Ivoire.**
 
 - Nature : Témoignage individuel
 - Origine : E-commerçant cité par Forbes Afrique
 - Période : non précisée
 - Sources : [SRC-CI-013](https://forbesafrique.com/e-commerce-le-retrait-de-jumia-ouvre-t-il-une-nouvelle-frontiere-aux-acteurs-africains/)
-- Vérification : non vérifié à la source
+- Vérification : l'étude se trompait ; affirmation corrigée d'après la source. L'étude rattachait ce propos à la Côte d'Ivoire. Dans l'article, il porte sur l'activité de l'entrepreneur dans plusieurs pays africains, sans pays précisé.
 - Extrait de STU-CI-01 : « « chez nous, on fait plus de social commerce que d'e-commerce : les achats spontanés par carte bancaire restent très rares »
 
 **F2. Une étude sur la confiance rapporte un premier achat en ligne déclenché par l'achat réussi d'un collègue.**

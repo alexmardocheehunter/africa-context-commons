@@ -33,18 +33,18 @@ Projections, faute de recensement depuis 2005.
 - Vérification : chiffres retrouvés dans la source, contexte relu par une IA
 - Extrait de STU-CM-01 : « situe 76,2 % des habitants dans des villes et bourgs fin 2026 (contre 23,8 % en milieu rural) »
 
-**F3. Les enquêtes auprès des ménages donnaient 50,9 % d'urbains en 2018.**
+**F3. L'enquête démographique et de santé de 2018 situe en milieu urbain 55,4 % des femmes et 56,4 % des hommes de 15 à 49 ans.**
 
 - Nature : Statistique officielle
-- Origine : Enquêtes démographiques et ménages
+- Origine : INS et ICF, EDS 2018
 - Période : 2018
-- Sources : aucun lien fourni par l'étude
-- Vérification : non vérifié à la source. Aucune source trouvée pour ce taux.
+- Sources : [SRC-CM-811](https://ins-cameroun.cm/wp-content/uploads/2025/06/Cameroon_DHS_2018_KIR_06Jun2019.pdf)
+- Vérification : l'étude se trompait ; affirmation corrigée d'après la source. L'étude donnait 50,9 % d'urbains en 2018, taux introuvable. L'EDS 2018 donne 55,4 % des femmes et 56,4 % des hommes de 15 à 49 ans enquêtés, et non de toute la population.
 - Extrait de STU-CM-01 : « tandis que les définitions administratives classiques utilisées dans les enquêtes démographiques et ménages donnaient 50,9 % d'urbains en 2018 »
 
 ## Divergences
 
-- **Taux d'urbanisation** (F2, F3) : 76,2 % contre 50,9 % : définition spatiale de l'ONU ou définition administrative, à huit ans d'écart.
+- **Taux d'urbanisation** (F2, F3) : 76,2 % de la population contre 55 à 56 % des 15-49 ans enquêtés : définition spatiale de l'ONU ou définition administrative, populations différentes, à huit ans d'écart.
 
 ## Limites et réserves
 

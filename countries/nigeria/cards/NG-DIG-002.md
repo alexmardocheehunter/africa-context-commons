@@ -24,13 +24,13 @@ Usage déclaré par les connectés et diffusion dans la population.
 - Vérification : chiffres retrouvés dans la source, contexte relu par une IA
 - Extrait de STU-NG-01 : « 88 % des adultes interrogés ont utilisé un chatbot d'IA dans l'année »
 
-**F2. 10,4 % des 15-64 ans utilisent l'IA générative au deuxième trimestre 2026.**
+**F2. Microsoft estime à 10,4 % la part des 15-64 ans utilisant l'IA générative au deuxième trimestre 2026 ; c'est une estimation régionale appliquée au Nigeria.**
 
 - Nature : Résultat d'étude
 - Origine : Microsoft, Global AI Diffusion
 - Période : Deuxième trimestre 2026
-- Sources : aucun lien fourni par l'étude
-- Vérification : non vérifié à la source. Aucune source trouvée pour le deuxième trimestre 2026. La presse, citant Microsoft, donne 10,1 % au premier trimestre 2026.
+- Sources : [SRC-NG-810](https://report-ai.org/indexes/geography-of-ai/ai-use-by-country-2026/)
+- Vérification : chiffres retrouvés dans la source, contexte relu par une IA. Valeur lue dans un relais des données de Microsoft. Faute de télémétrie suffisante, Microsoft impute au Nigeria la même valeur qu'à 11 autres pays d'Afrique de l'Ouest.
 - Extrait de STU-NG-01 : « 10,4 % des 15-64 ans utilisent l'IA générative au T2 2026 »
 
 ## Divergences
@@ -39,4 +39,4 @@ Usage déclaré par les connectés et diffusion dans la population.
 
 ## Limites et réserves
 
-- Selon des analyses secondaires, la valeur de Microsoft serait une moyenne régionale et non une mesure nationale.
+- La valeur de Microsoft est une estimation régionale imputée au Nigeria, pas une mesure nationale.

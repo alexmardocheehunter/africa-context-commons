@@ -15,14 +15,15 @@
       "attribution": "NIBSS",
       "period": "2023 et 2024",
       "source_ids": [
-        "SRC-NG-805"
+        "SRC-NG-805",
+        "SRC-NG-811"
       ],
       "evidence": {
         "study_id": "STU-NG-01",
         "quote": "11,2 milliards de transactions en 2024 pour ₦1,07 quadrillion, contre 9,7 milliards en 2023 (statistiques NIBSS)"
       },
       "source_check": "source_differs",
-      "check_note": "L'étude attribuait ce volume au seul système NIP. L'article cité le donne pour l'ensemble des transactions traitées par NIBSS. Le volume propre au NIP varie selon les relais."
+      "check_note": "L'étude attribuait ce volume au seul système NIP. NIBSS et Nairametrics le donnent pour l'ensemble des transactions traitées par NIBSS. Le volume propre au NIP varie selon les relais."
     },
     {
       "id": "NG-PAY-002.F2",

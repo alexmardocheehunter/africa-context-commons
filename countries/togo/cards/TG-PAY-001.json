@@ -14,13 +14,15 @@
       "evidence_type": "official_statistic",
       "attribution": "ARCEP, relayée par Togo First",
       "period": "Troisième trimestre 2026",
-      "source_ids": [],
+      "source_ids": [
+        "SRC-TG-807"
+      ],
       "evidence": {
         "study_id": "STU-TG-01",
         "quote": "| Part des abonnés | 55,4 % | 44,6 % (41,7 % un an plus tôt) | Togo First, 3e trim. 2026 |"
       },
-      "source_check": "not_checked",
-      "check_note": "Parts non retrouvées pour ce trimestre."
+      "source_check": "figures_found",
+      "check_note": "Togo First, d'après l'observatoire de l'ARCEP publié en décembre 2026. Le document de l'ARCEP n'a pas été lu."
     },
     {
       "id": "TG-PAY-001.F2",

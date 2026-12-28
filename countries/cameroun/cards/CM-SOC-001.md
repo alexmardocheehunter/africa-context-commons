@@ -29,8 +29,8 @@ Résultats de la cinquième enquête auprès des ménages.
 - Nature : Statistique officielle
 - Origine : INS, ECAM 5 ; Banque mondiale
 - Période : 2021-2022
-- Sources : [SRC-CM-804](https://www.alwihdainfo.com/taux-de-pauvrete-par-region-au-cameroun-a145214/)
-- Vérification : non vérifié à la source. 69,2 % dans l'Extrême-Nord est repris par la presse d'après l'ECAM 5. 8,3 % à Douala n'a pas été retrouvé.
+- Sources : [SRC-CM-804](https://www.alwihdainfo.com/taux-de-pauvrete-par-region-au-cameroun-a145214/), [SRC-CM-810](https://camepi.org/wp-content/uploads/2025/12/Un-apercu-de-la-pauvrete-et-des-inegalites-au-Cameroun11.pdf)
+- Vérification : chiffres retrouvés dans la source, contexte relu par une IA. Les deux taux figurent dans une note de CAMEPI fondée sur l'ECAM 5. Le rapport de l'INS lui-même n'a pas pu être ouvert.
 - Extrait de STU-CM-01 : « la pauvreté atteint 69,2 % dans l'Extrême-Nord, 66,8 % dans le Nord-Ouest et 61,1 % dans le Nord, alors qu'elle reste au plus bas dans les deux métropoles (notamment 8,3 % à Douala) »
 
 **F3. 60,2 % de la population a accès à l'électricité, groupes électrogènes compris.**

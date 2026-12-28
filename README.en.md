@@ -12,10 +12,10 @@
 
 How do people pay in Dakar, Lagos or Goma? At what cost, in which language, under which constraints? Digital products and AI systems often answer with generalities, or get it wrong. Africa Context Commons (ACC) collects specific, located and dated facts, each with its source and its limits.
 
-**83 cards · 283 facts · 316 sources · 8 countries · 10 domains**
+**83 cards · 283 facts · 333 sources · 8 countries · 10 domains**
 
 > [!IMPORTANT]
-> **Version 0.1, needs review.** The cards were written with the help of AI. An AI found 245 of the 283 facts in a source, or corrected them from it. **None has been confirmed by a person yet.** Check the source before any important decision. Details in [PROJECT_STATUS.md](PROJECT_STATUS.md) (French).
+> **Version 0.1, needs review.** The cards were written with the help of AI. An AI found 258 of the 283 facts in a source, or corrected them from it. **None has been confirmed by a person yet.** Check the source before any important decision. Details in [PROJECT_STATUS.md](PROJECT_STATUS.md) (French).
 
 The cards and documentation are in French. Field names and codes are in English.
 

@@ -40,17 +40,19 @@
     },
     {
       "id": "CM-POP-001.F3",
-      "statement": "Les enquêtes auprès des ménages donnaient 50,9 % d'urbains en 2018.",
+      "statement": "L'enquête démographique et de santé de 2018 situe en milieu urbain 55,4 % des femmes et 56,4 % des hommes de 15 à 49 ans.",
       "evidence_type": "official_statistic",
-      "attribution": "Enquêtes démographiques et ménages",
+      "attribution": "INS et ICF, EDS 2018",
       "period": "2018",
-      "source_ids": [],
+      "source_ids": [
+        "SRC-CM-811"
+      ],
       "evidence": {
         "study_id": "STU-CM-01",
         "quote": "tandis que les définitions administratives classiques utilisées dans les enquêtes démographiques et ménages donnaient 50,9 % d'urbains en 2018"
       },
-      "source_check": "not_checked",
-      "check_note": "Aucune source trouvée pour ce taux."
+      "source_check": "source_differs",
+      "check_note": "L'étude donnait 50,9 % d'urbains en 2018, taux introuvable. L'EDS 2018 donne 55,4 % des femmes et 56,4 % des hommes de 15 à 49 ans enquêtés, et non de toute la population."
     }
   ],
   "divergences": [
@@ -60,7 +62,7 @@
         "CM-POP-001.F2",
         "CM-POP-001.F3"
       ],
-      "explanation": "76,2 % contre 50,9 % : définition spatiale de l'ONU ou définition administrative, à huit ans d'écart."
+      "explanation": "76,2 % de la population contre 55 à 56 % des 15-49 ans enquêtés : définition spatiale de l'ONU ou définition administrative, populations différentes, à huit ans d'écart."
     }
   ],
   "confidence": "low",

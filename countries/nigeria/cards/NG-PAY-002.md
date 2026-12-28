@@ -20,8 +20,8 @@ Moyens de paiement réellement utilisés et frais des agents.
 - Nature : Statistique officielle
 - Origine : NIBSS
 - Période : 2023 et 2024
-- Sources : [SRC-NG-805](https://nairametrics.com/2025/01/29/e-payment-transactions-in-nigeria-hit-all-time-high-of-n1-07-quadrillion-in-2024)
-- Vérification : l'étude se trompait ; affirmation corrigée d'après la source. L'étude attribuait ce volume au seul système NIP. L'article cité le donne pour l'ensemble des transactions traitées par NIBSS. Le volume propre au NIP varie selon les relais.
+- Sources : [SRC-NG-805](https://nairametrics.com/2025/01/29/e-payment-transactions-in-nigeria-hit-all-time-high-of-n1-07-quadrillion-in-2024), [SRC-NG-811](https://nibss-plc.com.ng/recapitalisation-nibss-digital-infrastructure-to-anchor-banks-new-growth-phase/)
+- Vérification : l'étude se trompait ; affirmation corrigée d'après la source. L'étude attribuait ce volume au seul système NIP. NIBSS et Nairametrics le donnent pour l'ensemble des transactions traitées par NIBSS. Le volume propre au NIP varie selon les relais.
 - Extrait de STU-NG-01 : « 11,2 milliards de transactions en 2024 pour ₦1,07 quadrillion, contre 9,7 milliards en 2023 (statistiques NIBSS) »
 
 **F2. Les espèces représentent 51 % des encaissements des entreprises informelles et les virements 39 %.**

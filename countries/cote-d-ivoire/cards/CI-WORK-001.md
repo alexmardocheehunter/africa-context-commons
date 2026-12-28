@@ -24,13 +24,13 @@ Poids de l'emploi informel, chômage et rôle du réseau personnel dans l'accès
 - Vérification : l'étude se trompait ; affirmation corrigée d'après la source. L'étude donnait 81,5 % pour ce trimestre. Dans le bulletin de l'ANStat, 81,5 % est la moyenne de l'année 2025 ; le premier trimestre 2026 est à 86,5 %.
 - Extrait de STU-CI-01 : « Emploi informel / 81,5 % (T1 2026, lecture à vérifier) ; 82,3 % en 2024 (ENEM, en attente de validation) »
 
-**F2. Une seconde étude retient 82,4 % d'emploi informel et cite l'objectif public de 73,5 % d'ici 2030.**
+**F2. Le gouvernement vise à ramener le taux d'emploi informel de 82,4 % en 2025 à 73,5 % en 2030.**
 
 - Nature : Statistique officielle
-- Origine : Programme national de réduction de l'informalité
-- Période : non précisée
-- Sources : aucun lien fourni par l'étude
-- Vérification : non vérifié à la source. 82,4 % est la valeur du quatrième trimestre 2025 dans le bulletin de l'ANStat (SRC-CI-006). L'objectif de 73,5 % n'a pas été retrouvé.
+- Origine : Programme national de réduction de l'informalité, relayé par Xinhua
+- Période : 2025 ; objectif 2030
+- Sources : [SRC-CI-807](http://french.people.com.cn/Afrique/n3/2026/1125/c96852-20522752.html), [SRC-CI-006](https://www.anstat.ci/assets/publications/files/File_val_indicateur_20261124132632_f8b9bcfe5b960219.pdf)
+- Vérification : l'étude se trompait ; affirmation corrigée d'après la source. L'étude ne datait pas le taux. Le gouvernement parle de 82,4 % en 2025 ; dans le bulletin de l'ANStat, c'est la valeur du quatrième trimestre 2025, la moyenne de l'année étant de 81,5 %.
 - Extrait de STU-CI-02 : « le poids massif de l'informel (82,4 % de l'emploi, que le Programme National de Réduction de l'Informalité ambitionne de ramener à 73,5 % d'ici 2030) »
 
 **F3. Le chômage au sens du BIT est de 3,7 % au premier trimestre 2026.**

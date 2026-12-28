@@ -15,13 +15,13 @@ Taille de l'informel et démarches de création.
 
 ## Informations documentées
 
-**F1. Les unités informelles non agricoles sont passées de 2 290 418 en 2018 à 2 624 349 en 2023.**
+**F1. L'INSD compte 2 290 418 unités informelles en 2018, hors secteur primaire, et 2 624 349 en 2023, secteur primaire compris.**
 
 - Nature : Statistique officielle
 - Origine : INSD, ERI-ESI 2018 et ENB-ESI 2023
 - Période : 2018 et 2023
 - Sources : [SRC-BF-074](https://www.insd.bf/sites/default/files/2022-09/Burkina_ERI-ESI_RapportFinal.pdf), [SRC-BF-075](https://www.insd.bf/sites/default/files/2024-03/Note_Synth%C3%A9tique_emploi_secteurInformel.pdf)
-- Vérification : non vérifié à la source. Les deux nombres figurent dans les rapports de l'INSD, mais celui de 2023 ne précise pas que les unités agricoles sont exclues. L'évolution n'est donc pas établie.
+- Vérification : l'étude se trompait ; affirmation corrigée d'après la source. L'étude présentait les deux nombres comme non agricoles. Le tableau 4 de la note de 2023 inclut 204 017 unités du secteur primaire ; sans elles, le total est de 2 420 332. Les deux totaux bruts ne se comparent pas.
 - Extrait de STU-BF-01 : « 2 290 418 UPI non agricoles en 2018 et 2 624 349 en 2023. Le revenu mensuel moyen d'une UPI était estimé à 61 091 FCFA en 2018. »
 
 **F2. 48 % des unités informelles non agricoles relèvent du commerce.**
@@ -46,3 +46,4 @@ Taille de l'informel et démarches de création.
 
 - Le revenu moyen date de 2018.
 - Aucune enquête récente sur la comptabilité ou le recrutement.
+- Les totaux de 2018 et de 2023 n'ont pas le même périmètre : ne pas en tirer un taux de croissance.

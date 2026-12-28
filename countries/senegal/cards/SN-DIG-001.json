@@ -58,16 +58,20 @@
     },
     {
       "id": "SN-DIG-001.F4",
-      "statement": "Aucune donnée représentative n'existe sur l'usage de l'IA générative en 2025-2026.",
-      "evidence_type": "unknown",
-      "attribution": "Constat de l'étude",
-      "period": "2025-2026",
-      "source_ids": [],
+      "statement": "Microsoft estime à 12,9 % au second semestre 2025, puis à 13,9 % au premier trimestre 2026, la part des 15-64 ans utilisant l'IA générative ; aucune enquête représentative n'a été trouvée.",
+      "evidence_type": "study_result",
+      "attribution": "Microsoft, relayé par Agence Ecofin et Osiris",
+      "period": "Second semestre 2025 et premier trimestre 2026",
+      "source_ids": [
+        "SRC-SN-807",
+        "SRC-SN-808"
+      ],
       "evidence": {
         "study_id": "STU-SN-01",
         "quote": "Aucune donnée représentative sur l'usage de l'IA générative en 2025-2026 [Inconnu]."
       },
-      "source_check": "not_checked"
+      "source_check": "source_differs",
+      "check_note": "L'étude concluait à l'absence de donnée. Il existe des estimations de Microsoft, 12,9 % puis 13,9 % des 15-64 ans, tirées de sa télémétrie et non d'une enquête."
     }
   ],
   "divergences": [],

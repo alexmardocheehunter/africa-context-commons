@@ -20,8 +20,8 @@ Mixx by Yas et Flooz : abonnés, valeur et frais.
 - Nature : Statistique officielle
 - Origine : ARCEP, relayée par Togo First
 - Période : Troisième trimestre 2026
-- Sources : aucun lien fourni par l'étude
-- Vérification : non vérifié à la source. Parts non retrouvées pour ce trimestre.
+- Sources : [SRC-TG-807](https://www.togofirst.com/fr/telecoms/1412-20962-mobile-money-au-togo-les-transactions-depassent-2100-milliards-fcfa-malgre-le-recul-des-operations)
+- Vérification : chiffres retrouvés dans la source, contexte relu par une IA. Togo First, d'après l'observatoire de l'ARCEP publié en décembre 2026. Le document de l'ARCEP n'a pas été lu.
 - Extrait de STU-TG-01 : « Part des abonnés / 55,4 % / 44,6 % (41,7 % un an plus tôt) / Togo First, 3e trim. 2026 »
 
 **F2. Mixx by Yas représente 66,4 % de la valeur des transactions.**

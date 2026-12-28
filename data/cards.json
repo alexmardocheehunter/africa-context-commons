@@ -453,14 +453,15 @@
     "period": "2017-2018 et 2021-2022",
     "source_ids": [
      "SRC-BJ-016",
-     "SRC-BJ-017"
+     "SRC-BJ-017",
+     "SRC-BJ-803"
     ],
     "evidence": {
      "study_id": "STU-BJ-01",
      "quote": "Taille moyenne du ménage : 5,2 personnes (EDSB-V, 2017-18) ; 4,8 personnes (MICS, 2021-22)."
     },
-    "source_check": "not_checked",
-    "check_note": "4,8 personnes est confirmé par le rapport MICS (SRC-BJ-017). 5,2 personnes (EDSB-V) n'a pas été retrouvé."
+    "source_check": "figures_found",
+    "check_note": "5,2 personnes figure dans la synthèse de l'EDSB-V et 4,8 dans le rapport MICS. Deux enquêtes différentes : l'écart n'est pas une tendance mesurée."
    },
    {
     "id": "BJ-POP-001.F4",
@@ -1287,7 +1288,7 @@
   "facts": [
    {
     "id": "BF-SME-001.F1",
-    "statement": "Les unités informelles non agricoles sont passées de 2 290 418 en 2018 à 2 624 349 en 2023.",
+    "statement": "L'INSD compte 2 290 418 unités informelles en 2018, hors secteur primaire, et 2 624 349 en 2023, secteur primaire compris.",
     "evidence_type": "official_statistic",
     "attribution": "INSD, ERI-ESI 2018 et ENB-ESI 2023",
     "period": "2018 et 2023",
@@ -1299,8 +1300,8 @@
      "study_id": "STU-BF-01",
      "quote": "2 290 418 UPI non agricoles en 2018 et 2 624 349 en 2023. Le revenu mensuel moyen d'une UPI était estimé à 61 091 FCFA en 2018."
     },
-    "source_check": "not_checked",
-    "check_note": "Les deux nombres figurent dans les rapports de l'INSD, mais celui de 2023 ne précise pas que les unités agricoles sont exclues. L'évolution n'est donc pas établie."
+    "source_check": "source_differs",
+    "check_note": "L'étude présentait les deux nombres comme non agricoles. Le tableau 4 de la note de 2023 inclut 204 017 unités du secteur primaire ; sans elles, le total est de 2 420 332. Les deux totaux bruts ne se comparent pas."
    },
    {
     "id": "BF-SME-001.F2",
@@ -1338,7 +1339,8 @@
   "confidence": "medium",
   "limitations": [
    "Le revenu moyen date de 2018.",
-   "Aucune enquête récente sur la comptabilité ou le recrutement."
+   "Aucune enquête récente sur la comptabilité ou le recrutement.",
+   "Les totaux de 2018 et de 2023 n'ont pas le même périmètre : ne pas en tirer un taux de croissance."
   ],
   "last_reviewed": "2026-12-28"
  },
@@ -1430,14 +1432,15 @@
      "SRC-BF-122",
      "SRC-BF-123",
      "SRC-BF-124",
-     "SRC-BF-125"
+     "SRC-BF-125",
+     "SRC-BF-802"
     ],
     "evidence": {
      "study_id": "STU-BF-01",
      "quote": "13 432 plaintes à la BCLCC de 2020 à 2024 (2 000 à 3 000 par an), pour plus de 5 milliards FCFA de préjudice."
     },
     "source_check": "not_checked",
-    "check_note": "Ni le nombre de plaintes ni le préjudice n'ont été retrouvés dans les pages citées. La presse rapporte des montants plus élevés pour des périodes voisines."
+    "check_note": "Une relecture par IA rapporte ces deux chiffres dans l'article de l'AIB (SRC-BF-124), mais la page n'a pas pu être rouverte. En octobre 2025, le commandant de la BCLCC a cité plus de 6,7 milliards FCFA pour la même période (SRC-BF-802)."
    },
    {
     "id": "BF-TRUST-001.F2",
@@ -1708,17 +1711,19 @@
    },
    {
     "id": "CM-POP-001.F3",
-    "statement": "Les enquêtes auprès des ménages donnaient 50,9 % d'urbains en 2018.",
+    "statement": "L'enquête démographique et de santé de 2018 situe en milieu urbain 55,4 % des femmes et 56,4 % des hommes de 15 à 49 ans.",
     "evidence_type": "official_statistic",
-    "attribution": "Enquêtes démographiques et ménages",
+    "attribution": "INS et ICF, EDS 2018",
     "period": "2018",
-    "source_ids": [],
+    "source_ids": [
+     "SRC-CM-811"
+    ],
     "evidence": {
      "study_id": "STU-CM-01",
      "quote": "tandis que les définitions administratives classiques utilisées dans les enquêtes démographiques et ménages donnaient 50,9 % d'urbains en 2018"
     },
-    "source_check": "not_checked",
-    "check_note": "Aucune source trouvée pour ce taux."
+    "source_check": "source_differs",
+    "check_note": "L'étude donnait 50,9 % d'urbains en 2018, taux introuvable. L'EDS 2018 donne 55,4 % des femmes et 56,4 % des hommes de 15 à 49 ans enquêtés, et non de toute la population."
    }
   ],
   "divergences": [
@@ -1728,7 +1733,7 @@
      "CM-POP-001.F2",
      "CM-POP-001.F3"
     ],
-    "explanation": "76,2 % contre 50,9 % : définition spatiale de l'ONU ou définition administrative, à huit ans d'écart."
+    "explanation": "76,2 % de la population contre 55 à 56 % des 15-49 ans enquêtés : définition spatiale de l'ONU ou définition administrative, populations différentes, à huit ans d'écart."
    }
   ],
   "confidence": "low",
@@ -1770,14 +1775,15 @@
     "attribution": "INS, ECAM 5 ; Banque mondiale",
     "period": "2021-2022",
     "source_ids": [
-     "SRC-CM-804"
+     "SRC-CM-804",
+     "SRC-CM-810"
     ],
     "evidence": {
      "study_id": "STU-CM-01",
      "quote": "la pauvreté atteint 69,2 % dans l'Extrême-Nord, 66,8 % dans le Nord-Ouest et 61,1 % dans le Nord, alors qu'elle reste au plus bas dans les deux métropoles (notamment 8,3 % à Douala)"
     },
-    "source_check": "not_checked",
-    "check_note": "69,2 % dans l'Extrême-Nord est repris par la presse d'après l'ECAM 5. 8,3 % à Douala n'a pas été retrouvé."
+    "source_check": "figures_found",
+    "check_note": "Les deux taux figurent dans une note de CAMEPI fondée sur l'ECAM 5. Le rapport de l'INS lui-même n'a pas pu être ouvert."
    },
    {
     "id": "CM-SOC-001.F3",
@@ -1882,7 +1888,7 @@
   "facts": [
    {
     "id": "CI-CONS-001.F1",
-    "statement": "Un e-commerçant interrogé par Forbes Afrique décrit surtout du « social commerce » et des achats par carte très rares.",
+    "statement": "Un e-commerçant actif dans plus de dix pays, interrogé par Forbes Afrique, décrit surtout du « social commerce » et des achats par carte très rares, sans viser la Côte d'Ivoire.",
     "evidence_type": "individual_testimony",
     "attribution": "E-commerçant cité par Forbes Afrique",
     "period": null,
@@ -1893,7 +1899,8 @@
      "study_id": "STU-CI-01",
      "quote": "« chez nous, on fait plus de social commerce que d'e-commerce : les achats spontanés par carte bancaire restent très rares"
     },
-    "source_check": "not_checked"
+    "source_check": "source_differs",
+    "check_note": "L'étude rattachait ce propos à la Côte d'Ivoire. Dans l'article, il porte sur l'activité de l'entrepreneur dans plusieurs pays africains, sans pays précisé."
    },
    {
     "id": "CI-CONS-001.F2",
@@ -2262,19 +2269,20 @@
    },
    {
     "id": "CI-PAY-001.F4",
-    "statement": "Une étude rapporte un taux d'utilisation du mobile money de 86,89 % de la population adulte.",
+    "statement": "Le taux d'utilisation de la monnaie électronique calculé par la BCEAO est de 86,9 % en 2025.",
     "evidence_type": "official_statistic",
-    "attribution": "BCEAO, rapport 2025, relayé par la presse",
+    "attribution": "BCEAO, tableau de bord 2025",
     "period": "2025",
     "source_ids": [
-     "SRC-CI-905"
+     "SRC-CI-905",
+     "SRC-CI-806"
     ],
     "evidence": {
      "study_id": "STU-CI-02",
      "quote": "Le taux d'utilisation du Mobile Money y atteint 86,89 % de la population adulte, pour 28,63 millions d'abonnements recensés par l'ARTCI"
     },
-    "source_check": "not_checked",
-    "check_note": "Source inaccessible. Le rapport 2025 de la BCEAO donne pour la Côte d'Ivoire un taux global d'utilisation des services financiers de 88,7 % en 2025 et 86,7 % en 2024 ; 86,89 % n'y a pas été trouvé."
+    "source_check": "figures_found",
+    "check_note": "Le tableau de bord 2025 de la BCEAO donne 86,9 % pour la Côte d'Ivoire ; les 86,89 % de l'étude en sont la valeur non arrondie. Le document ne précise pas si une personne ayant plusieurs comptes est comptée une seule fois."
    },
    {
     "id": "CI-PAY-001.F5",
@@ -2299,7 +2307,7 @@
      "CI-PAY-001.F3",
      "CI-PAY-001.F4"
     ],
-    "explanation": "53,4 % (enquête auprès de personnes, 2024) contre 86,89 % (indicateur BCEAO d'utilisation, 2025). La définition et l'année diffèrent ; ne pas faire de moyenne."
+    "explanation": "53,4 % (enquête auprès de personnes, 2024) contre 86,9 % (indicateur BCEAO d'utilisation, 2025). La définition et l'année diffèrent ; ne pas faire de moyenne."
    }
   ],
   "confidence": "medium",
@@ -2383,17 +2391,19 @@
    },
    {
     "id": "CI-PAY-002.F5",
-    "statement": "Un analyste local crédite Wave d'environ 70 % du marché en octobre 2026.",
+    "statement": "Le directeur général de Wave a aussi revendiqué plus de 70 % du marché des paiements mobile money.",
     "evidence_type": "documented_observation",
-    "attribution": "Analyste local, non nommé",
-    "period": "Octobre 2026",
-    "source_ids": [],
+    "attribution": "Directeur général de Wave, cité par Startup Medias",
+    "period": "Un 6 mars, année non établie",
+    "source_ids": [
+     "SRC-CI-808"
+    ],
     "evidence": {
      "study_id": "STU-CI-02",
      "quote": "Porté par Wave (crédité d'environ 70 % du marché par un analyste local en octobre 2026)"
     },
-    "source_check": "not_checked",
-    "check_note": "Cet analyste n'a pas été retrouvé. L'étude rapporte par ailleurs que Wave revendiquait lui-même plus de 70 % en mars 2026."
+    "source_check": "source_differs",
+    "check_note": "L'étude attribuait ce taux à un analyste local en octobre 2026, introuvable. La source l'attribue au directeur général de Wave, un « mercredi 06 mars » ; cette date correspond à 2024, mais la page affiche avril 2026."
    }
   ],
   "divergences": [
@@ -2904,17 +2914,20 @@
    },
    {
     "id": "CI-WORK-001.F2",
-    "statement": "Une seconde étude retient 82,4 % d'emploi informel et cite l'objectif public de 73,5 % d'ici 2030.",
+    "statement": "Le gouvernement vise à ramener le taux d'emploi informel de 82,4 % en 2025 à 73,5 % en 2030.",
     "evidence_type": "official_statistic",
-    "attribution": "Programme national de réduction de l'informalité",
-    "period": null,
-    "source_ids": [],
+    "attribution": "Programme national de réduction de l'informalité, relayé par Xinhua",
+    "period": "2025 ; objectif 2030",
+    "source_ids": [
+     "SRC-CI-807",
+     "SRC-CI-006"
+    ],
     "evidence": {
      "study_id": "STU-CI-02",
      "quote": "le poids massif de l'informel (82,4 % de l'emploi, que le Programme National de Réduction de l'Informalité ambitionne de ramener à 73,5 % d'ici 2030)"
     },
-    "source_check": "not_checked",
-    "check_note": "82,4 % est la valeur du quatrième trimestre 2025 dans le bulletin de l'ANStat (SRC-CI-006). L'objectif de 73,5 % n'a pas été retrouvé."
+    "source_check": "source_differs",
+    "check_note": "L'étude ne datait pas le taux. Le gouvernement parle de 82,4 % en 2025 ; dans le bulletin de l'ANStat, c'est la valeur du quatrième trimestre 2025, la moyenne de l'année étant de 81,5 %."
    },
    {
     "id": "CI-WORK-001.F3",
@@ -3178,17 +3191,19 @@
    },
    {
     "id": "NG-DIG-002.F2",
-    "statement": "10,4 % des 15-64 ans utilisent l'IA générative au deuxième trimestre 2026.",
+    "statement": "Microsoft estime à 10,4 % la part des 15-64 ans utilisant l'IA générative au deuxième trimestre 2026 ; c'est une estimation régionale appliquée au Nigeria.",
     "evidence_type": "study_result",
     "attribution": "Microsoft, Global AI Diffusion",
     "period": "Deuxième trimestre 2026",
-    "source_ids": [],
+    "source_ids": [
+     "SRC-NG-810"
+    ],
     "evidence": {
      "study_id": "STU-NG-01",
      "quote": "10,4 % des 15-64 ans utilisent l'IA générative au T2 2026"
     },
-    "source_check": "not_checked",
-    "check_note": "Aucune source trouvée pour le deuxième trimestre 2026. La presse, citant Microsoft, donne 10,1 % au premier trimestre 2026."
+    "source_check": "figures_found",
+    "check_note": "Valeur lue dans un relais des données de Microsoft. Faute de télémétrie suffisante, Microsoft impute au Nigeria la même valeur qu'à 11 autres pays d'Afrique de l'Ouest."
    }
   ],
   "divergences": [
@@ -3203,7 +3218,7 @@
   ],
   "confidence": "low",
   "limitations": [
-   "Selon des analyses secondaires, la valeur de Microsoft serait une moyenne régionale et non une mesure nationale."
+   "La valeur de Microsoft est une estimation régionale imputée au Nigeria, pas une mesure nationale."
   ],
   "last_reviewed": "2026-12-28"
  },
@@ -3509,14 +3524,15 @@
     "attribution": "NIBSS",
     "period": "2023 et 2024",
     "source_ids": [
-     "SRC-NG-805"
+     "SRC-NG-805",
+     "SRC-NG-811"
     ],
     "evidence": {
      "study_id": "STU-NG-01",
      "quote": "11,2 milliards de transactions en 2024 pour ₦1,07 quadrillion, contre 9,7 milliards en 2023 (statistiques NIBSS)"
     },
     "source_check": "source_differs",
-    "check_note": "L'étude attribuait ce volume au seul système NIP. L'article cité le donne pour l'ensemble des transactions traitées par NIBSS. Le volume propre au NIP varie selon les relais."
+    "check_note": "L'étude attribuait ce volume au seul système NIP. NIBSS et Nairametrics le donnent pour l'ensemble des transactions traitées par NIBSS. Le volume propre au NIP varie selon les relais."
    },
    {
     "id": "NG-PAY-002.F2",
@@ -3881,19 +3897,21 @@
   "facts": [
    {
     "id": "NG-SOC-001.F1",
-    "statement": "La pauvreté est passée de 40 % en 2018-2019 à 56 % en 2023, puis à 63 % en 2025.",
+    "statement": "La pauvreté est passée de 40 % en 2018-2019 à 56 % en 2023, 61 % en 2024, puis 63 % en 2025.",
     "evidence_type": "study_result",
-    "attribution": "Banque mondiale, Nigeria Development Update d'avril 2026",
+    "attribution": "NBS pour 2018-2019 ; Banque mondiale, Nigeria Development Update d'avril 2026, ensuite",
     "period": "2018-2019 à 2025",
     "source_ids": [
-     "SRC-NG-002"
+     "SRC-NG-002",
+     "SRC-NG-808",
+     "SRC-NG-809"
     ],
     "evidence": {
      "study_id": "STU-NG-01",
      "quote": "la pauvreté est passée de 40 % (2018/19) à 56 % (2023), 61 % (2024) puis 63 % (2025), soit environ 140 millions de personnes"
     },
-    "source_check": "not_checked",
-    "check_note": "Retrouvé en partie : 56 % en 2023 et 63 % en 2025 dans la presse citant la Banque mondiale. Le taux de 40 % en 2018-2019 n'a pas été retrouvé."
+    "source_check": "figures_found",
+    "check_note": "La NBS donne 40,1 % pour 2018-2019, hors État de Borno. Les taux de 2023 à 2025 viennent de la presse citant la Banque mondiale : ce sont des estimations, pas une enquête."
    },
    {
     "id": "NG-SOC-001.F2",
@@ -4588,13 +4606,15 @@
     "evidence_type": "official_statistic",
     "attribution": "Banque centrale du Congo",
     "period": "25 décembre 2026",
-    "source_ids": [],
+    "source_ids": [
+     "SRC-CD-802"
+    ],
     "evidence": {
      "study_id": "STU-CD-01",
      "quote": "Le cours officiel de la BCC est de 2 269,5 CDF pour 1 USD au 25/12/2026"
     },
-    "source_check": "not_checked",
-    "check_note": "Le site de la Banque centrale n'affiche que le cours du jour ; celui du 25 décembre n'a pas été retrouvé."
+    "source_check": "figures_found",
+    "check_note": "L'historique chargé par la page de la Banque centrale donne un cours moyen de 2 269,5 au 25 décembre 2026."
    }
   ],
   "divergences": [],
@@ -4926,16 +4946,20 @@
    },
    {
     "id": "SN-DIG-001.F4",
-    "statement": "Aucune donnée représentative n'existe sur l'usage de l'IA générative en 2025-2026.",
-    "evidence_type": "unknown",
-    "attribution": "Constat de l'étude",
-    "period": "2025-2026",
-    "source_ids": [],
+    "statement": "Microsoft estime à 12,9 % au second semestre 2025, puis à 13,9 % au premier trimestre 2026, la part des 15-64 ans utilisant l'IA générative ; aucune enquête représentative n'a été trouvée.",
+    "evidence_type": "study_result",
+    "attribution": "Microsoft, relayé par Agence Ecofin et Osiris",
+    "period": "Second semestre 2025 et premier trimestre 2026",
+    "source_ids": [
+     "SRC-SN-807",
+     "SRC-SN-808"
+    ],
     "evidence": {
      "study_id": "STU-SN-01",
      "quote": "Aucune donnée représentative sur l'usage de l'IA générative en 2025-2026 [Inconnu]."
     },
-    "source_check": "not_checked"
+    "source_check": "source_differs",
+    "check_note": "L'étude concluait à l'absence de donnée. Il existe des estimations de Microsoft, 12,9 % puis 13,9 % des 15-64 ans, tirées de sa télémétrie et non d'une enquête."
    }
   ],
   "divergences": [],
@@ -5886,13 +5910,15 @@
     "evidence_type": "official_statistic",
     "attribution": "ARCEP, relayée par Togo First",
     "period": "Troisième trimestre 2026",
-    "source_ids": [],
+    "source_ids": [
+     "SRC-TG-807"
+    ],
     "evidence": {
      "study_id": "STU-TG-01",
      "quote": "| Part des abonnés | 55,4 % | 44,6 % (41,7 % un an plus tôt) | Togo First, 3e trim. 2026 |"
     },
-    "source_check": "not_checked",
-    "check_note": "Parts non retrouvées pour ce trimestre."
+    "source_check": "figures_found",
+    "check_note": "Togo First, d'après l'observatoire de l'ARCEP publié en décembre 2026. Le document de l'ARCEP n'a pas été lu."
    },
    {
     "id": "TG-PAY-001.F2",
@@ -6131,10 +6157,12 @@
     "statement": "Au centre de formalités, créer une entreprise individuelle coûte 25 400 FCFA et créer une société 28 250 FCFA, pour les nationaux et les ressortissants de la CEDEAO.",
     "evidence_type": "documented_observation",
     "attribution": "Presse citant le CFE",
-    "period": "2025",
+    "period": "Depuis le 30 septembre 2019, tarifs toujours publiés en octobre 2026",
     "source_ids": [
      "SRC-TG-035",
-     "SRC-TG-063"
+     "SRC-TG-063",
+     "SRC-TG-808",
+     "SRC-TG-809"
     ],
     "evidence": {
      "study_id": "STU-TG-01",

@@ -10,7 +10,7 @@
   "facts": [
     {
       "id": "CI-CONS-001.F1",
-      "statement": "Un e-commerçant interrogé par Forbes Afrique décrit surtout du « social commerce » et des achats par carte très rares.",
+      "statement": "Un e-commerçant actif dans plus de dix pays, interrogé par Forbes Afrique, décrit surtout du « social commerce » et des achats par carte très rares, sans viser la Côte d'Ivoire.",
       "evidence_type": "individual_testimony",
       "attribution": "E-commerçant cité par Forbes Afrique",
       "period": null,
@@ -21,7 +21,8 @@
         "study_id": "STU-CI-01",
         "quote": "« chez nous, on fait plus de social commerce que d'e-commerce : les achats spontanés par carte bancaire restent très rares"
       },
-      "source_check": "not_checked"
+      "source_check": "source_differs",
+      "check_note": "L'étude rattachait ce propos à la Côte d'Ivoire. Dans l'article, il porte sur l'activité de l'entrepreneur dans plusieurs pays africains, sans pays précisé."
     },
     {
       "id": "CI-CONS-001.F2",

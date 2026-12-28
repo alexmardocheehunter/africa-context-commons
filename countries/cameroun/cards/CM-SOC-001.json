@@ -30,14 +30,15 @@
       "attribution": "INS, ECAM 5 ; Banque mondiale",
       "period": "2021-2022",
       "source_ids": [
-        "SRC-CM-804"
+        "SRC-CM-804",
+        "SRC-CM-810"
       ],
       "evidence": {
         "study_id": "STU-CM-01",
         "quote": "la pauvreté atteint 69,2 % dans l'Extrême-Nord, 66,8 % dans le Nord-Ouest et 61,1 % dans le Nord, alors qu'elle reste au plus bas dans les deux métropoles (notamment 8,3 % à Douala)"
       },
-      "source_check": "not_checked",
-      "check_note": "69,2 % dans l'Extrême-Nord est repris par la presse d'après l'ECAM 5. 8,3 % à Douala n'a pas été retrouvé."
+      "source_check": "figures_found",
+      "check_note": "Les deux taux figurent dans une note de CAMEPI fondée sur l'ECAM 5. Le rapport de l'INS lui-même n'a pas pu être ouvert."
     },
     {
       "id": "CM-SOC-001.F3",

@@ -42,13 +42,13 @@ Mesures concurrentes de l'accès aux services financiers.
 - Vérification : chiffres retrouvés dans la source, contexte relu par une IA. Le tableau de la Banque mondiale donne 53,4 %. Le chiffre de 60,5 % vient d'un site tiers qui cite la même enquête.
 - Extrait de STU-CI-01 : « Adultes avec compte mobile money / 53,4 % (2024) ; d'autres lectures citent 60,5 % / Global Findex 2025 »
 
-**F4. Une étude rapporte un taux d'utilisation du mobile money de 86,89 % de la population adulte.**
+**F4. Le taux d'utilisation de la monnaie électronique calculé par la BCEAO est de 86,9 % en 2025.**
 
 - Nature : Statistique officielle
-- Origine : BCEAO, rapport 2025, relayé par la presse
+- Origine : BCEAO, tableau de bord 2025
 - Période : 2025
-- Sources : [SRC-CI-905](https://www.linfodrome.com/economie/129108-reclamations-clients-les-banques-ivoiriennes-obligees-de-repondre-sous-un-mois-des-janvier-2027)
-- Vérification : non vérifié à la source. Source inaccessible. Le rapport 2025 de la BCEAO donne pour la Côte d'Ivoire un taux global d'utilisation des services financiers de 88,7 % en 2025 et 86,7 % en 2024 ; 86,89 % n'y a pas été trouvé.
+- Sources : [SRC-CI-905](https://www.linfodrome.com/economie/129108-reclamations-clients-les-banques-ivoiriennes-obligees-de-repondre-sous-un-mois-des-janvier-2027), [SRC-CI-806](https://www.bceao.int/sites/default/files/2026-10/Tableau%20de%20bord%20de%20l'inclusion%20financi%C3%A8re%20dans%20l'UEMOA-2025.pdf)
+- Vérification : chiffres retrouvés dans la source, contexte relu par une IA. Le tableau de bord 2025 de la BCEAO donne 86,9 % pour la Côte d'Ivoire ; les 86,89 % de l'étude en sont la valeur non arrondie. Le document ne précise pas si une personne ayant plusieurs comptes est comptée une seule fois.
 - Extrait de STU-CI-02 : « Le taux d'utilisation du Mobile Money y atteint 86,89 % de la population adulte, pour 28,63 millions d'abonnements recensés par l'ARTCI »
 
 **F5. 54 % des femmes ont un compte en 2024, contre 37 % en 2021.**
@@ -62,7 +62,7 @@ Mesures concurrentes de l'accès aux services financiers.
 
 ## Divergences
 
-- **Part des adultes utilisant le mobile money** (F3, F4) : 53,4 % (enquête auprès de personnes, 2024) contre 86,89 % (indicateur BCEAO d'utilisation, 2025). La définition et l'année diffèrent ; ne pas faire de moyenne.
+- **Part des adultes utilisant le mobile money** (F3, F4) : 53,4 % (enquête auprès de personnes, 2024) contre 86,9 % (indicateur BCEAO d'utilisation, 2025). La définition et l'année diffèrent ; ne pas faire de moyenne.
 
 ## Limites et réserves
 

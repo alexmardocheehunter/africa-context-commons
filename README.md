@@ -12,10 +12,10 @@ Français · [English](README.en.md)
 
 Comment paie-t-on à Dakar, à Lagos ou à Goma ? Avec quels frais, dans quelle langue, avec quelles contraintes ? Les produits numériques et les systèmes d'IA répondent souvent par des idées générales, ou fausses. Africa Context Commons (ACC) rassemble des faits précis, situés et datés, chacun avec sa source et ses limites.
 
-**83 fiches · 283 affirmations · 316 sources · 8 pays · 10 domaines**
+**83 fiches · 283 affirmations · 333 sources · 8 pays · 10 domaines**
 
 > [!IMPORTANT]
-> **Version 0.1, à relire.** Les fiches ont été rédigées avec l'aide d'IA. Une IA a retrouvé dans une source, ou corrigé d'après elle, 245 affirmations sur 283. **Aucune n'a encore été confirmée par une personne.** Vérifiez la source avant toute décision importante. Détail dans [PROJECT_STATUS.md](PROJECT_STATUS.md).
+> **Version 0.1, à relire.** Les fiches ont été rédigées avec l'aide d'IA. Une IA a retrouvé dans une source, ou corrigé d'après elle, 258 affirmations sur 283. **Aucune n'a encore été confirmée par une personne.** Vérifiez la source avant toute décision importante. Détail dans [PROJECT_STATUS.md](PROJECT_STATUS.md).
 
 ## À quoi ressemble une affirmation
 

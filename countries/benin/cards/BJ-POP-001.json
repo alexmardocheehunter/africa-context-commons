@@ -46,14 +46,15 @@
       "period": "2017-2018 et 2021-2022",
       "source_ids": [
         "SRC-BJ-016",
-        "SRC-BJ-017"
+        "SRC-BJ-017",
+        "SRC-BJ-803"
       ],
       "evidence": {
         "study_id": "STU-BJ-01",
         "quote": "Taille moyenne du ménage : 5,2 personnes (EDSB-V, 2017-18) ; 4,8 personnes (MICS, 2021-22)."
       },
-      "source_check": "not_checked",
-      "check_note": "4,8 personnes est confirmé par le rapport MICS (SRC-BJ-017). 5,2 personnes (EDSB-V) n'a pas été retrouvé."
+      "source_check": "figures_found",
+      "check_note": "5,2 personnes figure dans la synthèse de l'EDSB-V et 4,8 dans le rapport MICS. Deux enquêtes différentes : l'écart n'est pas une tendance mesurée."
     },
     {
       "id": "BJ-POP-001.F4",
