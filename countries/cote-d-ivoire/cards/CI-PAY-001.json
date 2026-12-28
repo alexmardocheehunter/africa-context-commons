@@ -60,19 +60,20 @@
     },
     {
       "id": "CI-PAY-001.F4",
-      "statement": "Une étude rapporte un taux d'utilisation du mobile money de 86,89 % de la population adulte.",
+      "statement": "Le taux d'utilisation de la monnaie électronique calculé par la BCEAO est de 86,9 % en 2025.",
       "evidence_type": "official_statistic",
-      "attribution": "BCEAO, rapport 2025, relayé par la presse",
+      "attribution": "BCEAO, tableau de bord 2025",
       "period": "2025",
       "source_ids": [
-        "SRC-CI-905"
+        "SRC-CI-905",
+        "SRC-CI-806"
       ],
       "evidence": {
         "study_id": "STU-CI-02",
         "quote": "Le taux d'utilisation du Mobile Money y atteint 86,89 % de la population adulte, pour 28,63 millions d'abonnements recensés par l'ARTCI"
       },
-      "source_check": "not_checked",
-      "check_note": "Source inaccessible. Le rapport 2025 de la BCEAO donne pour la Côte d'Ivoire un taux global d'utilisation des services financiers de 88,7 % en 2025 et 86,7 % en 2024 ; 86,89 % n'y a pas été trouvé."
+      "source_check": "figures_found",
+      "check_note": "Le tableau de bord 2025 de la BCEAO donne 86,9 % pour la Côte d'Ivoire ; les 86,89 % de l'étude en sont la valeur non arrondie. Le document ne précise pas si une personne ayant plusieurs comptes est comptée une seule fois."
     },
     {
       "id": "CI-PAY-001.F5",
@@ -97,7 +98,7 @@
         "CI-PAY-001.F3",
         "CI-PAY-001.F4"
       ],
-      "explanation": "53,4 % (enquête auprès de personnes, 2024) contre 86,89 % (indicateur BCEAO d'utilisation, 2025). La définition et l'année diffèrent ; ne pas faire de moyenne."
+      "explanation": "53,4 % (enquête auprès de personnes, 2024) contre 86,9 % (indicateur BCEAO d'utilisation, 2025). La définition et l'année diffèrent ; ne pas faire de moyenne."
     }
   ],
   "confidence": "medium",

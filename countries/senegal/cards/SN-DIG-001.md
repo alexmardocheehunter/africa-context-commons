@@ -42,13 +42,13 @@ Smartphones, Internet à domicile et freins déclarés.
 - Vérification : chiffres retrouvés dans la source, contexte relu par une IA
 - Extrait de STU-SN-01 : « Freins / coût de l'abonnement 65,6 %, infrastructure 27,4 % / ENTICS 2024 »
 
-**F4. Aucune donnée représentative n'existe sur l'usage de l'IA générative en 2025-2026.**
+**F4. Microsoft estime à 12,9 % au second semestre 2025, puis à 13,9 % au premier trimestre 2026, la part des 15-64 ans utilisant l'IA générative ; aucune enquête représentative n'a été trouvée.**
 
-- Nature : Information inconnue
-- Origine : Constat de l'étude
-- Période : 2025-2026
-- Sources : aucun lien fourni par l'étude
-- Vérification : non vérifié à la source
+- Nature : Résultat d'étude
+- Origine : Microsoft, relayé par Agence Ecofin et Osiris
+- Période : Second semestre 2025 et premier trimestre 2026
+- Sources : [SRC-SN-807](https://www.agenceecofin.com/actualites/1301-134768-adoption-de-l-intelligence-artificielle-generative-les-pays-africains-les-plus-avances-en-2025-microsoft), [SRC-SN-808](https://www.osiris.sn/quels-sont-les-pays-africains-ou-l-on-utilise-le-plus-l-ia-generative-en-2026.html)
+- Vérification : l'étude se trompait ; affirmation corrigée d'après la source. L'étude concluait à l'absence de donnée. Il existe des estimations de Microsoft, 12,9 % puis 13,9 % des 15-64 ans, tirées de sa télémétrie et non d'une enquête.
 - Extrait de STU-SN-01 : « Aucune donnée représentative sur l'usage de l'IA générative en 2025-2026 [Inconnu]. »
 
 ## Limites et réserves

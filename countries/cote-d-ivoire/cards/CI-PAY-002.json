@@ -72,17 +72,19 @@
     },
     {
       "id": "CI-PAY-002.F5",
-      "statement": "Un analyste local crédite Wave d'environ 70 % du marché en octobre 2026.",
+      "statement": "Le directeur général de Wave a aussi revendiqué plus de 70 % du marché des paiements mobile money.",
       "evidence_type": "documented_observation",
-      "attribution": "Analyste local, non nommé",
-      "period": "Octobre 2026",
-      "source_ids": [],
+      "attribution": "Directeur général de Wave, cité par Startup Medias",
+      "period": "Un 6 mars, année non établie",
+      "source_ids": [
+        "SRC-CI-808"
+      ],
       "evidence": {
         "study_id": "STU-CI-02",
         "quote": "Porté par Wave (crédité d'environ 70 % du marché par un analyste local en octobre 2026)"
       },
-      "source_check": "not_checked",
-      "check_note": "Cet analyste n'a pas été retrouvé. L'étude rapporte par ailleurs que Wave revendiquait lui-même plus de 70 % en mars 2026."
+      "source_check": "source_differs",
+      "check_note": "L'étude attribuait ce taux à un analyste local en octobre 2026, introuvable. La source l'attribue au directeur général de Wave, un « mercredi 06 mars » ; cette date correspond à 2024, mais la page affiche avril 2026."
     }
   ],
   "divergences": [

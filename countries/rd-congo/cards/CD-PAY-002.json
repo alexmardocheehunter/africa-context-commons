@@ -44,13 +44,15 @@
       "evidence_type": "official_statistic",
       "attribution": "Banque centrale du Congo",
       "period": "25 décembre 2026",
-      "source_ids": [],
+      "source_ids": [
+        "SRC-CD-802"
+      ],
       "evidence": {
         "study_id": "STU-CD-01",
         "quote": "Le cours officiel de la BCC est de 2 269,5 CDF pour 1 USD au 25/12/2026"
       },
-      "source_check": "not_checked",
-      "check_note": "Le site de la Banque centrale n'affiche que le cours du jour ; celui du 25 décembre n'a pas été retrouvé."
+      "source_check": "figures_found",
+      "check_note": "L'historique chargé par la page de la Banque centrale donne un cours moyen de 2 269,5 au 25 décembre 2026."
     }
   ],
   "divergences": [],

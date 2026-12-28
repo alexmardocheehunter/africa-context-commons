@@ -51,13 +51,13 @@ Opérateurs présents, tarifs relevés et parts de marché revendiquées.
 - Vérification : chiffres retrouvés dans la source, contexte relu par une IA. Chiffre revendiqué par l'entreprise ; la page lue donne 60 %, sans « près de ».
 - Extrait de STU-CI-01 : « a revendiqué le 29 avril 2026 « près de 60 % de parts de marché, avec plus de 21 millions de comptes ouverts » »
 
-**F5. Un analyste local crédite Wave d'environ 70 % du marché en octobre 2026.**
+**F5. Le directeur général de Wave a aussi revendiqué plus de 70 % du marché des paiements mobile money.**
 
 - Nature : Observation documentée
-- Origine : Analyste local, non nommé
-- Période : Octobre 2026
-- Sources : aucun lien fourni par l'étude
-- Vérification : non vérifié à la source. Cet analyste n'a pas été retrouvé. L'étude rapporte par ailleurs que Wave revendiquait lui-même plus de 70 % en mars 2026.
+- Origine : Directeur général de Wave, cité par Startup Medias
+- Période : Un 6 mars, année non établie
+- Sources : [SRC-CI-808](https://startupmedias.africa/articles/mobiles-money-wave-ci-leader-avec-70-de-part-de-marche)
+- Vérification : l'étude se trompait ; affirmation corrigée d'après la source. L'étude attribuait ce taux à un analyste local en octobre 2026, introuvable. La source l'attribue au directeur général de Wave, un « mercredi 06 mars » ; cette date correspond à 2024, mais la page affiche avril 2026.
 - Extrait de STU-CI-02 : « Porté par Wave (crédité d'environ 70 % du marché par un analyste local en octobre 2026) »
 
 ## Divergences

@@ -27,17 +27,20 @@
     },
     {
       "id": "CI-WORK-001.F2",
-      "statement": "Une seconde étude retient 82,4 % d'emploi informel et cite l'objectif public de 73,5 % d'ici 2030.",
+      "statement": "Le gouvernement vise à ramener le taux d'emploi informel de 82,4 % en 2025 à 73,5 % en 2030.",
       "evidence_type": "official_statistic",
-      "attribution": "Programme national de réduction de l'informalité",
-      "period": null,
-      "source_ids": [],
+      "attribution": "Programme national de réduction de l'informalité, relayé par Xinhua",
+      "period": "2025 ; objectif 2030",
+      "source_ids": [
+        "SRC-CI-807",
+        "SRC-CI-006"
+      ],
       "evidence": {
         "study_id": "STU-CI-02",
         "quote": "le poids massif de l'informel (82,4 % de l'emploi, que le Programme National de Réduction de l'Informalité ambitionne de ramener à 73,5 % d'ici 2030)"
       },
-      "source_check": "not_checked",
-      "check_note": "82,4 % est la valeur du quatrième trimestre 2025 dans le bulletin de l'ANStat (SRC-CI-006). L'objectif de 73,5 % n'a pas été retrouvé."
+      "source_check": "source_differs",
+      "check_note": "L'étude ne datait pas le taux. Le gouvernement parle de 82,4 % en 2025 ; dans le bulletin de l'ANStat, c'est la valeur du quatrième trimestre 2025, la moyenne de l'année étant de 81,5 %."
     },
     {
       "id": "CI-WORK-001.F3",

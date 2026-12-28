@@ -10,19 +10,21 @@
   "facts": [
     {
       "id": "NG-SOC-001.F1",
-      "statement": "La pauvreté est passée de 40 % en 2018-2019 à 56 % en 2023, puis à 63 % en 2025.",
+      "statement": "La pauvreté est passée de 40 % en 2018-2019 à 56 % en 2023, 61 % en 2024, puis 63 % en 2025.",
       "evidence_type": "study_result",
-      "attribution": "Banque mondiale, Nigeria Development Update d'avril 2026",
+      "attribution": "NBS pour 2018-2019 ; Banque mondiale, Nigeria Development Update d'avril 2026, ensuite",
       "period": "2018-2019 à 2025",
       "source_ids": [
-        "SRC-NG-002"
+        "SRC-NG-002",
+        "SRC-NG-808",
+        "SRC-NG-809"
       ],
       "evidence": {
         "study_id": "STU-NG-01",
         "quote": "la pauvreté est passée de 40 % (2018/19) à 56 % (2023), 61 % (2024) puis 63 % (2025), soit environ 140 millions de personnes"
       },
-      "source_check": "not_checked",
-      "check_note": "Retrouvé en partie : 56 % en 2023 et 63 % en 2025 dans la presse citant la Banque mondiale. Le taux de 40 % en 2018-2019 n'a pas été retrouvé."
+      "source_check": "figures_found",
+      "check_note": "La NBS donne 40,1 % pour 2018-2019, hors État de Borno. Les taux de 2023 à 2025 viennent de la presse citant la Banque mondiale : ce sont des estimations, pas une enquête."
     },
     {
       "id": "NG-SOC-001.F2",

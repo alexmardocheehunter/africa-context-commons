@@ -38,8 +38,8 @@ Rôle de chaque monnaie et taux de change.
 - Nature : Statistique officielle
 - Origine : Banque centrale du Congo
 - Période : 25 décembre 2026
-- Sources : aucun lien fourni par l'étude
-- Vérification : non vérifié à la source. Le site de la Banque centrale n'affiche que le cours du jour ; celui du 25 décembre n'a pas été retrouvé.
+- Sources : [SRC-CD-802](https://www.bcc.cd/marche-des-changes/convertisseur)
+- Vérification : chiffres retrouvés dans la source, contexte relu par une IA. L'historique chargé par la page de la Banque centrale donne un cours moyen de 2 269,5 au 25 décembre 2026.
 - Extrait de STU-CD-01 : « Le cours officiel de la BCC est de 2 269,5 CDF pour 1 USD au 25/12/2026 »
 
 ## Limites et réserves

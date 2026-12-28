@@ -28,8 +28,8 @@ Créations enregistrées et coût de la formalité.
 
 - Nature : Observation documentée
 - Origine : Presse citant le CFE
-- Période : 2025
-- Sources : [SRC-TG-035](https://full-news.tg/promotion-infrastructures-publiques-numeriques-cfetogo-tg-plateforme-cle-entrepreneurs/), [SRC-TG-063](https://www.finaia.co/demarches/togo/creation-entreprise-cfe)
+- Période : Depuis le 30 septembre 2019, tarifs toujours publiés en octobre 2026
+- Sources : [SRC-TG-035](https://full-news.tg/promotion-infrastructures-publiques-numeriques-cfetogo-tg-plateforme-cle-entrepreneurs/), [SRC-TG-063](https://www.finaia.co/demarches/togo/creation-entreprise-cfe), [SRC-TG-808](https://www.togofirst.com/fr/reformes-creation-entreprise), [SRC-TG-809](https://actu-togo.tg/2026/10/15/39175/)
 - Vérification : l'étude se trompait ; affirmation corrigée d'après la source. L'étude y voyait deux prix contradictoires pour une entreprise individuelle. Les sources donnent 25 400 FCFA pour l'entreprise individuelle et 28 250 FCFA pour une société.
 - Extrait de STU-TG-01 : « Entreprise individuelle : 25 400 FCFA pour un national ou un ressortissant CEDEAO selon Full-News (2025, citant le CFE) ; 28 250 FCFA selon d'autres sources. »
 

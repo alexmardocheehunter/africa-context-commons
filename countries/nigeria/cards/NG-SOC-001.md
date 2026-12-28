@@ -15,13 +15,13 @@ Pauvreté estimée et manques déclarés dans l'année.
 
 ## Informations documentées
 
-**F1. La pauvreté est passée de 40 % en 2018-2019 à 56 % en 2023, puis à 63 % en 2025.**
+**F1. La pauvreté est passée de 40 % en 2018-2019 à 56 % en 2023, 61 % en 2024, puis 63 % en 2025.**
 
 - Nature : Résultat d'étude
-- Origine : Banque mondiale, Nigeria Development Update d'avril 2026
+- Origine : NBS pour 2018-2019 ; Banque mondiale, Nigeria Development Update d'avril 2026, ensuite
 - Période : 2018-2019 à 2025
-- Sources : [SRC-NG-002](https://tribuneonlineng.com/nigerias-poverty-rate-hits-63-despite-easing-inflation-world-bank/)
-- Vérification : non vérifié à la source. Retrouvé en partie : 56 % en 2023 et 63 % en 2025 dans la presse citant la Banque mondiale. Le taux de 40 % en 2018-2019 n'a pas été retrouvé.
+- Sources : [SRC-NG-002](https://tribuneonlineng.com/nigerias-poverty-rate-hits-63-despite-easing-inflation-world-bank/), [SRC-NG-808](https://allafrica.com/stories/202604100079.html), [SRC-NG-809](https://nigerianstat.gov.ng/elibrary/read/1092)
+- Vérification : chiffres retrouvés dans la source, contexte relu par une IA. La NBS donne 40,1 % pour 2018-2019, hors État de Borno. Les taux de 2023 à 2025 viennent de la presse citant la Banque mondiale : ce sont des estimations, pas une enquête.
 - Extrait de STU-NG-01 : « la pauvreté est passée de 40 % (2018/19) à 56 % (2023), 61 % (2024) puis 63 % (2025), soit environ 140 millions de personnes »
 
 **F2. Au moins une fois dans l'année, 95 % des personnes interrogées ont manqué de revenu monétaire.**

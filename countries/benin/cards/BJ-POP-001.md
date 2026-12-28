@@ -38,8 +38,8 @@ Estimations de population et structure des ménages.
 - Nature : Statistique officielle
 - Origine : EDSB-V ; MICS6, INStaD
 - Période : 2017-2018 et 2021-2022
-- Sources : [SRC-BJ-016](https://instad.bj/images/docs/insae-statistiques/enquetes-recensements/EDS/2017-2018/2.Benin_EDSBV_Rapportde_Synthese.pdf), [SRC-BJ-017](https://mics.ipums.org/mics/resources/enum_materials_pdf/report_bj2021a_fre.pdf)
-- Vérification : non vérifié à la source. 4,8 personnes est confirmé par le rapport MICS (SRC-BJ-017). 5,2 personnes (EDSB-V) n'a pas été retrouvé.
+- Sources : [SRC-BJ-016](https://instad.bj/images/docs/insae-statistiques/enquetes-recensements/EDS/2017-2018/2.Benin_EDSBV_Rapportde_Synthese.pdf), [SRC-BJ-017](https://mics.ipums.org/mics/resources/enum_materials_pdf/report_bj2021a_fre.pdf), [SRC-BJ-803](https://dhsprogram.com/pubs/pdf/SR259/SR259.pdf)
+- Vérification : chiffres retrouvés dans la source, contexte relu par une IA. 5,2 personnes figure dans la synthèse de l'EDSB-V et 4,8 dans le rapport MICS. Deux enquêtes différentes : l'écart n'est pas une tendance mesurée.
 - Extrait de STU-BJ-01 : « Taille moyenne du ménage : 5,2 personnes (EDSB-V, 2017-18) ; 4,8 personnes (MICS, 2021-22). »
 
 **F4. 24,9 % des ménages sont dirigés par une femme selon l'EDSB-V, 27,0 % selon la MICS.**

@@ -32,10 +32,12 @@
       "statement": "Au centre de formalités, créer une entreprise individuelle coûte 25 400 FCFA et créer une société 28 250 FCFA, pour les nationaux et les ressortissants de la CEDEAO.",
       "evidence_type": "documented_observation",
       "attribution": "Presse citant le CFE",
-      "period": "2025",
+      "period": "Depuis le 30 septembre 2019, tarifs toujours publiés en octobre 2026",
       "source_ids": [
         "SRC-TG-035",
-        "SRC-TG-063"
+        "SRC-TG-063",
+        "SRC-TG-808",
+        "SRC-TG-809"
       ],
       "evidence": {
         "study_id": "STU-TG-01",
