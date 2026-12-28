@@ -1,3 +1,5 @@
+![Africa Context Commons : un tissage qui se transforme en grille de fiches de données](assets/banner.jpg)
+
 # Africa Context Commons
 
 **Des faits sourcés sur la vie quotidienne et l'économie de pays africains, pour les humains et pour les machines.**

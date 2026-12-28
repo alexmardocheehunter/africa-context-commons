@@ -1,3 +1,5 @@
+![Africa Context Commons: a woven textile turning into a grid of data cards](assets/banner.jpg)
+
 # Africa Context Commons
 
 **Sourced facts about everyday life and the economy in African countries, for people and for machines.**
