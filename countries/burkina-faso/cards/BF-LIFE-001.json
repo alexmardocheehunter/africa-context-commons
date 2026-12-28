@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "BF-LIFE-001",
+  "country": "BF",
+  "domain": "LIFE",
+  "title": "Électricité et deux-roues",
+  "description": "Accès au réseau et mobilité à Ouagadougou.",
+  "geographic_scope": "National pour l'électricité ; Ouagadougou pour la mobilité",
+  "population_scope": "Population ; usagers de la route",
+  "facts": [
+    {
+      "id": "BF-LIFE-001.F1",
+      "statement": "34,2 % de la population a accès à l'électricité en 2024 : 87,83 % en ville et 10,21 % en milieu rural.",
+      "evidence_type": "official_statistic",
+      "attribution": "Pacte national de l'énergie 2026-2030",
+      "period": "2024",
+      "source_ids": [
+        "SRC-BF-035",
+        "SRC-BF-036",
+        "SRC-BF-037",
+        "SRC-BF-038"
+      ],
+      "evidence": {
+        "study_id": "STU-BF-01",
+        "quote": "34,2 % d'accès national en 2024, avec 87,83 % en milieu urbain et 10,21 % en milieu rural"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "BF-LIFE-001.F2",
+      "statement": "La Banque mondiale donne 12,7 % d'accès rural en 2024.",
+      "evidence_type": "study_result",
+      "attribution": "Banque mondiale",
+      "period": "2024",
+      "source_ids": [
+        "SRC-BF-039",
+        "SRC-BF-040"
+      ],
+      "evidence": {
+        "study_id": "STU-BF-01",
+        "quote": "la Banque mondiale donne 12,7 % d'accès rural en 2024"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "BF-LIFE-001.F3",
+      "statement": "Une étude de 2025 attribue 69 % des déplacements urbains à Ouagadougou aux deux-roues et environ 7 % au bus.",
+      "evidence_type": "study_result",
+      "attribution": "Ballo, Sigue et Yanogo",
+      "period": "Publié en 2025",
+      "source_ids": [
+        "SRC-BF-025",
+        "SRC-BF-026",
+        "SRC-BF-027",
+        "SRC-BF-801"
+      ],
+      "evidence": {
+        "study_id": "STU-BF-01",
+        "quote": "une étude universitaire de 2025 (Ballo, Sigue, Yanogo) attribue 69 % des déplacements urbains aux deux-roues et environ 7 % au bus"
+      },
+      "source_check": "source_differs",
+      "check_note": "L'étude parlait des déplacements urbains en général. L'article porte uniquement sur Ouagadougou ; les 7 % comprennent bus et minibus."
+    }
+  ],
+  "divergences": [
+    {
+      "topic": "Accès rural à l'électricité",
+      "facts": [
+        "BF-LIFE-001.F1",
+        "BF-LIFE-001.F2"
+      ],
+      "explanation": "10,21 % contre 12,7 % : le solaire hors réseau est compté ou non."
+    }
+  ],
+  "confidence": "medium",
+  "limitations": [
+    "Aucune donnée sur les déplacements en milieu rural.",
+    "Les données de mobilité mêlent des sources de 2014 à 2025."
+  ],
+  "last_reviewed": "2026-12-28"
+}

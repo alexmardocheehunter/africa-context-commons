@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "id": "BF-TRUST-001",
+  "country": "BF",
+  "domain": "TRUST",
+  "title": "Cybercriminalité et fraude au mobile money",
+  "description": "Plaintes et mode opératoire documenté.",
+  "geographic_scope": "National",
+  "population_scope": "Plaignants",
+  "facts": [
+    {
+      "id": "BF-TRUST-001.F1",
+      "statement": "La BCLCC a reçu 13 432 plaintes de 2020 à 2024, pour plus de 5 milliards FCFA de préjudice.",
+      "evidence_type": "official_statistic",
+      "attribution": "BCLCC, relayée par la presse",
+      "period": "2020 à 2024",
+      "source_ids": [
+        "SRC-BF-122",
+        "SRC-BF-123",
+        "SRC-BF-124",
+        "SRC-BF-125"
+      ],
+      "evidence": {
+        "study_id": "STU-BF-01",
+        "quote": "13 432 plaintes à la BCLCC de 2020 à 2024 (2 000 à 3 000 par an), pour plus de 5 milliards FCFA de préjudice."
+      },
+      "source_check": "not_checked",
+      "check_note": "Ni le nombre de plaintes ni le préjudice n'ont été retrouvés dans les pages citées. La presse rapporte des montants plus élevés pour des périodes voisines."
+    },
+    {
+      "id": "BF-TRUST-001.F2",
+      "statement": "Une fraude de juillet 2025 demande une fausse « mise à jour du compte Mobile Money » pour obtenir le code de réinitialisation.",
+      "evidence_type": "documented_observation",
+      "attribution": "BCLCC",
+      "period": "Juillet 2025",
+      "source_ids": [
+        "SRC-BF-123",
+        "SRC-BF-126"
+      ],
+      "evidence": {
+        "study_id": "STU-BF-01",
+        "quote": "un faux message demande une « mise à jour du compte Mobile Money » pour obtenir le code de réinitialisation."
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [],
+  "confidence": "medium",
+  "limitations": [
+    "Seuls les cas déclarés sont comptés."
+  ],
+  "last_reviewed": "2026-12-28"
+}

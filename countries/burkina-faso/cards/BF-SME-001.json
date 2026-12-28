@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "id": "BF-SME-001",
+  "country": "BF",
+  "domain": "SME",
+  "title": "Unités informelles et guichet unique",
+  "description": "Taille de l'informel et démarches de création.",
+  "geographic_scope": "National",
+  "population_scope": "Unités de production informelles non agricoles ; créateurs d'entreprise",
+  "facts": [
+    {
+      "id": "BF-SME-001.F1",
+      "statement": "Les unités informelles non agricoles sont passées de 2 290 418 en 2018 à 2 624 349 en 2023.",
+      "evidence_type": "official_statistic",
+      "attribution": "INSD, ERI-ESI 2018 et ENB-ESI 2023",
+      "period": "2018 et 2023",
+      "source_ids": [
+        "SRC-BF-074",
+        "SRC-BF-075"
+      ],
+      "evidence": {
+        "study_id": "STU-BF-01",
+        "quote": "2 290 418 UPI non agricoles en 2018 et 2 624 349 en 2023. Le revenu mensuel moyen d'une UPI était estimé à 61 091 FCFA en 2018."
+      },
+      "source_check": "not_checked",
+      "check_note": "Les deux nombres figurent dans les rapports de l'INSD, mais celui de 2023 ne précise pas que les unités agricoles sont exclues. L'évolution n'est donc pas établie."
+    },
+    {
+      "id": "BF-SME-001.F2",
+      "statement": "48 % des unités informelles non agricoles relèvent du commerce.",
+      "evidence_type": "official_statistic",
+      "attribution": "INSD, ERI-ESI 2018",
+      "period": "2018",
+      "source_ids": [
+        "SRC-BF-074"
+      ],
+      "evidence": {
+        "study_id": "STU-BF-01",
+        "quote": "48 % des 2 290 418 unités informelles non agricoles relèvent du commerce."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "BF-SME-001.F3",
+      "statement": "Un seul dossier au CEFORE donne le RCCM, l'IFU, l'immatriculation à la CNSS et la carte professionnelle de commerçant.",
+      "evidence_type": "documented_observation",
+      "attribution": "MEBF / CEFORE",
+      "period": null,
+      "source_ids": [
+        "SRC-BF-085",
+        "SRC-BF-088"
+      ],
+      "evidence": {
+        "study_id": "STU-BF-01",
+        "quote": "Un seul dossier donne l'immatriculation au RCCM (Registre du commerce et du crédit mobilier), l'IFU (identifiant financier unique, délivré par la DGI), l'immatriculation à la CNSS (sécurité sociale) et la carte professionnelle de commerçant."
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [],
+  "confidence": "medium",
+  "limitations": [
+    "Le revenu moyen date de 2018.",
+    "Aucune enquête récente sur la comptabilité ou le recrutement."
+  ],
+  "last_reviewed": "2026-12-28"
+}

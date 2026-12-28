@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "id": "NG-SME-001",
+  "country": "NG",
+  "domain": "SME",
+  "title": "Entreprises informelles : encaissements et résultats",
+  "description": "Résultats d'une enquête privée auprès d'entreprises informelles.",
+  "geographic_scope": "National",
+  "population_scope": "Entreprises informelles enquêtées",
+  "facts": [
+    {
+      "id": "NG-SME-001.F1",
+      "statement": "65 % des entreprises informelles ont vu leur chiffre d'affaires augmenter, mais 47 % seulement leur profit.",
+      "evidence_type": "study_result",
+      "attribution": "Moniepoint, Informal Economy Report 2025",
+      "period": "2024-2025",
+      "source_ids": [
+        "SRC-NG-082"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "65 % ont vu leur chiffre d'affaires augmenter, mais 47 % seulement leur profit."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "NG-SME-001.F2",
+      "statement": "79 % ont vu leurs coûts augmenter.",
+      "evidence_type": "study_result",
+      "attribution": "Moniepoint, Informal Economy Report 2025",
+      "period": "2024-2025",
+      "source_ids": [
+        "SRC-NG-065"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "79 % ont vu leurs coûts augmenter (fournisseurs, transport, dépréciation du naira)."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "NG-SME-001.F3",
+      "statement": "42 % n'ont pas assez d'épargne pour tenir plus d'un mois sans revenu.",
+      "evidence_type": "study_result",
+      "attribution": "Moniepoint, Informal Economy Report 2025",
+      "period": "2024-2025",
+      "source_ids": [
+        "SRC-NG-080"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "42 % n'ont pas assez d'épargne pour tenir plus d'un mois sans revenu."
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [],
+  "confidence": "low",
+  "limitations": [
+    "Source privée : Moniepoint vend des services de paiement à ces entreprises.",
+    "La presse évoque un volet de 400 chefs d'entreprise ; la représentativité n'est pas garantie."
+  ],
+  "last_reviewed": "2026-12-28"
+}

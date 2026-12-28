@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "id": "BJ-LIFE-001",
+  "country": "BJ",
+  "domain": "LIFE",
+  "title": "Zémidjan et carburant au jour le jour",
+  "description": "Moto-taxi, essence de contrebande et micro-achats.",
+  "geographic_scope": "Cotonou et Sud pour les tarifs ; Atacora pour la flambée d'octobre 2026",
+  "population_scope": "Conducteurs et passagers",
+  "facts": [
+    {
+      "id": "BJ-LIFE-001.F1",
+      "statement": "Une course de 0 à 3 km coûtait 100 à 250 FCFA à Cotonou en 2019.",
+      "evidence_type": "study_result",
+      "attribution": "SSATP / Banque mondiale",
+      "period": "2019",
+      "source_ids": [
+        "SRC-BJ-037"
+      ],
+      "evidence": {
+        "study_id": "STU-BJ-01",
+        "quote": "100 à 250 FCFA pour 0 à 3 km à Cotonou ; 500 à 1 000 FCFA pour Calavi-Cotonou (SSATP/Banque mondiale, 2019)"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "BJ-LIFE-001.F2",
+      "statement": "En mars 2026, le litre de kpayo est passé de 550-600 à 650-700 FCFA dans le Sud.",
+      "evidence_type": "documented_observation",
+      "attribution": "Banouto ; Prime News",
+      "period": "Mars 2026",
+      "source_ids": [
+        "SRC-BJ-043",
+        "SRC-BJ-044"
+      ],
+      "evidence": {
+        "study_id": "STU-BJ-01",
+        "quote": "En mars 2026, le litre est passé de 550-600 à 650-700 FCFA dans le Sud"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "BJ-LIFE-001.F3",
+      "statement": "Des mini-stations acceptent des achats dès 200 à 300 FCFA.",
+      "evidence_type": "documented_observation",
+      "attribution": "Presse locale",
+      "period": "2026",
+      "source_ids": [
+        "SRC-BJ-047",
+        "SRC-BJ-048"
+      ],
+      "evidence": {
+        "study_id": "STU-BJ-01",
+        "quote": "Elles vendent à 800 FCFA, contre 700 FCFA en bouteille, mais acceptent des achats dès 200 à 300 FCFA."
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [],
+  "confidence": "low",
+  "limitations": [
+    "Relevés de presse et guides, ponctuels et locaux.",
+    "Le nombre de conducteurs de zémidjan est inconnu."
+  ],
+  "last_reviewed": "2026-12-28"
+}

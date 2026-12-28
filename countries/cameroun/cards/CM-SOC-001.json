@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "id": "CM-SOC-001",
+  "country": "CM",
+  "domain": "SOC",
+  "title": "Pauvreté et écarts régionaux",
+  "description": "Résultats de la cinquième enquête auprès des ménages.",
+  "geographic_scope": "National et régions",
+  "population_scope": "Ménages",
+  "facts": [
+    {
+      "id": "CM-SOC-001.F1",
+      "statement": "La pauvreté est de 56,3 % en milieu rural contre 21,6 % en milieu urbain.",
+      "evidence_type": "official_statistic",
+      "attribution": "INS, ECAM 5 ; Banque mondiale",
+      "period": "2021-2022",
+      "source_ids": [
+        "SRC-CM-801"
+      ],
+      "evidence": {
+        "study_id": "STU-CM-01",
+        "quote": "Si l'incidence reste massivement rurale (56,3 % contre 21,6 % en milieu urbain)"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CM-SOC-001.F2",
+      "statement": "Elle atteint 69,2 % dans l'Extrême-Nord, contre 8,3 % à Douala.",
+      "evidence_type": "official_statistic",
+      "attribution": "INS, ECAM 5 ; Banque mondiale",
+      "period": "2021-2022",
+      "source_ids": [
+        "SRC-CM-804"
+      ],
+      "evidence": {
+        "study_id": "STU-CM-01",
+        "quote": "la pauvreté atteint 69,2 % dans l'Extrême-Nord, 66,8 % dans le Nord-Ouest et 61,1 % dans le Nord, alors qu'elle reste au plus bas dans les deux métropoles (notamment 8,3 % à Douala)"
+      },
+      "source_check": "not_checked",
+      "check_note": "69,2 % dans l'Extrême-Nord est repris par la presse d'après l'ECAM 5. 8,3 % à Douala n'a pas été retrouvé."
+    },
+    {
+      "id": "CM-SOC-001.F3",
+      "statement": "60,2 % de la population a accès à l'électricité, groupes électrogènes compris.",
+      "evidence_type": "official_statistic",
+      "attribution": "INS, ECAM 5",
+      "period": "2022",
+      "source_ids": [
+        "SRC-CM-801"
+      ],
+      "evidence": {
+        "study_id": "STU-CM-01",
+        "quote": "L'accès à l'électricité ne couvre que 60,2 % des ménages (ECAM 5, 2022)"
+      },
+      "source_check": "source_differs",
+      "check_note": "L'étude parlait de 60,2 % des ménages. L'indicateur de l'INS porte sur la population et inclut les groupes électrogènes."
+    }
+  ],
+  "divergences": [],
+  "confidence": "low",
+  "limitations": [
+    "L'étude ne donne aucun lien. Les sources rattachées ont été ajoutées lors de la vérification ; les affirmations sans source restent invérifiées.",
+    "Données collectées en 2021-2022."
+  ],
+  "last_reviewed": "2026-12-28"
+}

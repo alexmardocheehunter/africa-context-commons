@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "id": "CD-LANG-001",
+  "country": "CD",
+  "domain": "LANG",
+  "title": "Langues véhiculaires et termes de l'argent",
+  "description": "Langues par zone et mots attestés.",
+  "geographic_scope": "Kinshasa, Grand Katanga, Kivu et Kasaï",
+  "population_scope": "Locuteurs urbains",
+  "facts": [
+    {
+      "id": "CD-LANG-001.F1",
+      "statement": "À Kinshasa dominent le lingala kinois et le français.",
+      "evidence_type": "documented_observation",
+      "attribution": "Synthèse de l'étude",
+      "period": null,
+      "source_ids": [
+        "SRC-CD-801",
+        "SRC-CD-074"
+      ],
+      "evidence": {
+        "study_id": "STU-CD-01",
+        "quote": "| Kinshasa (près de 20 M d'habitants selon le DG de la SNEL, estimation non officielle) | Lingala kinois, français |"
+      },
+      "source_check": "figures_found",
+      "check_note": "Les sources confirment le lingala propre à Kinshasa et le français langue officielle. Aucune ne mesure leur part."
+    },
+    {
+      "id": "CD-LANG-001.F2",
+      "statement": "Au Kasaï dominent le tshiluba et le français.",
+      "evidence_type": "documented_observation",
+      "attribution": "Synthèse de l'étude",
+      "period": null,
+      "source_ids": [
+        "SRC-CD-801"
+      ],
+      "evidence": {
+        "study_id": "STU-CD-01",
+        "quote": "| Mbuji-Mayi / Kananga (Kasaï) | Tshiluba, français |"
+      },
+      "source_check": "figures_found",
+      "check_note": "Les sources confirment le tshiluba au Kasaï et le français langue officielle. Aucune ne mesure leur part."
+    },
+    {
+      "id": "CD-LANG-001.F3",
+      "statement": "« Likelemba » désigne la tontine en lingala, « kitemo » en kikongo et « cisangilu » en tshiluba.",
+      "evidence_type": "study_result",
+      "attribution": "Revue CRIGED",
+      "period": null,
+      "source_ids": [
+        "SRC-CD-052"
+      ],
+      "evidence": {
+        "study_id": "STU-CD-01",
+        "quote": "Le « likelemba » (lingala) est attesté à Kinshasa, Kikwit et Kenge. Les noms équivalents sont « kitemo » en kikongo, « cisangilu » en tshiluba"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CD-LANG-001.F4",
+      "statement": "« Kobeta libanga » signifie travailler ou se débrouiller, littéralement « casser la pierre ».",
+      "evidence_type": "documented_observation",
+      "attribution": "Lexiques et études",
+      "period": null,
+      "source_ids": [
+        "SRC-CD-071",
+        "SRC-CD-072",
+        "SRC-CD-073",
+        "SRC-CD-074",
+        "SRC-CD-075"
+      ],
+      "evidence": {
+        "study_id": "STU-CD-01",
+        "quote": "Travailler, se débrouiller par de petits boulots (litt. « casser la pierre »)"
+      },
+      "source_check": "figures_found",
+      "check_note": "Le sens « travailler » est confirmé et « libanga » veut dire caillou. La traduction littérale complète n'a pas été retrouvée."
+    }
+  ],
+  "divergences": [],
+  "confidence": "low",
+  "limitations": [
+    "Le lingala et certains termes sont communs aux deux Congo.",
+    "Lexiques et blogs parfois anciens : à valider par des locuteurs.",
+    "Ne pas transposer l'argot swahili du Kenya ou de la Tanzanie.",
+    "Très peu de matière pour le tshiluba, le kikongo, Kisangani et Matadi."
+  ],
+  "last_reviewed": "2026-12-28"
+}

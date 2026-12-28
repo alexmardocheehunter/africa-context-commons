@@ -1,0 +1,238 @@
+[
+  {
+    "id": "STU-BF-01",
+    "country": "BF",
+    "file": "sources/research/STU-BF-01.md",
+    "original_filename": "Burkina Faso _ base de connaissance pour la simulation de populations (2026).md",
+    "sha256": "52045bcedd639f7af659d7d87f2a5cbf0f58197a963e9d171aed107f51f8be6f",
+    "origin": "Claude (étude générée par IA)",
+    "origin_basis": "Déduite, non déclarée dans le fichier : format Markdown à bibliographie numérotée commun aux sept études .md.",
+    "document_date": "Décembre 2026 (état des sources déclaré : fin décembre 2026)",
+    "status": "complete",
+    "listed_sources": 126,
+    "topics": [
+      "Population",
+      "Vie quotidienne",
+      "Paiements",
+      "Consommation",
+      "Travail et entreprises",
+      "Numérique",
+      "Langues",
+      "Confiance"
+    ],
+    "limitations": [
+      "Étude générée par IA : ses affirmations restent à confirmer à la source."
+    ]
+  },
+  {
+    "id": "STU-BJ-01",
+    "country": "BJ",
+    "file": "sources/research/STU-BJ-01.md",
+    "original_filename": "Bénin _ base de connaissance pour la simulation multi-agents de la population (état des sources fin 2026).md",
+    "sha256": "edb385eae0574b804092e22d188314c3061c9eb9b4f16a6a3f6327a2797eb872",
+    "origin": "Claude (étude générée par IA)",
+    "origin_basis": "Déduite, non déclarée dans le fichier : format Markdown à bibliographie numérotée commun aux sept études .md.",
+    "document_date": "Décembre 2026 (état des sources déclaré : fin décembre 2026)",
+    "status": "complete",
+    "listed_sources": 99,
+    "topics": [
+      "Population",
+      "Vie quotidienne",
+      "Paiements",
+      "Consommation",
+      "Travail et entreprises",
+      "Numérique",
+      "Langues",
+      "Confiance"
+    ],
+    "limitations": [
+      "Étude générée par IA : ses affirmations restent à confirmer à la source.",
+      "Recensement de 2025 sans résultats publiés au moment de l'étude."
+    ]
+  },
+  {
+    "id": "STU-CD-01",
+    "country": "CD",
+    "file": "sources/research/STU-CD-01.md",
+    "original_filename": "RDC (Congo-Kinshasa) _ cartographie socioculturelle et comportementale, fin 2026.md",
+    "sha256": "897bffb93f4dac12f9c00a148e08b8f0c5b5a93cddc8bbccbc1dbba39323ac02",
+    "origin": "Claude (étude générée par IA)",
+    "origin_basis": "Déduite, non déclarée dans le fichier : format Markdown à bibliographie numérotée commun aux sept études .md.",
+    "document_date": "Décembre 2026 (état des sources déclaré : fin décembre 2026)",
+    "status": "complete",
+    "listed_sources": 107,
+    "topics": [
+      "Population",
+      "Vie quotidienne",
+      "Paiements",
+      "Consommation",
+      "Travail et entreprises",
+      "Numérique",
+      "Langues",
+      "Confiance"
+    ],
+    "limitations": [
+      "Étude générée par IA : ses affirmations restent à confirmer à la source.",
+      "Kasaï, Kongo-Central et Tshopo très peu documentés."
+    ]
+  },
+  {
+    "id": "STU-CI-01",
+    "country": "CI",
+    "file": "sources/research/STU-CI-01.md",
+    "original_filename": "Côte d'Ivoire _ base de connaissance pour la simulation multi-agents de la population (2026).md",
+    "sha256": "9fbbdb6657710ae908bd968c0db440dcc0b69893c493b24b58562d1cb9ee68f7",
+    "origin": "Claude (étude générée par IA)",
+    "origin_basis": "Déduite, non déclarée dans le fichier : format Markdown à bibliographie numérotée commun aux sept études .md.",
+    "document_date": "Décembre 2026 (état des sources déclaré : fin décembre 2026)",
+    "status": "complete",
+    "listed_sources": 105,
+    "topics": [
+      "Population",
+      "Vie quotidienne",
+      "Paiements",
+      "Consommation",
+      "Travail et entreprises",
+      "Numérique",
+      "Langues",
+      "Confiance"
+    ],
+    "limitations": [
+      "Étude générée par IA : ses affirmations restent à confirmer à la source.",
+      "Plusieurs PDF de l'ANStat lus par extraits seulement.",
+      "Études qualitatives centrées sur Abidjan et les commerçantes."
+    ]
+  },
+  {
+    "id": "STU-CI-02",
+    "country": "CI",
+    "file": "sources/research/STU-CI-02.txt",
+    "original_filename": "Cartographie socioculturelle, économique et numérique de la Côte d'Ivoire pour la simulation multi-agents.txt",
+    "sha256": "ec88a0c8f235038bab42fc9162bef73de0f93a507839c522369a22c8f69c022d",
+    "origin": "Gemini (étude générée par IA)",
+    "origin_basis": "Déduite, non déclarée dans le fichier : export texte avec BOM, comme la seconde étude ivoirienne.",
+    "document_date": "Décembre 2026 (état des sources déclaré : fin décembre 2026)",
+    "status": "complete",
+    "listed_sources": 45,
+    "topics": [
+      "Population",
+      "Vie quotidienne",
+      "Paiements",
+      "Consommation",
+      "Travail et entreprises",
+      "Numérique",
+      "Langues",
+      "Confiance"
+    ],
+    "limitations": [
+      "Étude générée par IA : ses affirmations restent à confirmer à la source.",
+      "Les affirmations ne portent pas de numéro de source ; les liens figurent dans un tableau séparé.",
+      "Contient des personas et un bloc JSON sans références."
+    ]
+  },
+  {
+    "id": "STU-CM-01",
+    "country": "CM",
+    "file": "sources/research/STU-CM-01.txt",
+    "original_filename": "CAMEROUN.txt",
+    "sha256": "51b620f3ca1f153777eb1d4298baf11f31cb3991c7d1fd70b0233a7e4abcfc5e",
+    "origin": "Gemini (étude générée par IA)",
+    "origin_basis": "Déduite, non déclarée dans le fichier : export texte avec BOM, comme la seconde étude ivoirienne.",
+    "document_date": "Décembre 2026 (état des sources déclaré : fin décembre 2026)",
+    "status": "provisional",
+    "listed_sources": 0,
+    "topics": [
+      "Population",
+      "Vie quotidienne",
+      "Paiements",
+      "Consommation",
+      "Travail et entreprises",
+      "Numérique",
+      "Langues",
+      "Confiance"
+    ],
+    "limitations": [
+      "Étude générée par IA : ses affirmations restent à confirmer à la source.",
+      "Aucun lien vers les sources : le document doit être réexporté avec ses références."
+    ]
+  },
+  {
+    "id": "STU-NG-01",
+    "country": "NG",
+    "file": "sources/research/STU-NG-01.md",
+    "original_filename": "Nigeria 2026 _ base de connaissance pour simuler des agents IA culturellement contextualisés.md",
+    "sha256": "995919c75f8cbdb35fd207eff431d3975191f3cdf610f7c5ac85ec2ef94c0966",
+    "origin": "Claude (étude générée par IA)",
+    "origin_basis": "Déduite, non déclarée dans le fichier : format Markdown à bibliographie numérotée commun aux sept études .md.",
+    "document_date": "Décembre 2026 (état des sources déclaré : fin décembre 2026)",
+    "status": "complete",
+    "listed_sources": 122,
+    "topics": [
+      "Population",
+      "Vie quotidienne",
+      "Paiements",
+      "Consommation",
+      "Travail et entreprises",
+      "Numérique",
+      "Langues",
+      "Confiance"
+    ],
+    "limitations": [
+      "Étude générée par IA : ses affirmations restent à confirmer à la source."
+    ]
+  },
+  {
+    "id": "STU-SN-01",
+    "country": "SN",
+    "file": "sources/research/STU-SN-01.md",
+    "original_filename": "Sénégal _ base de connaissance pour la simulation multi-agents de la population en 2026.md",
+    "sha256": "912c9eb31ea5f5dbd95b33043bb68994ea8a83688ad3abf76bf8d4346eaecb8a",
+    "origin": "Claude (étude générée par IA)",
+    "origin_basis": "Déduite, non déclarée dans le fichier : format Markdown à bibliographie numérotée commun aux sept études .md.",
+    "document_date": "Décembre 2026 (état des sources déclaré : fin décembre 2026)",
+    "status": "complete",
+    "listed_sources": 119,
+    "topics": [
+      "Population",
+      "Vie quotidienne",
+      "Paiements",
+      "Consommation",
+      "Travail et entreprises",
+      "Numérique",
+      "Langues",
+      "Confiance"
+    ],
+    "limitations": [
+      "Étude générée par IA : ses affirmations restent à confirmer à la source.",
+      "Forums et fils publics non analysés systématiquement.",
+      "Plusieurs sources anciennes (2016, années 1990)."
+    ]
+  },
+  {
+    "id": "STU-TG-01",
+    "country": "TG",
+    "file": "sources/research/STU-TG-01.md",
+    "original_filename": "Togo _ base de connaissance documentaire pour la simulation multi-agents de la population (sources au 28 décembre 2026).md",
+    "sha256": "9be6b8ee2f4193b25de9773b693a065795ec0b97d281d4165c9399df6b255481",
+    "origin": "Claude (étude générée par IA)",
+    "origin_basis": "Déduite, non déclarée dans le fichier : format Markdown à bibliographie numérotée commun aux sept études .md.",
+    "document_date": "Décembre 2026 (état des sources déclaré : fin décembre 2026)",
+    "status": "complete",
+    "listed_sources": 88,
+    "topics": [
+      "Population",
+      "Vie quotidienne",
+      "Paiements",
+      "Consommation",
+      "Travail et entreprises",
+      "Numérique",
+      "Langues",
+      "Confiance"
+    ],
+    "limitations": [
+      "Étude générée par IA : ses affirmations restent à confirmer à la source.",
+      "Expressions surtout issues de Lomé et de blogs.",
+      "Enquête sur l'informel de 2017."
+    ]
+  }
+]

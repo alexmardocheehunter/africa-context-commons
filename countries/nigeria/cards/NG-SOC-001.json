@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0",
+  "id": "NG-SOC-001",
+  "country": "NG",
+  "domain": "SOC",
+  "title": "Pauvreté et privations vécues",
+  "description": "Pauvreté estimée et manques déclarés dans l'année.",
+  "geographic_scope": "National",
+  "population_scope": "Population ; 1 600 adultes pour le sondage",
+  "facts": [
+    {
+      "id": "NG-SOC-001.F1",
+      "statement": "La pauvreté est passée de 40 % en 2018-2019 à 56 % en 2023, puis à 63 % en 2025.",
+      "evidence_type": "study_result",
+      "attribution": "Banque mondiale, Nigeria Development Update d'avril 2026",
+      "period": "2018-2019 à 2025",
+      "source_ids": [
+        "SRC-NG-002"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "la pauvreté est passée de 40 % (2018/19) à 56 % (2023), 61 % (2024) puis 63 % (2025), soit environ 140 millions de personnes"
+      },
+      "source_check": "not_checked",
+      "check_note": "Retrouvé en partie : 56 % en 2023 et 63 % en 2025 dans la presse citant la Banque mondiale. Le taux de 40 % en 2018-2019 n'a pas été retrouvé."
+    },
+    {
+      "id": "NG-SOC-001.F2",
+      "statement": "Au moins une fois dans l'année, 95 % des personnes interrogées ont manqué de revenu monétaire.",
+      "evidence_type": "study_result",
+      "attribution": "Afrobarometer",
+      "period": "Juin-juillet 2024",
+      "source_ids": [
+        "SRC-NG-043",
+        "SRC-NG-044",
+        "SRC-NG-066"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "| Revenu monétaire | 96 % |"
+      },
+      "source_check": "source_differs",
+      "check_note": "L'étude donnait 96 % pour 2024 : c'est le résultat de l'enquête de mars 2022. La publication d'Afrobarometer sur 2024 donne 95 %."
+    },
+    {
+      "id": "NG-SOC-001.F3",
+      "statement": "Au moins une fois dans l'année, 82 % ont manqué de nourriture.",
+      "evidence_type": "study_result",
+      "attribution": "Afrobarometer",
+      "period": "Juin-juillet 2024",
+      "source_ids": [
+        "SRC-NG-043",
+        "SRC-NG-044",
+        "SRC-NG-066"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "| Nourriture | 84 % |"
+      },
+      "source_check": "source_differs",
+      "check_note": "L'étude donnait 84 % pour 2024 : c'est le résultat de l'enquête de mars 2022. La publication d'Afrobarometer sur 2024 donne 82 %."
+    },
+    {
+      "id": "NG-SOC-001.F4",
+      "statement": "97 % désapprouvent la gestion de la stabilité des prix par le gouvernement.",
+      "evidence_type": "study_result",
+      "attribution": "Afrobarometer",
+      "period": "Juin-juillet 2024",
+      "source_ids": [
+        "SRC-NG-066",
+        "SRC-NG-067"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "97 % désapprouvent la gestion de la stabilité des prix par le gouvernement (Afrobarometer 2024)"
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [],
+  "confidence": "medium",
+  "limitations": [
+    "Les taux de pauvreté récents sont des estimations de la Banque mondiale, pas une nouvelle enquête nationale.",
+    "Le sondage date de mi-2024."
+  ],
+  "last_reviewed": "2026-12-28"
+}

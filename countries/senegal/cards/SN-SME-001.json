@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "id": "SN-SME-001",
+  "country": "SN",
+  "domain": "SME",
+  "title": "Tissu économique et obstacles des entreprises",
+  "description": "Recensement de 2016 et enquête auprès des entreprises formelles.",
+  "geographic_scope": "National",
+  "population_scope": "Unités économiques ; entreprises formelles de 5 salariés ou plus pour l'enquête 2024",
+  "facts": [
+    {
+      "id": "SN-SME-001.F1",
+      "statement": "Le recensement de 2016 dénombre 407 882 unités économiques, dont 97 % informelles selon le critère de l'ANSD ou 85,4 % selon celui du BIT.",
+      "evidence_type": "official_statistic",
+      "attribution": "ANSD, RGE 2016",
+      "period": "2016",
+      "source_ids": [
+        "SRC-SN-069",
+        "SRC-SN-070",
+        "SRC-SN-071",
+        "SRC-SN-061"
+      ],
+      "evidence": {
+        "study_id": "STU-SN-01",
+        "quote": "407 882 unités économiques, dont 97 % informelles selon le critère ANSD (pas de comptabilité SYSCOA) ou 85,4 % selon le BIT"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "SN-SME-001.F2",
+      "statement": "15,2 % des unités tiennent une comptabilité, dont 80,3 % sur carnets.",
+      "evidence_type": "official_statistic",
+      "attribution": "ANSD, RGE 2016",
+      "period": "2016",
+      "source_ids": [
+        "SRC-SN-070",
+        "SRC-SN-061"
+      ],
+      "evidence": {
+        "study_id": "STU-SN-01",
+        "quote": "15,2 % tiennent une comptabilité, dont 80,3 % sur carnets"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "SN-SME-001.F3",
+      "statement": "Le financement est le premier obstacle cité par 46 % des entreprises formelles, devant l'électricité (12 %).",
+      "evidence_type": "study_result",
+      "attribution": "Banque mondiale, Enterprise Survey, 603 entreprises",
+      "period": "Juillet 2024 - mars 2025",
+      "source_ids": [
+        "SRC-SN-036"
+      ],
+      "evidence": {
+        "study_id": "STU-SN-01",
+        "quote": "Premier obstacle : le financement (46 % ; 50 % des petites), devant l'électricité (12 %)"
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [],
+  "confidence": "medium",
+  "limitations": [
+    "Le recensement des entreprises date de 2016.",
+    "L'enquête 2024 ne couvre que le secteur formel."
+  ],
+  "last_reviewed": "2026-12-28"
+}

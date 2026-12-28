@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "id": "CI-PAY-001",
+  "country": "CI",
+  "domain": "PAY",
+  "title": "Inclusion financière et mobile money",
+  "description": "Mesures concurrentes de l'accès aux services financiers.",
+  "geographic_scope": "National",
+  "population_scope": "Adultes, avec des définitions propres à chaque source",
+  "facts": [
+    {
+      "id": "CI-PAY-001.F1",
+      "statement": "Le taux d'inclusion financière de la BCEAO est de 88,7 % en 2025, monnaie électronique comprise.",
+      "evidence_type": "official_statistic",
+      "attribution": "BCEAO",
+      "period": "2025",
+      "source_ids": [
+        "SRC-CI-010",
+        "SRC-CI-008"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-01",
+        "quote": "| Taux d'inclusion financière (usage global, incluant monnaie électronique) | 88,7 % | BCEAO, rapport 2025"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CI-PAY-001.F2",
+      "statement": "La bancarisation stricte est de 37,1 % en 2025, contre 33,63 % en 2024.",
+      "evidence_type": "official_statistic",
+      "attribution": "BCEAO",
+      "period": "2024 et 2025",
+      "source_ids": [
+        "SRC-CI-008",
+        "SRC-CI-009"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-01",
+        "quote": "| Bancarisation stricte | 37,1 % (2025) ; 33,63 % (2024) | BCEAO"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CI-PAY-001.F3",
+      "statement": "53,4 % des adultes ont un compte mobile money en 2024 ; d'autres lectures de la même base citent 60,5 %.",
+      "evidence_type": "study_result",
+      "attribution": "Banque mondiale, Global Findex 2025",
+      "period": "2024",
+      "source_ids": [
+        "SRC-CI-049",
+        "SRC-CI-050",
+        "SRC-BJ-802"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-01",
+        "quote": "| Adultes avec compte mobile money | 53,4 % (2024) ; d'autres lectures citent 60,5 % | Global Findex 2025"
+      },
+      "source_check": "figures_found",
+      "check_note": "Le tableau de la Banque mondiale donne 53,4 %. Le chiffre de 60,5 % vient d'un site tiers qui cite la même enquête."
+    },
+    {
+      "id": "CI-PAY-001.F4",
+      "statement": "Une étude rapporte un taux d'utilisation du mobile money de 86,89 % de la population adulte.",
+      "evidence_type": "official_statistic",
+      "attribution": "BCEAO, rapport 2025, relayé par la presse",
+      "period": "2025",
+      "source_ids": [
+        "SRC-CI-905"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-02",
+        "quote": "Le taux d'utilisation du Mobile Money y atteint 86,89 % de la population adulte, pour 28,63 millions d'abonnements recensés par l'ARTCI"
+      },
+      "source_check": "not_checked",
+      "check_note": "Source inaccessible. Le rapport 2025 de la BCEAO donne pour la Côte d'Ivoire un taux global d'utilisation des services financiers de 88,7 % en 2025 et 86,7 % en 2024 ; 86,89 % n'y a pas été trouvé."
+    },
+    {
+      "id": "CI-PAY-001.F5",
+      "statement": "54 % des femmes ont un compte en 2024, contre 37 % en 2021.",
+      "evidence_type": "study_result",
+      "attribution": "Banque mondiale, Global Findex",
+      "period": "2021 et 2024",
+      "source_ids": [
+        "SRC-CI-052"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-01",
+        "quote": "| Femmes avec un compte | 37 % (2021) puis 54 % (2024) | Global Findex"
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [
+    {
+      "topic": "Part des adultes utilisant le mobile money",
+      "facts": [
+        "CI-PAY-001.F3",
+        "CI-PAY-001.F4"
+      ],
+      "explanation": "53,4 % (enquête auprès de personnes, 2024) contre 86,89 % (indicateur BCEAO d'utilisation, 2025). La définition et l'année diffèrent ; ne pas faire de moyenne."
+    }
+  ],
+  "confidence": "medium",
+  "limitations": [
+    "La BCEAO compte des comptes ouverts auprès des prestataires ; Findex interroge des personnes. Les deux ne se comparent pas.",
+    "La valeur Findex circule en deux versions dans les lectures secondaires."
+  ],
+  "last_reviewed": "2026-12-28"
+}

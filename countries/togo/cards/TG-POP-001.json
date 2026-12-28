@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "id": "TG-POP-001",
+  "country": "TG",
+  "domain": "POP",
+  "title": "Population et répartition régionale",
+  "description": "Recensement de 2022 et estimations concurrentes.",
+  "geographic_scope": "National",
+  "population_scope": "Résidents",
+  "facts": [
+    {
+      "id": "TG-POP-001.F1",
+      "statement": "Le recensement de 2022 compte 8 095 498 habitants : 57 % de ruraux et 42 % de moins de 15 ans.",
+      "evidence_type": "official_statistic",
+      "attribution": "INSEED, RGPH-5",
+      "period": "2022",
+      "source_ids": [
+        "SRC-TG-803",
+        "SRC-TG-002"
+      ],
+      "evidence": {
+        "study_id": "STU-TG-01",
+        "quote": "Le recensement RGPH-5 (2022) compte 8 095 498 habitants : 57 % de ruraux, 42 % de moins de 15 ans, dont 27 % vivent dans le Grand Lomé."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "TG-POP-001.F2",
+      "statement": "Le Grand Lomé compte 2 188 376 habitants, soit 27,0 % de la population.",
+      "evidence_type": "official_statistic",
+      "attribution": "INSEED, RGPH-5",
+      "period": "2022",
+      "source_ids": [
+        "SRC-TG-803"
+      ],
+      "evidence": {
+        "study_id": "STU-TG-01",
+        "quote": "| Grand Lomé (Golfe + Agoè-Nyivé) | 2 188 376 | 27,0 % |"
+      },
+      "source_check": "figures_found",
+      "check_note": "Le nombre d'habitants est dans la source ; la part de 27,0 % en est déduite."
+    },
+    {
+      "id": "TG-POP-001.F3",
+      "statement": "Le régulateur retient 8 811 993 habitants, d'après une projection de l'INSEED.",
+      "evidence_type": "official_statistic",
+      "attribution": "ARCEP, projection INSEED",
+      "period": "Deuxième trimestre 2026",
+      "source_ids": [
+        "SRC-TG-004",
+        "SRC-TG-006",
+        "SRC-TG-007"
+      ],
+      "evidence": {
+        "study_id": "STU-TG-01",
+        "quote": "L'ARCEP utilise 8 811 993 habitants (projection INSEED, deuxième trimestre 2026)."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "TG-POP-001.F4",
+      "statement": "L'ONU estime la population à 9,77 millions en octobre 2025.",
+      "evidence_type": "study_result",
+      "attribution": "ONU via DataReportal",
+      "period": "Octobre 2025",
+      "source_ids": [
+        "SRC-TG-004",
+        "SRC-TG-006",
+        "SRC-TG-007"
+      ],
+      "evidence": {
+        "study_id": "STU-TG-01",
+        "quote": "L'ONU estime la population à 9,77 millions (octobre 2025), puis à 9,98 millions (DataReportal 2027)."
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [
+    {
+      "topic": "Population totale",
+      "facts": [
+        "TG-POP-001.F3",
+        "TG-POP-001.F4"
+      ],
+      "explanation": "8,81 millions (projection nationale 2026) contre 9,77 millions (ONU 2025). L'étude recommande la base INSEED."
+    }
+  ],
+  "confidence": "medium",
+  "limitations": [
+    "L'écart entre l'INSEED et l'ONU, environ un million, modifie tous les taux de pénétration."
+  ],
+  "last_reviewed": "2026-12-28"
+}

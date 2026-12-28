@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "id": "CM-PAY-001",
+  "country": "CM",
+  "domain": "PAY",
+  "title": "Mobile money, taxes et coût entre réseaux",
+  "description": "Diffusion et frais relevés.",
+  "geographic_scope": "National",
+  "population_scope": "Personnes de 15 ans et plus ; clients MTN et Orange",
+  "facts": [
+    {
+      "id": "CM-PAY-001.F1",
+      "statement": "42,7 % des personnes de 15 ans et plus utilisent le mobile money en 2022, et 23,0 % en milieu rural.",
+      "evidence_type": "official_statistic",
+      "attribution": "INS, ECAM 5",
+      "period": "2022",
+      "source_ids": [
+        "SRC-CM-801"
+      ],
+      "evidence": {
+        "study_id": "STU-CM-01",
+        "quote": "57,5 % des individus de 15 ans et plus utilisent le Mobile Money"
+      },
+      "source_check": "source_differs",
+      "check_note": "L'étude donnait 57,5 % pour l'ensemble du pays. L'INS publie 42,7 % au niveau national et 23,0 % en milieu rural. Le chiffre de 57,5 % correspondrait au milieu urbain, d'après un extrait du dépliant de l'INS qui n'a pas pu être ouvert."
+    },
+    {
+      "id": "CM-PAY-001.F2",
+      "statement": "Transferts et retraits supportent une taxe de 0,2 % et un droit de 4 FCFA.",
+      "evidence_type": "documented_observation",
+      "attribution": "Grilles MTN et Orange citées par l'étude",
+      "period": "Décembre 2026",
+      "source_ids": [
+        "SRC-CM-808",
+        "SRC-CM-809"
+      ],
+      "evidence": {
+        "study_id": "STU-CM-01",
+        "quote": "les grilles tarifaires vérifiées au 28 décembre 2026 chez MTN et Orange appliquent toujours 0,2 % + 4 FCFA sur les transferts et retraits"
+      },
+      "source_check": "figures_found",
+      "check_note": "Vérifié pour MTN seulement, dans deux sites qui reprennent sa grille. La grille d'Orange n'a pas été lue."
+    },
+    {
+      "id": "CM-PAY-001.F3",
+      "statement": "Un transfert entre opérateurs via GIMAC coûte 264 FCFA dès 500 FCFA.",
+      "evidence_type": "documented_observation",
+      "attribution": "Grilles des opérateurs citées par l'étude",
+      "period": "2026",
+      "source_ids": [
+        "SRC-CM-808"
+      ],
+      "evidence": {
+        "study_id": "STU-CM-01",
+        "quote": "un transfert inter-opérateur via GIMAC coûte 264 FCFA dès 500 FCFA (jusqu'à 11 500 FCFA)"
+      },
+      "source_check": "figures_found",
+      "check_note": "Vérifié pour MTN seulement : 264 FCFA de 500 à 11 500 FCFA."
+    }
+  ],
+  "divergences": [],
+  "confidence": "low",
+  "limitations": [
+    "L'étude ne donne aucun lien. Les sources rattachées ont été ajoutées lors de la vérification ; les affirmations sans source restent invérifiées.",
+    "Les parts de marché viennent d'un blog marchand et ne sont pas reprises.",
+    "Les tarifs sont ceux relevés par l'étude fin 2026."
+  ],
+  "last_reviewed": "2026-12-28"
+}

@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "id": "BF-POP-001",
+  "country": "BF",
+  "domain": "POP",
+  "title": "Population, âge et urbanisation",
+  "description": "Résultats du recensement de 2019.",
+  "geographic_scope": "National",
+  "population_scope": "Résidents",
+  "facts": [
+    {
+      "id": "BF-POP-001.F1",
+      "statement": "Le recensement de 2019 compte 20 505 155 habitants, avec un âge médian de 16,1 ans.",
+      "evidence_type": "official_statistic",
+      "attribution": "INSD, RGPH 2019",
+      "period": "2019",
+      "source_ids": [
+        "SRC-BF-005"
+      ],
+      "evidence": {
+        "study_id": "STU-BF-01",
+        "quote": "20 505 155 habitants en 2019 (RGPH, INSD, résultats définitifs publiés en juin 2022) ; 51,7 % de femmes ; densité de 75,1 hab/km² ; croissance annuelle moyenne de 2,94 % ; âge moyen de 21,7 ans ; âge médian de 16,1 ans"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "BF-POP-001.F2",
+      "statement": "Le taux d'urbanisation est de 26,1 % en 2019.",
+      "evidence_type": "official_statistic",
+      "attribution": "INSD, RGPH 2019",
+      "period": "2019",
+      "source_ids": [
+        "SRC-BF-007",
+        "SRC-BF-008"
+      ],
+      "evidence": {
+        "study_id": "STU-BF-01",
+        "quote": "26,1 % (résultats définitifs) à 26,3 % (résultats préliminaires) en 2019, contre 22,7 % en 2006."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "BF-POP-001.F3",
+      "statement": "DataReportal indique 33,5 % d'urbains en 2025.",
+      "evidence_type": "study_result",
+      "attribution": "ONU via DataReportal",
+      "period": "2025",
+      "source_ids": [
+        "SRC-BF-006"
+      ],
+      "evidence": {
+        "study_id": "STU-BF-01",
+        "quote": "DataReportal indique 33,5 % d'urbains en 2025, sur la base des définitions de l'ONU."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "BF-POP-001.F4",
+      "statement": "Un ménage compte en moyenne 5,2 personnes : 4,4 en ville et 5,6 en milieu rural.",
+      "evidence_type": "official_statistic",
+      "attribution": "INSD, RGPH 2019",
+      "period": "2019",
+      "source_ids": [
+        "SRC-BF-011"
+      ],
+      "evidence": {
+        "study_id": "STU-BF-01",
+        "quote": "3 908 847 ménages en 2019, soit 5,2 personnes par ménage en moyenne (4,4 en ville, 5,6 en milieu rural)."
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [
+    {
+      "topic": "Taux d'urbanisation",
+      "facts": [
+        "BF-POP-001.F2",
+        "BF-POP-001.F3"
+      ],
+      "explanation": "26,1 % (recensement) contre 33,5 % (définition de l'ONU)."
+    }
+  ],
+  "confidence": "medium",
+  "limitations": [
+    "Recensement de 2019 : les déplacements liés à l'insécurité ont modifié la répartition depuis.",
+    "Les statistiques régionales suivent l'ancien découpage en 13 régions, remplacé en juillet 2025."
+  ],
+  "last_reviewed": "2026-12-28"
+}

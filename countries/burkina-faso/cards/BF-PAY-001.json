@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0",
+  "id": "BF-PAY-001",
+  "country": "BF",
+  "domain": "PAY",
+  "title": "Inclusion financière : comptes ou personnes",
+  "description": "Mesures concurrentes et opérateurs présents.",
+  "geographic_scope": "National",
+  "population_scope": "Comptes (BCEAO) ; femmes et hommes adultes (Banque mondiale)",
+  "facts": [
+    {
+      "id": "BF-PAY-001.F1",
+      "statement": "Le taux d'inclusion financière de la BCEAO est de 79,7 % en 2024.",
+      "evidence_type": "official_statistic",
+      "attribution": "BCEAO",
+      "period": "2024",
+      "source_ids": [
+        "SRC-BF-052",
+        "SRC-BF-053",
+        "SRC-CI-008"
+      ],
+      "evidence": {
+        "study_id": "STU-BF-01",
+        "quote": "79,7 % en 2024 (BCEAO, tableau de bord), contre 73,6 % en moyenne dans l'UEMOA."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "BF-PAY-001.F2",
+      "statement": "17,3 % des femmes et 34,4 % des hommes détiennent un compte financier.",
+      "evidence_type": "study_result",
+      "attribution": "Banque mondiale, rapport genre",
+      "period": "2024-2025",
+      "source_ids": [
+        "SRC-BF-056"
+      ],
+      "evidence": {
+        "study_id": "STU-BF-01",
+        "quote": "17,3 % des femmes et 34,4 % des hommes détiennent un compte financier"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "BF-PAY-001.F3",
+      "statement": "La bancarisation stricte est de 23,4 % en 2024.",
+      "evidence_type": "official_statistic",
+      "attribution": "BCEAO",
+      "period": "2024",
+      "source_ids": [
+        "SRC-CI-008"
+      ],
+      "evidence": {
+        "study_id": "STU-BF-01",
+        "quote": "23,4 % en 2024 selon le rapport annuel de la BCEAO sur l'inclusion financière dans l'UEMOA"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "BF-PAY-001.F4",
+      "statement": "La part du cash dans les paiements n'est pas mesurée au niveau national.",
+      "evidence_type": "unknown",
+      "attribution": "Constat de l'étude",
+      "period": null,
+      "source_ids": [],
+      "evidence": {
+        "study_id": "STU-BF-01",
+        "quote": "Aucune mesure nationale de la part du cash n'a été trouvée [I]."
+      },
+      "source_check": "not_checked"
+    }
+  ],
+  "divergences": [
+    {
+      "topic": "Accès à un compte",
+      "facts": [
+        "BF-PAY-001.F1",
+        "BF-PAY-001.F2"
+      ],
+      "explanation": "79,7 % (comptes) contre 17,3 % des femmes et 34,4 % des hommes (personnes). Unités différentes."
+    }
+  ],
+  "confidence": "medium",
+  "limitations": [
+    "La BCEAO compte des comptes, avec des doublons ; la Banque mondiale interroge des personnes.",
+    "Les parts de marché proviennent de blogs commerciaux et ne sont pas reprises."
+  ],
+  "last_reviewed": "2026-12-28"
+}

@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "id": "BJ-DIG-001",
+  "country": "BJ",
+  "domain": "DIG",
+  "title": "Internet et réseaux sociaux",
+  "description": "Part des internautes et biais de genre des audiences.",
+  "geographic_scope": "National",
+  "population_scope": "Population totale",
+  "facts": [
+    {
+      "id": "BJ-DIG-001.F1",
+      "statement": "4,80 millions de personnes utilisent Internet en octobre 2025 (32,2 %) ; 67,8 % des habitants sont hors ligne.",
+      "evidence_type": "study_result",
+      "attribution": "DataReportal",
+      "period": "Octobre 2025",
+      "source_ids": [
+        "SRC-BJ-003"
+      ],
+      "evidence": {
+        "study_id": "STU-BJ-01",
+        "quote": "Internautes : 4,80 millions (32,2 %) en octobre 2025. 67,8 % des habitants sont hors ligne"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "BJ-DIG-001.F2",
+      "statement": "L'ARCEP compte 10 624 169 abonnements actifs à l'internet mobile au 30 septembre 2025.",
+      "evidence_type": "official_statistic",
+      "attribution": "ARCEP Bénin",
+      "period": "30 septembre 2025",
+      "source_ids": [
+        "SRC-BJ-082"
+      ],
+      "evidence": {
+        "study_id": "STU-BJ-01",
+        "quote": "Abonnements actifs à l'internet mobile (ARCEP, 30 septembre 2025) : 10 624 169"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "BJ-DIG-001.F3",
+      "statement": "60 % des utilisateurs de réseaux sociaux sont des hommes.",
+      "evidence_type": "study_result",
+      "attribution": "DataReportal",
+      "period": "Octobre 2025",
+      "source_ids": [
+        "SRC-BJ-003"
+      ],
+      "evidence": {
+        "study_id": "STU-BJ-01",
+        "quote": "Les audiences sociales sont masculines : 60 % d'hommes parmi les utilisateurs de réseaux sociaux (octobre 2025)"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "BJ-DIG-001.F4",
+      "statement": "TikTok, WhatsApp et YouTube n'ont pas de chiffre d'audience publié pour le Bénin dans les sources consultées.",
+      "evidence_type": "unknown",
+      "attribution": "Constat de l'étude",
+      "period": null,
+      "source_ids": [],
+      "evidence": {
+        "study_id": "STU-BJ-01",
+        "quote": "TikTok, WhatsApp et YouTube n'ont pas de chiffre d'audience publié pour le Bénin dans les sources consultées."
+      },
+      "source_check": "not_checked"
+    }
+  ],
+  "divergences": [
+    {
+      "topic": "Internautes et abonnements",
+      "facts": [
+        "BJ-DIG-001.F1",
+        "BJ-DIG-001.F2"
+      ],
+      "explanation": "4,80 millions de personnes contre 10,6 millions de lignes : unités différentes."
+    }
+  ],
+  "confidence": "medium",
+  "limitations": [
+    "Les audiences publicitaires ne comptent pas des personnes uniques.",
+    "TikTok, WhatsApp et YouTube ne sont pas mesurés."
+  ],
+  "last_reviewed": "2026-12-28"
+}

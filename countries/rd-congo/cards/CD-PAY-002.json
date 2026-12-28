@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "id": "CD-PAY-002",
+  "country": "CD",
+  "domain": "PAY",
+  "title": "Double monnaie : dollar et franc congolais",
+  "description": "Rôle de chaque monnaie et taux de change.",
+  "geographic_scope": "National ; Kinshasa pour le marché parallèle",
+  "population_scope": "Ménages et commerçants",
+  "facts": [
+    {
+      "id": "CD-PAY-002.F1",
+      "statement": "Les gros montants sont libellés en dollars ; le franc congolais sert aux dépenses quotidiennes.",
+      "evidence_type": "documented_observation",
+      "attribution": "Source citée par l'étude",
+      "period": null,
+      "source_ids": [
+        "SRC-CD-041"
+      ],
+      "evidence": {
+        "study_id": "STU-CD-01",
+        "quote": "Les gros montants (loyers, électronique, prix en ligne) sont libellés en USD ; le CDF sert pour la petite monnaie et les dépenses quotidiennes."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CD-PAY-002.F2",
+      "statement": "87 % de l'argent déposé resterait en dollars.",
+      "evidence_type": "documented_observation",
+      "attribution": "beto.cd, source unique",
+      "period": "2026",
+      "source_ids": [
+        "SRC-CD-042"
+      ],
+      "evidence": {
+        "study_id": "STU-CD-01",
+        "quote": "Selon beto.cd, 87 % de l'argent déposé reste en dollars."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CD-PAY-002.F3",
+      "statement": "Le cours officiel est de 2 269,5 francs congolais pour 1 dollar le 25 décembre 2026.",
+      "evidence_type": "official_statistic",
+      "attribution": "Banque centrale du Congo",
+      "period": "25 décembre 2026",
+      "source_ids": [],
+      "evidence": {
+        "study_id": "STU-CD-01",
+        "quote": "Le cours officiel de la BCC est de 2 269,5 CDF pour 1 USD au 25/12/2026"
+      },
+      "source_check": "not_checked",
+      "check_note": "Le site de la Banque centrale n'affiche que le cours du jour ; celui du 25 décembre n'a pas été retrouvé."
+    }
+  ],
+  "divergences": [],
+  "confidence": "medium",
+  "limitations": [
+    "La part des dépôts en dollars vient d'une source unique.",
+    "Le taux officiel diffère du taux de rue et change vite."
+  ],
+  "last_reviewed": "2026-12-28"
+}

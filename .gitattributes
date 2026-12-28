@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# Études archivées octet par octet : leur empreinte SHA-256 est contrôlée.
+sources/research/STU-* -text

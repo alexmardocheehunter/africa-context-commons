@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "id": "XX-DOM-000",
+  "country": "XX",
+  "domain": "DOM",
+  "title": "Titre court et factuel",
+  "description": "Ce que couvre la fiche, en une phrase.",
+  "geographic_scope": "National, région ou ville réellement étudiée",
+  "population_scope": "Population réellement étudiée",
+  "facts": [
+    {
+      "id": "XX-DOM-000.F1",
+      "statement": "Une seule affirmation, avec ses chiffres exacts.",
+      "evidence_type": "official_statistic",
+      "attribution": "Organisme à l'origine de la donnée, et relais éventuel",
+      "period": "Période d'observation, ou null",
+      "source_ids": ["SRC-XX-000"],
+      "evidence": {
+        "study_id": "STU-XX-00",
+        "quote": "Extrait exact, sur une seule ligne, du document archivé"
+      },
+      "source_check": "not_checked"
+    }
+  ],
+  "divergences": [],
+  "confidence": "low",
+  "limitations": ["Ce que cette fiche ne permet pas de conclure."],
+  "last_reviewed": "AAAA-MM-JJ"
+}

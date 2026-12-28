@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "study.schema.json",
+  "title": "Document de recherche archivé",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "country", "file", "original_filename", "sha256", "origin", "origin_basis", "document_date", "status", "listed_sources", "topics", "limitations"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^STU-[A-Z]{2}-[0-9]{2}$" },
+    "country": { "type": "string", "pattern": "^[A-Z]{2}$" },
+    "file": { "type": "string" },
+    "original_filename": { "type": "string" },
+    "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "origin": { "type": "string" },
+    "origin_basis": { "type": "string" },
+    "document_date": { "type": "string" },
+    "status": { "enum": ["complete", "provisional", "incomplete"] },
+    "listed_sources": { "type": "integer", "minimum": 0 },
+    "topics": { "type": "array", "items": { "type": "string" } },
+    "limitations": { "type": "array", "items": { "type": "string" } }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "id": "NG-CONS-001",
+  "country": "NG",
+  "domain": "CONS",
+  "title": "Acheter en ligne : écart entre commande et réception",
+  "description": "Expérience et plaintes des acheteurs en ligne.",
+  "geographic_scope": "National, surtout urbain",
+  "population_scope": "Acheteurs en ligne ; plaignants",
+  "facts": [
+    {
+      "id": "NG-CONS-001.F1",
+      "statement": "Chez 386 acheteurs en ligne, l'écart entre produit commandé et produit reçu est corrélé négativement à la confiance (r = −0,62).",
+      "evidence_type": "study_result",
+      "attribution": "Akisanmi, IJMCS",
+      "period": "Publié en 2025",
+      "source_ids": [
+        "SRC-NG-074"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "Étude sur 386 acheteurs en ligne (Jumia, Konga, Temu, vendeurs WhatsApp/Instagram/Facebook) : l'écart produit commandé / produit reçu est fréquent (moyenne 3,97/5). Il est corrélé négativement à la confiance (r = −0,62)"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "NG-CONS-001.F2",
+      "statement": "Environ 24 % des répondants disaient avoir été arnaqués en achetant sur les réseaux sociaux.",
+      "evidence_type": "study_result",
+      "attribution": "Enquête TechCabal",
+      "period": "2022",
+      "source_ids": [
+        "SRC-NG-075"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "environ 24 % des répondants disaient avoir été arnaqués en achetant sur les réseaux sociaux"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "NG-CONS-001.F3",
+      "statement": "L'autorité de la consommation a reçu 412 plaintes sur l'e-commerce entre mars et août 2025, contre 3 173 pour la banque.",
+      "evidence_type": "official_statistic",
+      "attribution": "FCCPC, relayée par la presse",
+      "period": "Mars-août 2025",
+      "source_ids": [
+        "SRC-NG-076",
+        "SRC-NG-077"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "FCCPC (mars-août 2025) : 412 plaintes e-commerce, « faibles en valeur mais fréquentes » (retards, remboursements, contrefaçons). Les autres secteurs reçoivent davantage de plaintes : banque 3 173"
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [],
+  "confidence": "low",
+  "limitations": [
+    "L'étude de 386 acheteurs vient d'une revue de rang modeste.",
+    "La préférence de 70 % pour le paiement à la livraison est contredite par d'autres estimations et n'est pas reprise.",
+    "L'enquête TechCabal date de 2022."
+  ],
+  "last_reviewed": "2026-12-28"
+}

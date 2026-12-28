@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0",
+  "id": "NG-WORK-001",
+  "country": "NG",
+  "domain": "WORK",
+  "title": "Emploi informel et chômage",
+  "description": "Poids de l'informel et rupture de méthode sur le chômage.",
+  "geographic_scope": "National",
+  "population_scope": "Population active",
+  "facts": [
+    {
+      "id": "NG-WORK-001.F1",
+      "statement": "L'emploi informel représente 92,7 % de l'emploi au deuxième trimestre 2023.",
+      "evidence_type": "official_statistic",
+      "attribution": "NBS, NLFS",
+      "period": "Deuxième trimestre 2023",
+      "source_ids": [
+        "SRC-NG-001",
+        "SRC-NG-803"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "emploi informel à 92,7 % (NLFS T2 2023)"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "NG-WORK-001.F2",
+      "statement": "85,6 % des actifs occupés sont indépendants.",
+      "evidence_type": "official_statistic",
+      "attribution": "NBS, repris par l'ADSR",
+      "period": "Deuxième trimestre 2024",
+      "source_ids": [
+        "SRC-NG-019",
+        "SRC-NG-802"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "85,6 % des actifs occupés sont indépendants (ADSR d'après NBS T2 2024)"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "NG-WORK-001.F3",
+      "statement": "Le chômage officiel est de 5,3 % au premier trimestre 2024, selon la méthode alignée sur l'OIT.",
+      "evidence_type": "official_statistic",
+      "attribution": "NBS, NLFS",
+      "period": "Premier trimestre 2024",
+      "source_ids": [
+        "SRC-NG-010",
+        "SRC-NG-011",
+        "SRC-NG-801",
+        "SRC-NG-802"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "Le chômage officiel (4,3 % au T1 2024) n'est pas comparable avec l'ancien chiffre de 33,3 % (T4 2020), car la méthodologie a changé fin 2022 pour s'aligner sur l'OIT"
+      },
+      "source_check": "source_differs",
+      "check_note": "L'étude donnait 4,3 % pour ce trimestre. Les rapports de la NBS donnent 5,3 % au premier trimestre et 4,3 % au deuxième."
+    },
+    {
+      "id": "NG-WORK-001.F4",
+      "statement": "L'ancienne méthode donnait 33,3 % de chômage au quatrième trimestre 2020.",
+      "evidence_type": "official_statistic",
+      "attribution": "NBS, ancienne méthode",
+      "period": "Quatrième trimestre 2020",
+      "source_ids": [
+        "SRC-NG-010",
+        "SRC-NG-011"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "l'ancien chiffre de 33,3 % (T4 2020)"
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [
+    {
+      "topic": "Chômage",
+      "facts": [
+        "NG-WORK-001.F3",
+        "NG-WORK-001.F4"
+      ],
+      "explanation": "La baisse apparente vient surtout du changement de méthode, pas d'une amélioration mesurée."
+    }
+  ],
+  "confidence": "medium",
+  "limitations": [
+    "La mesure du chômage a changé fin 2022 : les séries ne se comparent pas.",
+    "Aucune donnée récente sur le recrutement ou les relations de travail."
+  ],
+  "last_reviewed": "2026-12-28"
+}

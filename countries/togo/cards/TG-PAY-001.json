@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "TG-PAY-001",
+  "country": "TG",
+  "domain": "PAY",
+  "title": "Le duopole du mobile money",
+  "description": "Mixx by Yas et Flooz : abonnés, valeur et frais.",
+  "geographic_scope": "National",
+  "population_scope": "Abonnés au mobile money",
+  "facts": [
+    {
+      "id": "TG-PAY-001.F1",
+      "statement": "Mixx by Yas détient 55,4 % des abonnés et Flooz 44,6 %.",
+      "evidence_type": "official_statistic",
+      "attribution": "ARCEP, relayée par Togo First",
+      "period": "Troisième trimestre 2026",
+      "source_ids": [],
+      "evidence": {
+        "study_id": "STU-TG-01",
+        "quote": "| Part des abonnés | 55,4 % | 44,6 % (41,7 % un an plus tôt) | Togo First, 3e trim. 2026 |"
+      },
+      "source_check": "not_checked",
+      "check_note": "Parts non retrouvées pour ce trimestre."
+    },
+    {
+      "id": "TG-PAY-001.F2",
+      "statement": "Mixx by Yas représente 66,4 % de la valeur des transactions.",
+      "evidence_type": "official_statistic",
+      "attribution": "ARCEP, relayée par Togo First",
+      "period": "Troisième trimestre 2026",
+      "source_ids": [
+        "SRC-TG-802"
+      ],
+      "evidence": {
+        "study_id": "STU-TG-01",
+        "quote": "| Part de la valeur des transactions | 66,4 % (1 426 milliards FCFA)"
+      },
+      "source_check": "figures_found",
+      "check_note": "Calculé : 1 426 milliards FCFA pour Mixx et 719 pour Flooz, soit 66,5 %. L'étude arrondit à 66,4 %."
+    },
+    {
+      "id": "TG-PAY-001.F3",
+      "statement": "Un retrait de 5 000 FCFA coûte 100 FCFA chez les deux opérateurs.",
+      "evidence_type": "documented_observation",
+      "attribution": "Grilles des opérateurs",
+      "period": "2025-2026",
+      "source_ids": [
+        "SRC-TG-037",
+        "SRC-TG-806"
+      ],
+      "evidence": {
+        "study_id": "STU-TG-01",
+        "quote": "| Retrait de 5 000 FCFA | 100 FCFA | 100 FCFA | Grilles des opérateurs, 2025-2026 |"
+      },
+      "source_check": "figures_found",
+      "check_note": "Lu dans des sites tiers qui reprennent les grilles, pas chez les opérateurs."
+    },
+    {
+      "id": "TG-PAY-001.F4",
+      "statement": "Le mobile money compte 4 957 338 abonnés au troisième trimestre 2025, soit 57,17 % de pénétration.",
+      "evidence_type": "official_statistic",
+      "attribution": "ARCEP Togo",
+      "period": "Troisième trimestre 2025",
+      "source_ids": [
+        "SRC-TG-801"
+      ],
+      "evidence": {
+        "study_id": "STU-TG-01",
+        "quote": "4 957 338 abonnés au mobile money (+21,2 % sur un an, pénétration de 57,17 %, ARCEP)"
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [],
+  "confidence": "medium",
+  "limitations": [
+    "Les frais sont ceux des grilles 2025-2026 ; le site et la grille PDF de Mixx se contredisent sur les transferts gratuits.",
+    "Un guide commercial inverse les propriétaires des deux services : ne pas l'utiliser."
+  ],
+  "last_reviewed": "2026-12-28"
+}

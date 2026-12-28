@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "id": "NG-DIG-001",
+  "country": "NG",
+  "domain": "DIG",
+  "title": "Internet, téléphone et réseaux",
+  "description": "Internautes, abonnements et équipement.",
+  "geographic_scope": "National",
+  "population_scope": "Population totale ; ménages et femmes pour la NDHS",
+  "facts": [
+    {
+      "id": "NG-DIG-001.F1",
+      "statement": "116 millions de personnes utilisent Internet fin 2026, soit 47,5 % de la population.",
+      "evidence_type": "study_result",
+      "attribution": "DataReportal",
+      "period": "Octobre 2026",
+      "source_ids": [
+        "SRC-NG-005",
+        "SRC-NG-095"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "Fin 2026 : 116 millions d'internautes (47,5 %) et 61,4 millions d'identités sociales (25,2 %)."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "NG-DIG-001.F2",
+      "statement": "Le régulateur compte 130,25 millions d'abonnements haut débit en octobre 2026.",
+      "evidence_type": "official_statistic",
+      "attribution": "NCC",
+      "period": "Octobre 2026",
+      "source_ids": [
+        "SRC-NG-091"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "Octobre 2026 : pénétration du haut débit de 60,08 % (130,25 millions d'abonnements)"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "NG-DIG-001.F3",
+      "statement": "36,22 % des abonnements mobiles sont encore en 2G.",
+      "evidence_type": "official_statistic",
+      "attribution": "NCC",
+      "period": "Octobre 2026",
+      "source_ids": [
+        "SRC-NG-091"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "Répartition des abonnements mobiles : 4G 54,51 %, 2G 36,22 %, 5G 5,25 %, 3G 4,02 %."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "NG-DIG-001.F4",
+      "statement": "62 % des femmes ont un téléphone, mais 30 % seulement un smartphone.",
+      "evidence_type": "official_statistic",
+      "attribution": "NDHS 2023-24",
+      "period": "Décembre 2023 - mai 2024",
+      "source_ids": [
+        "SRC-NG-014"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "62 % des femmes ont un téléphone, mais 30 % seulement un smartphone."
+      },
+      "source_check": "figures_found",
+      "check_note": "L'enquête porte sur les femmes de 15 à 49 ans."
+    },
+    {
+      "id": "NG-DIG-001.F5",
+      "statement": "96,8 % des internautes de 16 ans et plus ont utilisé WhatsApp le mois précédent.",
+      "evidence_type": "study_result",
+      "attribution": "GWI via DataReportal",
+      "period": "Deuxième trimestre 2026",
+      "source_ids": [
+        "SRC-NG-095"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "WhatsApp a été utilisé le mois précédent par 96,8 % des internautes de 16 ans et plus selon l'enquête GWI du T2 2026"
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [
+    {
+      "topic": "Internautes et abonnements",
+      "facts": [
+        "NG-DIG-001.F1",
+        "NG-DIG-001.F2"
+      ],
+      "explanation": "116 millions de personnes contre 130 millions de lignes : unités différentes."
+    }
+  ],
+  "confidence": "medium",
+  "limitations": [
+    "Les abonnements ne sont pas des personnes.",
+    "Les données par sexe datent de 2023-2024."
+  ],
+  "last_reviewed": "2026-12-28"
+}

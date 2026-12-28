@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "id": "NG-LANG-001",
+  "country": "NG",
+  "domain": "LANG",
+  "title": "Anglais, pidgin et grandes langues",
+  "description": "Statut des langues et termes attestés.",
+  "geographic_scope": "National ; pidgin surtout urbain et méridional",
+  "population_scope": "Locuteurs du pidgin nigérian et des grandes langues",
+  "facts": [
+    {
+      "id": "NG-LANG-001.F1",
+      "statement": "Le pays compte plus de 500 langues.",
+      "evidence_type": "study_result",
+      "attribution": "NaijaSenti",
+      "period": null,
+      "source_ids": [
+        "SRC-NG-103",
+        "SRC-NG-104"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "Plus de 500 langues (NaijaSenti mentionne 522)"
+      },
+      "source_check": "figures_found",
+      "check_note": "L'article NaijaSenti donne plus de 522 langues."
+    },
+    {
+      "id": "NG-LANG-001.F2",
+      "statement": "L'anglais est la langue officielle.",
+      "evidence_type": "documented_observation",
+      "attribution": "Synthèse de l'étude",
+      "period": null,
+      "source_ids": [
+        "SRC-NG-806"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "Langue officielle : anglais"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "NG-LANG-001.F3",
+      "statement": "Le pidgin nigérian est une langue commune entre groupes, surtout urbaine et méridionale, présente jusque sur les marchés de Zaria.",
+      "evidence_type": "study_result",
+      "attribution": "Études linguistiques",
+      "period": null,
+      "source_ids": [
+        "SRC-NG-103",
+        "SRC-NG-105",
+        "SRC-NG-106"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "lingua franca interethnique, surtout urbaine et méridionale, mais présente jusque sur les marchés de Zaria"
+      },
+      "source_check": "not_checked",
+      "check_note": "Retrouvé en partie : l'article NaijaSenti décrit le pidgin comme langue commune entre régions. Le caractère urbain et méridional et les marchés de Zaria n'ont pas été vérifiés, faute d'accès aux deux autres sources."
+    },
+    {
+      "id": "NG-LANG-001.F4",
+      "statement": "« Abeg » signifie « s'il te plaît ».",
+      "evidence_type": "documented_observation",
+      "attribution": "Lexique de l'étude",
+      "period": null,
+      "source_ids": [
+        "SRC-NG-108"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "| Abeg | s'il te plaît (souvent impératif atténué)"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "NG-LANG-001.F5",
+      "statement": "« No wahala » signifie « pas de problème ».",
+      "evidence_type": "documented_observation",
+      "attribution": "Lexique de l'étude",
+      "period": null,
+      "source_ids": [
+        "SRC-NG-807"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "| Wahala / No wahala | problème / pas de problème, d'accord"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "NG-LANG-001.F6",
+      "statement": "« Japa » vient du yoruba et désigne le départ à l'étranger.",
+      "evidence_type": "documented_observation",
+      "attribution": "Lexique de l'étude",
+      "period": null,
+      "source_ids": [
+        "SRC-NG-018"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "| Japa (yoruba) | fuir, émigrer | projet de départ |"
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [],
+  "confidence": "medium",
+  "limitations": [
+    "Le nombre de locuteurs du pidgin varie fortement selon les sources et n'est pas repris.",
+    "Ne pas attribuer une expression yoruba ou igbo à un locuteur haoussa, ni l'inverse.",
+    "Termes à faire valider par des locuteurs."
+  ],
+  "last_reviewed": "2026-12-28"
+}

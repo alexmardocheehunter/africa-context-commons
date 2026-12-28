@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "id": "BJ-PAY-002",
+  "country": "BJ",
+  "domain": "PAY",
+  "title": "Frais de retrait du mobile money",
+  "description": "Hausse de juillet 2025.",
+  "geographic_scope": "National",
+  "population_scope": "Clients MTN et Moov",
+  "facts": [
+    {
+      "id": "BJ-PAY-002.F1",
+      "statement": "MTN et Moov ont relevé leurs frais de retrait sur les petites tranches le 4 juillet 2025.",
+      "evidence_type": "documented_observation",
+      "attribution": "Presse, d'après les opérateurs",
+      "period": "Juillet 2025",
+      "source_ids": [
+        "SRC-BJ-002"
+      ],
+      "evidence": {
+        "study_id": "STU-BJ-01",
+        "quote": "Depuis le 4 juillet 2025, MTN et Moov ont relevé leurs frais de retrait sur les petites tranches."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "BJ-PAY-002.F2",
+      "statement": "Un retrait de 501 à 5 000 FCFA coûte 125 FCFA.",
+      "evidence_type": "documented_observation",
+      "attribution": "Le Patriote Bénin, d'après MTN Bénin",
+      "period": "Juillet 2025",
+      "source_ids": [
+        "SRC-BJ-002"
+      ],
+      "evidence": {
+        "study_id": "STU-BJ-01",
+        "quote": "| 501-5 000 FCFA | 125 FCFA |"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "BJ-PAY-002.F3",
+      "statement": "Un retrait de 5 001 à 10 000 FCFA coûte 225 FCFA.",
+      "evidence_type": "documented_observation",
+      "attribution": "Le Patriote Bénin, d'après MTN Bénin",
+      "period": "Juillet 2025",
+      "source_ids": [
+        "SRC-BJ-002"
+      ],
+      "evidence": {
+        "study_id": "STU-BJ-01",
+        "quote": "| 5 001-10 000 FCFA | 225 FCFA |"
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [],
+  "confidence": "low",
+  "limitations": [
+    "Grille relayée par la presse d'après le site de l'opérateur ; elle a pu changer depuis.",
+    "Les réactions des usagers ne sont pas chiffrées."
+  ],
+  "last_reviewed": "2026-12-28"
+}

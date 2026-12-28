@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "id": "SN-LANG-001",
+  "country": "SN",
+  "domain": "LANG",
+  "title": "Langues parlées et wolof urbain",
+  "description": "Langues déclarées au recensement et alternance wolof-français.",
+  "geographic_scope": "National pour le recensement ; Dakar pour le wolof urbain",
+  "population_scope": "Population de 3 ans et plus ; bilingues urbains",
+  "facts": [
+    {
+      "id": "SN-LANG-001.F1",
+      "statement": "Les langues nationales sont la langue principale de 97,6 % des 3 ans et plus.",
+      "evidence_type": "official_statistic",
+      "attribution": "ANSD, RGPH-5",
+      "period": "2023",
+      "source_ids": [
+        "SRC-SN-098"
+      ],
+      "evidence": {
+        "study_id": "STU-SN-01",
+        "quote": "les langues nationales sont la langue principale de 97,6 % des 3 ans et plus (RGPH-5)."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "SN-LANG-001.F2",
+      "statement": "Première langue déclarée : wolof 53,5 %, pulaar 26,2 %, sereer 9,6 %, joola 2,9 %.",
+      "evidence_type": "official_statistic",
+      "attribution": "ANSD, RGPH-5, rapport provisoire",
+      "period": "2023",
+      "source_ids": [
+        "SRC-SN-099",
+        "SRC-SN-100"
+      ],
+      "evidence": {
+        "study_id": "STU-SN-01",
+        "quote": "Première langue : wolof 53,5 % (8,5 millions), pulaar 26,2 %, sereer 9,6 %, joola 2,9 % (RGPH-5, rapport provisoire)."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "SN-LANG-001.F3",
+      "statement": "À Dakar, l'alternance wolof-français est le mode de parole le plus courant des bilingues urbains.",
+      "evidence_type": "study_result",
+      "attribution": "Swigart ; Thiam ; Dreyfus",
+      "period": "Années 1990 surtout",
+      "source_ids": [
+        "SRC-SN-105",
+        "SRC-SN-106"
+      ],
+      "evidence": {
+        "study_id": "STU-SN-01",
+        "quote": "est le mode de parole le plus courant des bilingues urbains ; Swigart y voit un troisième code."
+      },
+      "source_check": "not_checked",
+      "check_note": "Retrouvé en partie : l'article de Dreyfus et Juillard décrit une grande diffusion du discours mixte wolof-français chez les jeunes scolarisés étudiés. Il ne dit pas, dans les passages lus, que c'est le mode de parole le plus courant des bilingues urbains. L'autre source est inaccessible."
+    }
+  ],
+  "divergences": [],
+  "confidence": "medium",
+  "limitations": [
+    "Les chiffres de première langue viennent d'un rapport provisoire et sont contestés par une tribune, sans preuve de biais.",
+    "Les études sur le wolof urbain datent surtout des années 1990.",
+    "Ne pas prêter d'expressions wolof à un locuteur pulaar, sereer ou joola."
+  ],
+  "last_reviewed": "2026-12-28"
+}

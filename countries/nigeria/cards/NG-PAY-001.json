@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "NG-PAY-001",
+  "country": "NG",
+  "domain": "PAY",
+  "title": "Inclusion financière et écarts régionaux",
+  "description": "Accès aux services financiers formels et informels.",
+  "geographic_scope": "National et zones géopolitiques",
+  "population_scope": "Adultes de 18 ans et plus",
+  "facts": [
+    {
+      "id": "NG-PAY-001.F1",
+      "statement": "En 2023, 64 % des adultes ont accès à un service financier formel et 26 % sont exclus.",
+      "evidence_type": "study_result",
+      "attribution": "EFInA, A2F 2023",
+      "period": "2023",
+      "source_ids": [
+        "SRC-NG-023",
+        "SRC-NG-046",
+        "SRC-NG-047"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "inclusion formelle de 64 % (56 % en 2020) ; inclusion totale de 74 % ; exclusion de 26 %"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "NG-PAY-001.F2",
+      "statement": "52 % des adultes sont bancarisés, contre 51 % en 2020.",
+      "evidence_type": "study_result",
+      "attribution": "EFInA, A2F 2023",
+      "period": "2023",
+      "source_ids": [
+        "SRC-NG-024"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "part bancarisée quasi stable à 52 % (51 % en 2020)"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "NG-PAY-001.F3",
+      "statement": "L'exclusion atteint 47 % dans le Nord-Ouest contre 5 % dans le Sud-Ouest.",
+      "evidence_type": "study_result",
+      "attribution": "EFInA, A2F 2023",
+      "period": "2023",
+      "source_ids": [
+        "SRC-NG-023",
+        "SRC-NG-024"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "exclusion financière : 47 % dans le Nord-Ouest et 38 % dans le Nord-Est, contre 5 % dans le Sud-Ouest et 10 % dans le Sud-Sud (EFInA 2023)"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "NG-PAY-001.F4",
+      "statement": "54 % des adultes utilisent des agents financiers, contre 4,4 % en 2018.",
+      "evidence_type": "study_result",
+      "attribution": "EFInA, A2F 2023",
+      "period": "2023",
+      "source_ids": [
+        "SRC-NG-046"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "54 % utilisent des agents financiers (4,4 % en 2018)"
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [],
+  "confidence": "medium",
+  "limitations": [
+    "Données de 2023 ; les résultats de l'enquête 2026 n'ont pas été trouvés."
+  ],
+  "last_reviewed": "2026-12-28"
+}

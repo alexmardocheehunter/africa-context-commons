@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "id": "CD-DIG-002",
+  "country": "CD",
+  "domain": "DIG",
+  "title": "IA chez les étudiants de Kinshasa",
+  "description": "Usage de l'IA dans une université.",
+  "geographic_scope": "Université de Kinshasa",
+  "population_scope": "390 étudiants",
+  "facts": [
+    {
+      "id": "CD-DIG-002.F1",
+      "statement": "Dans une enquête auprès de 390 étudiants, ChatGPT est l'outil d'IA le plus cité (71,8 %), devant les traducteurs automatiques (59,1 %), Grammarly (46,3 %) et GitHub Copilot (21,5 %).",
+      "evidence_type": "study_result",
+      "attribution": "Enquête UNIKIN, GSJ",
+      "period": "Publié en mars 2026",
+      "source_ids": [
+        "SRC-CD-095"
+      ],
+      "evidence": {
+        "study_id": "STU-CD-01",
+        "quote": "Une enquête menée auprès de 390 étudiants de l'UNIKIN (GSJ, mars 2026) place ChatGPT loin devant, suivi des traducteurs automatiques, de Grammarly puis de GitHub Copilot."
+      },
+      "source_check": "source_differs",
+      "check_note": "L'étude place ChatGPT « loin devant ». L'article donne 71,8 % contre 59,1 % pour les traducteurs, 46,3 % pour Grammarly et 21,5 % pour Copilot, sur 298 répondants à cette question."
+    }
+  ],
+  "divergences": [],
+  "confidence": "low",
+  "limitations": [
+    "Une seule université et une revue peu sélective : ne pas étendre au reste de la population."
+  ],
+  "last_reviewed": "2026-12-28"
+}

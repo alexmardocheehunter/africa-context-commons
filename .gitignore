@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.DS_Store
+Thumbs.db
+
+# Études de départ : elles nomment des personnes et citent des tiers. Ne jamais les publier.
+sources/research/

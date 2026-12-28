@@ -1,0 +1,749 @@
+[
+ {
+  "id": "BJ-DIG-001",
+  "country": "BJ",
+  "domain": "DIG",
+  "title": "Internet et réseaux sociaux",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/benin/cards/BJ-DIG-001.json"
+ },
+ {
+  "id": "BJ-LANG-001",
+  "country": "BJ",
+  "domain": "LANG",
+  "title": "Expressions du français béninois",
+  "confidence": "low",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/benin/cards/BJ-LANG-001.json"
+ },
+ {
+  "id": "BJ-LIFE-001",
+  "country": "BJ",
+  "domain": "LIFE",
+  "title": "Zémidjan et carburant au jour le jour",
+  "confidence": "low",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/benin/cards/BJ-LIFE-001.json"
+ },
+ {
+  "id": "BJ-PAY-001",
+  "country": "BJ",
+  "domain": "PAY",
+  "title": "Marché du mobile money",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/benin/cards/BJ-PAY-001.json"
+ },
+ {
+  "id": "BJ-PAY-002",
+  "country": "BJ",
+  "domain": "PAY",
+  "title": "Frais de retrait du mobile money",
+  "confidence": "low",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/benin/cards/BJ-PAY-002.json"
+ },
+ {
+  "id": "BJ-POP-001",
+  "country": "BJ",
+  "domain": "POP",
+  "title": "Population et ménages",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/benin/cards/BJ-POP-001.json"
+ },
+ {
+  "id": "BJ-SME-001",
+  "country": "BJ",
+  "domain": "SME",
+  "title": "Formaliser une entreprise",
+  "confidence": "low",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/benin/cards/BJ-SME-001.json"
+ },
+ {
+  "id": "BJ-SOC-001",
+  "country": "BJ",
+  "domain": "SOC",
+  "title": "Manques vécus et accès à l'électricité",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/benin/cards/BJ-SOC-001.json"
+ },
+ {
+  "id": "BJ-TRUST-001",
+  "country": "BJ",
+  "domain": "TRUST",
+  "title": "Cybercriminalité et plaintes",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/benin/cards/BJ-TRUST-001.json"
+ },
+ {
+  "id": "BJ-WORK-001",
+  "country": "BJ",
+  "domain": "WORK",
+  "title": "Emploi informel et sous-emploi",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/benin/cards/BJ-WORK-001.json"
+ },
+ {
+  "id": "BF-CONS-001",
+  "country": "BF",
+  "domain": "CONS",
+  "title": "Signaux de confiance dans l'achat en ligne",
+  "confidence": "low",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/burkina-faso/cards/BF-CONS-001.json"
+ },
+ {
+  "id": "BF-DIG-001",
+  "country": "BF",
+  "domain": "DIG",
+  "title": "Internet, réseaux sociaux et coût des données",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/burkina-faso/cards/BF-DIG-001.json"
+ },
+ {
+  "id": "BF-LANG-001",
+  "country": "BF",
+  "domain": "LANG",
+  "title": "Langues principales et variations régionales",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/burkina-faso/cards/BF-LANG-001.json"
+ },
+ {
+  "id": "BF-LIFE-001",
+  "country": "BF",
+  "domain": "LIFE",
+  "title": "Électricité et deux-roues",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/burkina-faso/cards/BF-LIFE-001.json"
+ },
+ {
+  "id": "BF-PAY-001",
+  "country": "BF",
+  "domain": "PAY",
+  "title": "Inclusion financière : comptes ou personnes",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/burkina-faso/cards/BF-PAY-001.json"
+ },
+ {
+  "id": "BF-PAY-002",
+  "country": "BF",
+  "domain": "PAY",
+  "title": "Tontines",
+  "confidence": "low",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/burkina-faso/cards/BF-PAY-002.json"
+ },
+ {
+  "id": "BF-POP-001",
+  "country": "BF",
+  "domain": "POP",
+  "title": "Population, âge et urbanisation",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/burkina-faso/cards/BF-POP-001.json"
+ },
+ {
+  "id": "BF-SME-001",
+  "country": "BF",
+  "domain": "SME",
+  "title": "Unités informelles et guichet unique",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/burkina-faso/cards/BF-SME-001.json"
+ },
+ {
+  "id": "BF-SOC-001",
+  "country": "BF",
+  "domain": "SOC",
+  "title": "Pauvreté et déplacements internes",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/burkina-faso/cards/BF-SOC-001.json"
+ },
+ {
+  "id": "BF-TRUST-001",
+  "country": "BF",
+  "domain": "TRUST",
+  "title": "Cybercriminalité et fraude au mobile money",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/burkina-faso/cards/BF-TRUST-001.json"
+ },
+ {
+  "id": "BF-WORK-001",
+  "country": "BF",
+  "domain": "WORK",
+  "title": "Emploi et chômage",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/burkina-faso/cards/BF-WORK-001.json"
+ },
+ {
+  "id": "CM-DIG-001",
+  "country": "CM",
+  "domain": "DIG",
+  "title": "Internet et réseaux sociaux",
+  "confidence": "low",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/cameroun/cards/CM-DIG-001.json"
+ },
+ {
+  "id": "CM-PAY-001",
+  "country": "CM",
+  "domain": "PAY",
+  "title": "Mobile money, taxes et coût entre réseaux",
+  "confidence": "low",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/cameroun/cards/CM-PAY-001.json"
+ },
+ {
+  "id": "CM-POP-001",
+  "country": "CM",
+  "domain": "POP",
+  "title": "Population et urbanisation",
+  "confidence": "low",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/cameroun/cards/CM-POP-001.json"
+ },
+ {
+  "id": "CM-SOC-001",
+  "country": "CM",
+  "domain": "SOC",
+  "title": "Pauvreté et écarts régionaux",
+  "confidence": "low",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/cameroun/cards/CM-SOC-001.json"
+ },
+ {
+  "id": "CM-WORK-001",
+  "country": "CM",
+  "domain": "WORK",
+  "title": "Emploi informel et salaire minimum",
+  "confidence": "low",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/cameroun/cards/CM-WORK-001.json"
+ },
+ {
+  "id": "CI-CONS-001",
+  "country": "CI",
+  "domain": "CONS",
+  "title": "Achat en ligne : commerce social et paiement à la livraison",
+  "confidence": "low",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/cote-d-ivoire/cards/CI-CONS-001.json"
+ },
+ {
+  "id": "CI-DIG-001",
+  "country": "CI",
+  "domain": "DIG",
+  "title": "Internet et réseaux sociaux",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/cote-d-ivoire/cards/CI-DIG-001.json"
+ },
+ {
+  "id": "CI-LANG-001",
+  "country": "CI",
+  "domain": "LANG",
+  "title": "Français, dioula et nouchi",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/cote-d-ivoire/cards/CI-LANG-001.json"
+ },
+ {
+  "id": "CI-LIFE-001",
+  "country": "CI",
+  "domain": "LIFE",
+  "title": "Se déplacer à Abidjan",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/cote-d-ivoire/cards/CI-LIFE-001.json"
+ },
+ {
+  "id": "CI-PAY-001",
+  "country": "CI",
+  "domain": "PAY",
+  "title": "Inclusion financière et mobile money",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/cote-d-ivoire/cards/CI-PAY-001.json"
+ },
+ {
+  "id": "CI-PAY-002",
+  "country": "CI",
+  "domain": "PAY",
+  "title": "Frais, opérateurs et parts de marché du mobile money",
+  "confidence": "low",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/cote-d-ivoire/cards/CI-PAY-002.json"
+ },
+ {
+  "id": "CI-PAY-003",
+  "country": "CI",
+  "domain": "PAY",
+  "title": "Tontines et espèces",
+  "confidence": "low",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/cote-d-ivoire/cards/CI-PAY-003.json"
+ },
+ {
+  "id": "CI-POP-001",
+  "country": "CI",
+  "domain": "POP",
+  "title": "Population, âges et ménages",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/cote-d-ivoire/cards/CI-POP-001.json"
+ },
+ {
+  "id": "CI-SME-001",
+  "country": "CI",
+  "domain": "SME",
+  "title": "Entreprises recensées et poids de l'informel",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/cote-d-ivoire/cards/CI-SME-001.json"
+ },
+ {
+  "id": "CI-SME-002",
+  "country": "CI",
+  "domain": "SME",
+  "title": "Facture normalisée électronique (FNE)",
+  "confidence": "low",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/cote-d-ivoire/cards/CI-SME-002.json"
+ },
+ {
+  "id": "CI-SOC-001",
+  "country": "CI",
+  "domain": "SOC",
+  "title": "Pauvreté et écarts entre villes et campagnes",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/cote-d-ivoire/cards/CI-SOC-001.json"
+ },
+ {
+  "id": "CI-TRUST-001",
+  "country": "CI",
+  "domain": "TRUST",
+  "title": "Fraudes numériques et preuves de confiance",
+  "confidence": "low",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/cote-d-ivoire/cards/CI-TRUST-001.json"
+ },
+ {
+  "id": "CI-WORK-001",
+  "country": "CI",
+  "domain": "WORK",
+  "title": "Emploi et informalité",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/cote-d-ivoire/cards/CI-WORK-001.json"
+ },
+ {
+  "id": "NG-CONS-001",
+  "country": "NG",
+  "domain": "CONS",
+  "title": "Acheter en ligne : écart entre commande et réception",
+  "confidence": "low",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/nigeria/cards/NG-CONS-001.json"
+ },
+ {
+  "id": "NG-DIG-001",
+  "country": "NG",
+  "domain": "DIG",
+  "title": "Internet, téléphone et réseaux",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/nigeria/cards/NG-DIG-001.json"
+ },
+ {
+  "id": "NG-DIG-002",
+  "country": "NG",
+  "domain": "DIG",
+  "title": "Usage de l'IA : deux mesures très éloignées",
+  "confidence": "low",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/nigeria/cards/NG-DIG-002.json"
+ },
+ {
+  "id": "NG-LANG-001",
+  "country": "NG",
+  "domain": "LANG",
+  "title": "Anglais, pidgin et grandes langues",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/nigeria/cards/NG-LANG-001.json"
+ },
+ {
+  "id": "NG-LIFE-001",
+  "country": "NG",
+  "domain": "LIFE",
+  "title": "Électricité et carburant",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/nigeria/cards/NG-LIFE-001.json"
+ },
+ {
+  "id": "NG-PAY-001",
+  "country": "NG",
+  "domain": "PAY",
+  "title": "Inclusion financière et écarts régionaux",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/nigeria/cards/NG-PAY-001.json"
+ },
+ {
+  "id": "NG-PAY-002",
+  "country": "NG",
+  "domain": "PAY",
+  "title": "Virement instantané, agents POS et espèces",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/nigeria/cards/NG-PAY-002.json"
+ },
+ {
+  "id": "NG-PAY-003",
+  "country": "NG",
+  "domain": "PAY",
+  "title": "Épargne et tontines",
+  "confidence": "low",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/nigeria/cards/NG-PAY-003.json"
+ },
+ {
+  "id": "NG-POP-001",
+  "country": "NG",
+  "domain": "POP",
+  "title": "Population et ménages",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/nigeria/cards/NG-POP-001.json"
+ },
+ {
+  "id": "NG-SME-001",
+  "country": "NG",
+  "domain": "SME",
+  "title": "Entreprises informelles : encaissements et résultats",
+  "confidence": "low",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/nigeria/cards/NG-SME-001.json"
+ },
+ {
+  "id": "NG-SME-002",
+  "country": "NG",
+  "domain": "SME",
+  "title": "Réforme fiscale de 2026 et seuil des petites entreprises",
+  "confidence": "low",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/nigeria/cards/NG-SME-002.json"
+ },
+ {
+  "id": "NG-SOC-001",
+  "country": "NG",
+  "domain": "SOC",
+  "title": "Pauvreté et privations vécues",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/nigeria/cards/NG-SOC-001.json"
+ },
+ {
+  "id": "NG-TRUST-001",
+  "country": "NG",
+  "domain": "TRUST",
+  "title": "Fraude aux paiements",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/nigeria/cards/NG-TRUST-001.json"
+ },
+ {
+  "id": "NG-WORK-001",
+  "country": "NG",
+  "domain": "WORK",
+  "title": "Emploi informel et chômage",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/nigeria/cards/NG-WORK-001.json"
+ },
+ {
+  "id": "CD-CONS-001",
+  "country": "CD",
+  "domain": "CONS",
+  "title": "Commander en ligne : chacun veut une garantie",
+  "confidence": "low",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/rd-congo/cards/CD-CONS-001.json"
+ },
+ {
+  "id": "CD-DIG-001",
+  "country": "CD",
+  "domain": "DIG",
+  "title": "Internet et téléphonie mobile",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/rd-congo/cards/CD-DIG-001.json"
+ },
+ {
+  "id": "CD-DIG-002",
+  "country": "CD",
+  "domain": "DIG",
+  "title": "IA chez les étudiants de Kinshasa",
+  "confidence": "low",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/rd-congo/cards/CD-DIG-002.json"
+ },
+ {
+  "id": "CD-LANG-001",
+  "country": "CD",
+  "domain": "LANG",
+  "title": "Langues véhiculaires et termes de l'argent",
+  "confidence": "low",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/rd-congo/cards/CD-LANG-001.json"
+ },
+ {
+  "id": "CD-LIFE-001",
+  "country": "CD",
+  "domain": "LIFE",
+  "title": "Délestages et transport",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/rd-congo/cards/CD-LIFE-001.json"
+ },
+ {
+  "id": "CD-PAY-001",
+  "country": "CD",
+  "domain": "PAY",
+  "title": "Mobile money : abonnements et opérateurs",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/rd-congo/cards/CD-PAY-001.json"
+ },
+ {
+  "id": "CD-PAY-002",
+  "country": "CD",
+  "domain": "PAY",
+  "title": "Double monnaie : dollar et franc congolais",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/rd-congo/cards/CD-PAY-002.json"
+ },
+ {
+  "id": "CD-PAY-003",
+  "country": "CD",
+  "domain": "PAY",
+  "title": "Dans l'Est, retirer du cash coûte cher",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/rd-congo/cards/CD-PAY-003.json"
+ },
+ {
+  "id": "CD-SME-001",
+  "country": "CD",
+  "domain": "SME",
+  "title": "Taxes et contrôles vus par les commerçants",
+  "confidence": "low",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/rd-congo/cards/CD-SME-001.json"
+ },
+ {
+  "id": "CD-TRUST-001",
+  "country": "CD",
+  "domain": "TRUST",
+  "title": "Prélèvements et arnaques : l'origine de la méfiance",
+  "confidence": "low",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/rd-congo/cards/CD-TRUST-001.json"
+ },
+ {
+  "id": "SN-CONS-001",
+  "country": "SN",
+  "domain": "CONS",
+  "title": "Achat en ligne et construction de la confiance",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/senegal/cards/SN-CONS-001.json"
+ },
+ {
+  "id": "SN-DIG-001",
+  "country": "SN",
+  "domain": "DIG",
+  "title": "Équipement et accès à Internet",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/senegal/cards/SN-DIG-001.json"
+ },
+ {
+  "id": "SN-LANG-001",
+  "country": "SN",
+  "domain": "LANG",
+  "title": "Langues parlées et wolof urbain",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/senegal/cards/SN-LANG-001.json"
+ },
+ {
+  "id": "SN-PAY-001",
+  "country": "SN",
+  "domain": "PAY",
+  "title": "Comptes, mobile money et bancarisation",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/senegal/cards/SN-PAY-001.json"
+ },
+ {
+  "id": "SN-PAY-002",
+  "country": "SN",
+  "domain": "PAY",
+  "title": "Taxe sur les transferts d'argent",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/senegal/cards/SN-PAY-002.json"
+ },
+ {
+  "id": "SN-POP-001",
+  "country": "SN",
+  "domain": "POP",
+  "title": "Population, âges et ménages",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/senegal/cards/SN-POP-001.json"
+ },
+ {
+  "id": "SN-SME-001",
+  "country": "SN",
+  "domain": "SME",
+  "title": "Tissu économique et obstacles des entreprises",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/senegal/cards/SN-SME-001.json"
+ },
+ {
+  "id": "SN-SOC-001",
+  "country": "SN",
+  "domain": "SOC",
+  "title": "Pauvreté et accès à l'électricité",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/senegal/cards/SN-SOC-001.json"
+ },
+ {
+  "id": "SN-TRUST-001",
+  "country": "SN",
+  "domain": "TRUST",
+  "title": "Confiance interpersonnelle et fraudes",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/senegal/cards/SN-TRUST-001.json"
+ },
+ {
+  "id": "SN-WORK-001",
+  "country": "SN",
+  "domain": "WORK",
+  "title": "Emploi, statut et chômage",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/senegal/cards/SN-WORK-001.json"
+ },
+ {
+  "id": "TG-CONS-001",
+  "country": "TG",
+  "domain": "CONS",
+  "title": "Paiement après réception et arnaques en ligne",
+  "confidence": "low",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/togo/cards/TG-CONS-001.json"
+ },
+ {
+  "id": "TG-DIG-001",
+  "country": "TG",
+  "domain": "DIG",
+  "title": "Internet et réseaux sociaux",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/togo/cards/TG-DIG-001.json"
+ },
+ {
+  "id": "TG-LANG-001",
+  "country": "TG",
+  "domain": "LANG",
+  "title": "Langues et expressions attestées",
+  "confidence": "low",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/togo/cards/TG-LANG-001.json"
+ },
+ {
+  "id": "TG-LIFE-001",
+  "country": "TG",
+  "domain": "LIFE",
+  "title": "Accès à l'électricité : des chiffres divergents",
+  "confidence": "low",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/togo/cards/TG-LIFE-001.json"
+ },
+ {
+  "id": "TG-PAY-001",
+  "country": "TG",
+  "domain": "PAY",
+  "title": "Le duopole du mobile money",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/togo/cards/TG-PAY-001.json"
+ },
+ {
+  "id": "TG-PAY-002",
+  "country": "TG",
+  "domain": "PAY",
+  "title": "Novissi : des transferts publics par mobile money",
+  "confidence": "low",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/togo/cards/TG-PAY-002.json"
+ },
+ {
+  "id": "TG-POP-001",
+  "country": "TG",
+  "domain": "POP",
+  "title": "Population et répartition régionale",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/togo/cards/TG-POP-001.json"
+ },
+ {
+  "id": "TG-SME-001",
+  "country": "TG",
+  "domain": "SME",
+  "title": "Création d'entreprises",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/togo/cards/TG-SME-001.json"
+ },
+ {
+  "id": "TG-SOC-001",
+  "country": "TG",
+  "domain": "SOC",
+  "title": "Pauvreté monétaire et pauvreté vécue",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/togo/cards/TG-SOC-001.json"
+ },
+ {
+  "id": "TG-WORK-001",
+  "country": "TG",
+  "domain": "WORK",
+  "title": "Emploi informel, salaire minimum et jeunes",
+  "confidence": "medium",
+  "last_reviewed": "2026-12-28",
+  "path": "countries/togo/cards/TG-WORK-001.json"
+ }
+]

@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "id": "CD-CONS-001",
+  "country": "CD",
+  "domain": "CONS",
+  "title": "Commander en ligne : chacun veut une garantie",
+  "description": "Canaux de commande et règles de confiance.",
+  "geographic_scope": "Surtout Kinshasa",
+  "population_scope": "Acheteurs et vendeurs en ligne",
+  "facts": [
+    {
+      "id": "CD-CONS-001.F1",
+      "statement": "Les commandes passent par Facebook, TikTok et WhatsApp, avec une livraison par moto.",
+      "evidence_type": "documented_observation",
+      "attribution": "Congo Quotidien",
+      "period": "Septembre 2026",
+      "source_ids": [
+        "SRC-CD-020",
+        "SRC-CD-019",
+        "SRC-CD-056"
+      ],
+      "evidence": {
+        "study_id": "STU-CD-01",
+        "quote": "Commandes via Facebook, TikTok et WhatsApp, livraison par moto."
+      },
+      "source_check": "figures_found",
+      "check_note": "Les réseaux cités viennent de l'enquête de Radio Okapi. La livraison par moto vient de deux sites commerciaux."
+    },
+    {
+      "id": "CD-CONS-001.F2",
+      "statement": "L'acheteur veut voir le produit avant de payer, d'où le paiement à la livraison.",
+      "evidence_type": "recurring_trend",
+      "attribution": "Guides marchands",
+      "period": "2026",
+      "source_ids": [
+        "SRC-CD-019",
+        "SRC-CD-056",
+        "SRC-CD-057"
+      ],
+      "evidence": {
+        "study_id": "STU-CD-01",
+        "quote": "l'acheteur veut voir le produit avant de payer, d'où le paiement à la livraison"
+      },
+      "source_check": "not_checked"
+    },
+    {
+      "id": "CD-CONS-001.F3",
+      "statement": "Les vendeurs exigent des nouveaux clients un paiement préalable, car les fausses captures d'écran sont fréquentes.",
+      "evidence_type": "recurring_trend",
+      "attribution": "Guides marchands",
+      "period": "2026",
+      "source_ids": [
+        "SRC-CD-019",
+        "SRC-CD-056",
+        "SRC-CD-057"
+      ],
+      "evidence": {
+        "study_id": "STU-CD-01",
+        "quote": "Les vendeurs, eux, exigent de nouveaux clients un paiement M-Pesa ou Airtel préalable, car les fausses captures d'écran de paiement sont fréquentes."
+      },
+      "source_check": "not_checked"
+    }
+  ],
+  "divergences": [
+    {
+      "topic": "Qui paie en premier",
+      "facts": [
+        "CD-CONS-001.F2",
+        "CD-CONS-001.F3"
+      ],
+      "explanation": "Acheteurs et vendeurs attendent chacun la garantie de l'autre ; aucune source ne mesure la pratique dominante."
+    }
+  ],
+  "confidence": "low",
+  "limitations": [
+    "Sources commerciales et presse, sans mesure de fréquence."
+  ],
+  "last_reviewed": "2026-12-28"
+}

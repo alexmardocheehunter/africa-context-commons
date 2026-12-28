@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "id": "CD-PAY-001",
+  "country": "CD",
+  "domain": "PAY",
+  "title": "Mobile money : abonnements et opérateurs",
+  "description": "Diffusion et parts des abonnements.",
+  "geographic_scope": "National",
+  "population_scope": "Abonnements actifs",
+  "facts": [
+    {
+      "id": "CD-PAY-001.F1",
+      "statement": "Le régulateur compte 34 338 873 abonnements actifs fin 2025, soit une pénétration de 30,60 %.",
+      "evidence_type": "official_statistic",
+      "attribution": "ARPTC, Observatoire",
+      "period": "Quatrième trimestre 2025",
+      "source_ids": [
+        "SRC-CD-045",
+        "SRC-CD-046",
+        "SRC-CD-100"
+      ],
+      "evidence": {
+        "study_id": "STU-CD-01",
+        "quote": "34 338 873 abonnements mobile money actifs au T4-2025, soit un taux de pénétration de 30,60 % (ARPTC, Observatoire T4-25)"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CD-PAY-001.F2",
+      "statement": "M-Pesa détient 44,96 % des abonnements actifs, Airtel Money 32,40 % et Orange Money 22,49 %.",
+      "evidence_type": "official_statistic",
+      "attribution": "ARPTC, reprise secondaire",
+      "period": "Quatrième trimestre 2025",
+      "source_ids": [
+        "SRC-CD-003"
+      ],
+      "evidence": {
+        "study_id": "STU-CD-01",
+        "quote": "M-Pesa (Vodacom) détient 44,96 % des abonnements actifs, Airtel Money 32,40 % et Orange Money 22,49 %."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CD-PAY-001.F3",
+      "statement": "L'inclusion financière reste inférieure à 30 % selon la Banque mondiale.",
+      "evidence_type": "study_result",
+      "attribution": "Banque mondiale, citée par Forbes Afrique",
+      "period": null,
+      "source_ids": [
+        "SRC-CD-048"
+      ],
+      "evidence": {
+        "study_id": "STU-CD-01",
+        "quote": "L'inclusion financière reste inférieure à 30 % selon la Banque mondiale (citée par Forbes Afrique)."
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [
+    {
+      "topic": "Diffusion des services financiers",
+      "facts": [
+        "CD-PAY-001.F1",
+        "CD-PAY-001.F3"
+      ],
+      "explanation": "Des abonnements rapportés à la population (30,60 %) et une part de personnes incluses (moins de 30 %) : unités différentes."
+    }
+  ],
+  "confidence": "medium",
+  "limitations": [
+    "Selon une étude d'août 2025, ces chiffres pourraient être surestimés : beaucoup d'usagers ont plusieurs cartes SIM.",
+    "Les parts viennent d'une reprise secondaire du rapport du régulateur."
+  ],
+  "last_reviewed": "2026-12-28"
+}

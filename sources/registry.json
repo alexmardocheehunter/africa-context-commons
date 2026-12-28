@@ -1,0 +1,5272 @@
+[
+  {
+    "id": "SRC-BF-001",
+    "title": "83% DES RÉFUGIÉS ET DA SONT DES FEMMES ET ENFANTS. Burkina Faso",
+    "url": "https://data.unhcr.org/en/documents/download/116900",
+    "publisher": "HCR",
+    "source_type": "international_organization",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 1
+    }
+  },
+  {
+    "id": "SRC-BF-003",
+    "title": "Burkina Faso : L’anglais et le français deviennent des langues de travail, les langues nationales officielles (AIB) - amap",
+    "url": "https://amap.ml/2023/12/31/burkina-faso-langlais-et-le-francais-deviennent-des-langues-de-travail-les-langues-nationales-officielles-aib/",
+    "publisher": "amap.ml",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 3
+    }
+  },
+  {
+    "id": "SRC-BF-005",
+    "title": "RGPH - Burkina Faso Open Data",
+    "url": "https://burkinafaso.opendataforafrica.org/zlilklf/rgph",
+    "publisher": "burkinafaso.opendataforafrica.org",
+    "source_type": "data_aggregator",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 5
+    }
+  },
+  {
+    "id": "SRC-BF-006",
+    "title": "Digital 2025: Burkina Faso — DataReportal – Global Digital Insights",
+    "url": "https://datareportal.com/reports/digital-2025-burkina-faso",
+    "publisher": "DataReportal / Kepios",
+    "source_type": "data_aggregator",
+    "published": "2025",
+    "observation_period": "Janvier 2025",
+    "geographic_coverage": "Burkina Faso",
+    "population": "Population totale et audiences",
+    "method": "Agrégation de données ONU, GSMA et plateformes",
+    "limitations": "Audiences publicitaires",
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 6
+    }
+  },
+  {
+    "id": "SRC-BF-007",
+    "title": "Juin 2022 5 e RGPH Cinquième Recensement Général",
+    "url": "https://www.insd.bf/sites/default/files/2022-07/Rapport%20resultats%20definitifs%20RGPH%202019.pdf",
+    "publisher": "INSD (Burkina Faso)",
+    "source_type": "official",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 7
+    }
+  },
+  {
+    "id": "SRC-BF-008",
+    "title": "Cinquième Recensement Général de la Population et de l’Habitation du",
+    "url": "http://cns.bf/IMG/pdf/rapport_preliminaire_rgph_2019.pdf",
+    "publisher": "cns.bf",
+    "source_type": "official",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 8
+    }
+  },
+  {
+    "id": "SRC-BF-009",
+    "title": "Juin 2022 5 e RGPH Cinquième Recensement Général",
+    "url": "https://www.finances.gov.bf/fileadmin/user_upload/storage/Rapport_resultats_definitifs_RGPH_2019.pdf",
+    "publisher": "www.finances.gov.bf",
+    "source_type": "official",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 9
+    }
+  },
+  {
+    "id": "SRC-BF-011",
+    "title": "RÉSULTATS Institutnationaldelastatistique etdeladémographie(INSD)",
+    "url": "https://www.insd.bf/sites/default/files/2023-03/VOLUME%202_CARACTERISTIQUES%20DES%20MENAGES%20ET%20DE%20LA%20POPULATION%205E%20RGPH.pdf",
+    "publisher": "INSD (Burkina Faso)",
+    "source_type": "official",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 11
+    }
+  },
+  {
+    "id": "SRC-BF-012",
+    "title": "1 Bilampoa GNOUMOU THIOMBIANO Enseignante Chercheure",
+    "url": "https://documents1.worldbank.org/curated/en/191051517560558427/pdf/123119-WP-PUBLIC-FRENCH-BurkinaEtudequalitativesurlepartagedesrisquesetdesressoucesauseindesmenagespolygamesdanslaregionduNord.pdf",
+    "publisher": "Banque mondiale",
+    "source_type": "international_organization",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 12
+    }
+  },
+  {
+    "id": "SRC-BF-013",
+    "title": "Statistiques socio-démographiques : plus de 20 millions de Burkinabè recensés en 2019",
+    "url": "https://www.sidwaya.info/statistiques-socio-demographiques-plus-de-20-millions-de-burkinabe-recenses-en-2019/",
+    "publisher": "www.sidwaya.info",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 13
+    }
+  },
+  {
+    "id": "SRC-BF-014",
+    "title": "Janvier 2026 BURKINA FASO La Patrie ou la Mort, nous Vaincrons",
+    "url": "https://gouvernement.gov.bf/wp-content/uploads/2026/03/PND-2026-2030__RELANCE.pdf",
+    "publisher": "gouvernement.gov.bf",
+    "source_type": "official",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 14
+    }
+  },
+  {
+    "id": "SRC-BF-015",
+    "title": "BURKINA FASO Unité",
+    "url": "https://faolex.fao.org/docs/pdf/bkf215540.pdf",
+    "publisher": "faolex.fao.org",
+    "source_type": "international_organization",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 15
+    }
+  },
+  {
+    "id": "SRC-BF-017",
+    "title": "EHCVM 2021, diagnostic de la pauvreté",
+    "url": "https://www.insd.bf/sites/default/files/2024-10/EHCVM_2021_Diagnostic%20de%20la%20Pauvret%C3%A9.pdf",
+    "publisher": "INSD",
+    "source_type": "official",
+    "published": null,
+    "observation_period": "2021",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 17
+    }
+  },
+  {
+    "id": "SRC-BF-021",
+    "title": "Burkina Faso : 774 000 déplacés internes de retour chez eux",
+    "url": "https://africa24tv.com/burkina-faso-774-000-deplaces-internes-de-retour-chez-eux",
+    "publisher": "africa24tv.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 21
+    }
+  },
+  {
+    "id": "SRC-BF-025",
+    "title": "Principaux défis de la croissance urbaine de Ouagadougou - Regard sud",
+    "url": "https://regardsuds.org/%EF%BF%BCprincipaux-defis-de-la-croissance-urbaine-de-ouagadougou/",
+    "publisher": "regardsuds.org",
+    "source_type": "academic",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 25
+    }
+  },
+  {
+    "id": "SRC-BF-026",
+    "title": "Domaine d’étude éventuel - Septembre 2015 COMMUNE DE OUAGADOUGOU BURKINA FASO",
+    "url": "https://guidebus.codatu.org/wp-content/uploads/2020/02/ODUO_plaquette_version19.12.2016_VF-1.pdf",
+    "publisher": "guidebus.codatu.org",
+    "source_type": "unclassified",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 26
+    }
+  },
+  {
+    "id": "SRC-BF-027",
+    "title": "43 Mohamed Ibrahim Ballo1*, Ousseny Sigue**, Pawendkisgou Isidore Yanogo*",
+    "url": "https://doiserbia.nb.rs/img/doi/0350-3593/2025/0350-35932501043B.pdf",
+    "publisher": "doiserbia.nb.rs",
+    "source_type": "academic",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 27
+    }
+  },
+  {
+    "id": "SRC-BF-035",
+    "title": "PACTE NATIONAL DE L'ÉNERGIE POUR LE BURKINA FASO 2026-2030 1",
+    "url": "https://www.worldbank.org/content/dam/theworldbankgroupasset/document/2026/m300-energy-compacts/Burkina-Faso-National-Energy-Compact-Mission-300.pdf",
+    "publisher": "Banque mondiale",
+    "source_type": "international_organization",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 35
+    }
+  },
+  {
+    "id": "SRC-BF-036",
+    "title": "Autonomie énergétique : le Burkina Faso accélère dans le thermique",
+    "url": "https://www.agenceecofin.com/actualites/1108-140859-autonomie-energetique-le-burkina-faso-accelere-dans-le-thermique",
+    "publisher": "www.agenceecofin.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 36
+    }
+  },
+  {
+    "id": "SRC-BF-037",
+    "title": "Le Burkina Faso vise un taux d’électrification de 70 % à l’horizon 2030",
+    "url": "https://www.afrik.com/le-burkina-faso-vise-un-taux-d-electrification-de-70-a-l-horizon-2030",
+    "publisher": "www.afrik.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 37
+    }
+  },
+  {
+    "id": "SRC-BF-038",
+    "title": "Énergie pour Tous : 2 800 milliards FCFA au Burkina Faso",
+    "url": "https://www.yeclo.com/energie-pour-tous-le-burkina-faso-engage-2-800-milliards-fcfa/",
+    "publisher": "www.yeclo.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 38
+    }
+  },
+  {
+    "id": "SRC-BF-039",
+    "title": "Burkina Faso's national energy policy",
+    "url": "https://www.ebsco.com/research-starters/power-and-energy/burkina-fasos-national-energy-policy",
+    "publisher": "www.ebsco.com",
+    "source_type": "reference_site",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 39
+    }
+  },
+  {
+    "id": "SRC-BF-040",
+    "title": "Le chiffre de la semaine : Accès à l'électricité en zones rurales, Burkina Faso",
+    "url": "https://bntic.com/data/chiffre-de-la-semaine/",
+    "publisher": "bntic.com",
+    "source_type": "unclassified",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 40
+    }
+  },
+  {
+    "id": "SRC-BF-043",
+    "title": "« Vol de mégas » et tarifs élevés, Orange et MTN sous pression - Les Faits d'ici",
+    "url": "https://lesfaitsdici.com/en/vol-de-megas-et-tarifs-eleves-orange-et-mtn-sous-pression/",
+    "publisher": "lesfaitsdici.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 43
+    }
+  },
+  {
+    "id": "SRC-BF-052",
+    "title": "Actualité Économique - MADIS INVEST - UEMOA : Le taux d’inclusion financière atteint 73,6% en 2024",
+    "url": "https://madisinvest.com/actualites/economie/uemoa-le-taux-dinclusion-financiere-atteint-736-en-2024-b3FYEqxr68XRdloFSOMa",
+    "publisher": "madisinvest.com",
+    "source_type": "commercial",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 52
+    }
+  },
+  {
+    "id": "SRC-BF-053",
+    "title": "Rapport de Stage Bancarisation Secteur Informel IB Bank",
+    "url": "https://fr.scribd.com/document/1056673369/Rapport-de-stage-Bancarisation-Secteur-Informel-IB-Bank",
+    "publisher": "fr.scribd.com",
+    "source_type": "unclassified",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 53
+    }
+  },
+  {
+    "id": "SRC-BF-056",
+    "title": "Burkina Faso/Participation des femmes à la vie économique : la Banque mondiale chiffre un potentiel inexploité",
+    "url": "https://cfinance.news/index.php/fr/economie-infos/1372-burkina-faso-participation-des-femmes-a-la-vie-economique-la-banque-mondiale-chiffre-un-potentiel-inexploite",
+    "publisher": "cfinance.news",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 56
+    }
+  },
+  {
+    "id": "SRC-BF-063",
+    "title": "Les tontines féminines à Ouagadougou (Burkina Faso) : une alternative d'entraide face à la crise environnementale",
+    "url": "https://books.codesria.org/index.php/pub/en/catalog/book/1926",
+    "publisher": "books.codesria.org",
+    "source_type": "academic",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 63
+    }
+  },
+  {
+    "id": "SRC-BF-064",
+    "title": "BURKINA FASO ANNEE UNIVERSITAIRE UNIVERSITE DE OUAGADOUGOU 1994 Il995",
+    "url": "https://beep.ird.fr/greenstone/collect/depgeo/index/assoc/BARRAS95/BARRAS95.pdf",
+    "publisher": "beep.ird.fr",
+    "source_type": "academic",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 64
+    }
+  },
+  {
+    "id": "SRC-BF-070",
+    "title": "TikTok pour vendre : comment les jeunes Burkinabè font-ils? - Centre digital",
+    "url": "https://td.centredigital.org/comment-jeunes-burkinabe-utilisent-tiktok-pour-vendre/",
+    "publisher": "td.centredigital.org",
+    "source_type": "commercial",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 70
+    }
+  },
+  {
+    "id": "SRC-BF-071",
+    "title": "Facteurs déterminants la confiance des consommateurs envers les plateformes de vente en ligne au Burkina Faso",
+    "url": "https://qeafbreview.org/index.php/rarqeafb/fr/article/view/31",
+    "publisher": "qeafbreview.org",
+    "source_type": "academic",
+    "published": "2025 (estimée)",
+    "observation_period": null,
+    "geographic_coverage": "Burkina Faso",
+    "population": "Acheteurs en ligne",
+    "method": "Étude qualitative",
+    "limitations": "Date et échantillon non précisés",
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 71
+    }
+  },
+  {
+    "id": "SRC-BF-074",
+    "title": "Enquête Régionale Intégrée sur l’Emploi et le Secteur Informel (ERI-ESI)",
+    "url": "https://www.insd.bf/sites/default/files/2022-09/Burkina_ERI-ESI_RapportFinal.pdf",
+    "publisher": "INSD (Burkina Faso)",
+    "source_type": "official",
+    "published": null,
+    "observation_period": "2018",
+    "geographic_coverage": "Burkina Faso",
+    "population": "Unités informelles et emploi",
+    "method": "Enquête régionale intégrée",
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 74
+    }
+  },
+  {
+    "id": "SRC-BF-075",
+    "title": "Institut national de la statistique et de la démographie (INSD)",
+    "url": "https://www.insd.bf/sites/default/files/2024-03/Note_Synth%C3%A9tique_emploi_secteurInformel.pdf",
+    "publisher": "INSD (Burkina Faso)",
+    "source_type": "official",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 75
+    }
+  },
+  {
+    "id": "SRC-BF-076",
+    "title": "Burkina : Le chômage a un visage féminin (INSD)",
+    "url": "https://libreinfo.net/burkina-le-chomage-a-un-visage-feminin-insd/",
+    "publisher": "libreinfo.net",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 76
+    }
+  },
+  {
+    "id": "SRC-BF-077",
+    "title": "Burkina Faso : 93,5 % des travailleurs occupent un emploi informel",
+    "url": "https://cfinance.news/index.php/fr/economie-infos/547-burkina-faso-93-5-des-travailleurs-occupent-un-emploi-informel",
+    "publisher": "cfinance.news",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 77
+    }
+  },
+  {
+    "id": "SRC-BF-078",
+    "title": "Enquête nationale sur l’emploi : 7 personnes sur 10 ont un emploi, selon l’INSD",
+    "url": "https://actuburkina.net/enquete-nationale-sur-lemploi-7-personnes-sur-10-ont-un-emploi-selon-linsd/",
+    "publisher": "actuburkina.net",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 78
+    }
+  },
+  {
+    "id": "SRC-BF-079",
+    "title": "INSD : Un atelier pour présenter les résultats de l'enquête nationale semestrielle sur l'emploi et l'enquête nationale de base sur l'emploi et le secteur informel - Burkina Faso",
+    "url": "https://www.africa-press.net/burkina-faso/photo/insd-un-atelier-pour-presenter-les-resultats-de-lenquete-nationale-semestrielle-sur-lemploi-et-lenquete-nationale-de-base-sur-lemploi-et-le-secteur-informel",
+    "publisher": "www.africa-press.net",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 79
+    }
+  },
+  {
+    "id": "SRC-BF-085",
+    "title": "Register a company in Burkina Faso via CEFORE (2026)",
+    "url": "https://kolonell.com/en/blog/register-company-burkina-faso-cefore-2026",
+    "publisher": "kolonell.com",
+    "source_type": "commercial",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 85
+    }
+  },
+  {
+    "id": "SRC-BF-095",
+    "title": "Burkina Faso Connects 370 Localities in 2025 Push to Narrow Digital Divide - Ecofin Agency",
+    "url": "https://www.ecofinagency.com/news-digital/0602-52654-burkina-faso-connects-370-localities-in-2025-push-to-narrow-digital-divide",
+    "publisher": "www.ecofinagency.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 95
+    }
+  },
+  {
+    "id": "SRC-BF-096",
+    "title": "Digital 2027: Burkina Faso — DataReportal",
+    "url": "https://datareportal.com/reports/digital-2027-burkina-faso",
+    "publisher": "DataReportal / Kepios",
+    "source_type": "data_aggregator",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 96
+    }
+  },
+  {
+    "id": "SRC-BF-104",
+    "title": "Burkina Faso: L’anglais et le français deviennent des langues de travail, les langues nationales officielles",
+    "url": "https://grognedafrique.com/2024/01/01/burkina-faso-langlais-et-le-francais-deviennent-des-langues-de-travail-les-langues-nationales-officielles/",
+    "publisher": "grognedafrique.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 104
+    }
+  },
+  {
+    "id": "SRC-BF-106",
+    "title": "Institut national de la statistique et de la démographie (INSD) Décembre 2022",
+    "url": "https://www.insd.bf/sites/default/files/2023-02/MONOGRAPHIE%20DU%20CENTRE%205E%20RGPH.pdf",
+    "publisher": "INSD (Burkina Faso)",
+    "source_type": "official",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 106
+    }
+  },
+  {
+    "id": "SRC-BF-108",
+    "title": "Institut national de la statistique et de la démographie (INSD) Décembre 2022",
+    "url": "https://www.insd.bf/sites/default/files/2023-02/MONOGRAPHIE%20DES%20HAUTS-BASSINS%205E%20RGPH.pdf",
+    "publisher": "INSD (Burkina Faso)",
+    "source_type": "official",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 108
+    }
+  },
+  {
+    "id": "SRC-BF-122",
+    "title": "Burkina : Deux réseaux de cyber-délinquants démantelés par la BCLCC, plus de 243 millions de FCFA de préjudice",
+    "url": "https://lefaso.net/?id_article=130924&page=impression",
+    "publisher": "lefaso.net",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 122
+    }
+  },
+  {
+    "id": "SRC-BF-123",
+    "title": "Burkina Faso : la brigade de cybercriminalité alerte sur une nouvelle forme d'arnaque via mobile money - KOACI",
+    "url": "https://www.koaci.com/index.php/article/2025/07/25/burkina-faso/societe/burkina-faso-la-brigade-de-cybercriminalite-alerte-sur-une-nouvelle-forme-darnaque-via-mobile-money_188893.html",
+    "publisher": "www.koaci.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 123
+    }
+  },
+  {
+    "id": "SRC-BF-124",
+    "title": "Burkina/Cybercriminalité : La BCLCC enregistre des plaintes d’un préjudice de 5 milliards FCFA de 2020 à 2024",
+    "url": "https://www.aib.media/burkina-cybercriminalite-la-bclcc-enregistre-des-plaintes-dun-prejudice-de-5-milliards-fcfa-de-2020-a-2024/",
+    "publisher": "www.aib.media",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 124
+    }
+  },
+  {
+    "id": "SRC-BF-125",
+    "title": "Cybercriminalité au Burkina : « La BCLCC enregistre près de 3 000 plaintes annuellement », Aimé Guisrima Ouédraogo, service Communication",
+    "url": "https://www.sidwaya.info/cybercriminalite-au-burkina-la-bclcc-enregistre-pres-de-3-000-plaintes-annuellement-aime-guisrima-ouedraogo-service-communication/",
+    "publisher": "www.sidwaya.info",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 125
+    }
+  },
+  {
+    "id": "SRC-BF-126",
+    "title": "Burkina/Escroquerie via Mobile money : Plus de 60 plaintes déjà enregistrées, un préjudice financier de plus de 10 millions FCFA - 24heures",
+    "url": "https://www.24heures.bf/burkina-escroquerie-via-orange-money-plus-de-60-plaintes-deja-enregistres-et-un-prejudice-financier-de-plus-de-10-millions-fcfa/",
+    "publisher": "www.24heures.bf",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 126
+    }
+  },
+  {
+    "id": "SRC-BJ-001",
+    "title": "Bénin : le Conseil économique et social prône l’adéquation formation-emploi contre le chômage",
+    "url": "https://africa24tv.com/benin-le-conseil-economique-et-social-prone-ladequation-formation-emploi-contre-le-chomage/",
+    "publisher": "africa24tv.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BJ-01",
+      "reference": 1
+    }
+  },
+  {
+    "id": "SRC-BJ-002",
+    "title": "Mobile money au Bénin : Une inclusion financière record, sous la pression d'un choc réglementaire et fiscal inédit - levenementprecis",
+    "url": "https://levenementprecis.bj/mobile-money-au-benin-une-inclusion-financiere-record-sous-la-pression-dun-choc-reglementaire-et-fiscal-inedit/",
+    "publisher": "levenementprecis.bj",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BJ-01",
+      "reference": 2
+    }
+  },
+  {
+    "id": "SRC-BJ-003",
+    "title": "Digital 2026: Benin — DataReportal – Global Digital Insights",
+    "url": "https://datareportal.com/reports/digital-2026-benin",
+    "publisher": "DataReportal / Kepios",
+    "source_type": "data_aggregator",
+    "published": "Fin 2025",
+    "observation_period": "Octobre 2025",
+    "geographic_coverage": "Bénin",
+    "population": "Population totale et audiences",
+    "method": "Agrégation de données ONU, GSMA et plateformes",
+    "limitations": "Audiences publicitaires, pas des personnes uniques",
+    "cited_in": {
+      "study_id": "STU-BJ-01",
+      "reference": 3
+    }
+  },
+  {
+    "id": "SRC-BJ-004",
+    "title": "(titre non fourni par l'étude)",
+    "url": "https://www.banquemondiale.org/ext/fr/country/benin",
+    "publisher": "Banque mondiale",
+    "source_type": "international_organization",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BJ-01",
+      "reference": 4
+    }
+  },
+  {
+    "id": "SRC-BJ-005",
+    "title": "PACTE NATIONAL DE L’ÉNERGIE POUR LA RÉPUBLIQU E DU BENIN",
+    "url": "https://www.worldbank.org/content/dam/theworldbankgroupasset/document/2026/m300-energy-compacts/Benin-National-Energy-Compact-Mission-300.pdf",
+    "publisher": "Banque mondiale",
+    "source_type": "international_organization",
+    "published": null,
+    "observation_period": "2024",
+    "geographic_coverage": "Bénin",
+    "population": "Ménages",
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BJ-01",
+      "reference": 5
+    }
+  },
+  {
+    "id": "SRC-BJ-007",
+    "title": "(titre non fourni par l'étude)",
+    "url": "https://www.afrobarometer.org/wp-content/uploads/2025/07/AD1023-Au-Benin-les-conditions-de-vie-se-deteriorent-Afrobarometer-23juillet25.pdf",
+    "publisher": "Afrobarometer",
+    "source_type": "survey_institute",
+    "published": "Juillet 2025",
+    "observation_period": "Janvier-février 2024",
+    "geographic_coverage": "Bénin",
+    "population": "1 200 adultes de 18 ans et plus",
+    "method": "Sondage représentatif, ±3 points",
+    "limitations": "Mesure des perceptions",
+    "cited_in": {
+      "study_id": "STU-BJ-01",
+      "reference": 7
+    }
+  },
+  {
+    "id": "SRC-BJ-013",
+    "title": "(titre non fourni par l'étude)",
+    "url": "https://tradingeconomics.com/benin/population/forecast",
+    "publisher": "tradingeconomics.com",
+    "source_type": "data_aggregator",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BJ-01",
+      "reference": 13
+    }
+  },
+  {
+    "id": "SRC-BJ-016",
+    "title": "(titre non fourni par l'étude)",
+    "url": "https://instad.bj/images/docs/insae-statistiques/enquetes-recensements/EDS/2017-2018/2.Benin_EDSBV_Rapportde_Synthese.pdf",
+    "publisher": "INStaD (Bénin)",
+    "source_type": "official",
+    "published": null,
+    "observation_period": "2017-2018",
+    "geographic_coverage": "Bénin",
+    "population": "15-49 ans",
+    "method": "Enquête démographique et de santé",
+    "limitations": "Ancienne",
+    "cited_in": {
+      "study_id": "STU-BJ-01",
+      "reference": 16
+    }
+  },
+  {
+    "id": "SRC-BJ-017",
+    "title": "MICS BÉNIN Générer des évidences pour agir en faveur des enfants",
+    "url": "https://mics.ipums.org/mics/resources/enum_materials_pdf/report_bj2021a_fre.pdf",
+    "publisher": "mics.ipums.org",
+    "source_type": "survey_institute",
+    "published": null,
+    "observation_period": "2021-2022",
+    "geographic_coverage": "Bénin",
+    "population": "16 790 ménages",
+    "method": "Enquête à indicateurs multiples",
+    "limitations": "Écarts avec l'enquête démographique",
+    "cited_in": {
+      "study_id": "STU-BJ-01",
+      "reference": 17
+    }
+  },
+  {
+    "id": "SRC-BJ-018",
+    "title": "Bénin - Demographic and Health Survey - 2019 - RHSC",
+    "url": "https://www.rhsupplies.org/activities-resources/publications/benin-demographic-and-health-survey-2019-8197/",
+    "publisher": "www.rhsupplies.org",
+    "source_type": "data_aggregator",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BJ-01",
+      "reference": 18
+    }
+  },
+  {
+    "id": "SRC-BJ-019",
+    "title": "Document de la Banque mondiale citant l'EDSB 2017-2018",
+    "url": "https://documents1.worldbank.org/curated/en/099600109192255165/pdf/P1715450632fe307e0b58e00601b7ca1945.pdf",
+    "publisher": "Banque mondiale",
+    "source_type": "international_organization",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BJ-01",
+      "reference": 19
+    }
+  },
+  {
+    "id": "SRC-BJ-022",
+    "title": "Languages of Benin",
+    "url": "https://en.wikipedia.org/wiki/Languages_of_Benin",
+    "publisher": "en.wikipedia.org",
+    "source_type": "reference_site",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BJ-01",
+      "reference": 22
+    }
+  },
+  {
+    "id": "SRC-BJ-029",
+    "title": "Salaire minimum (SMIG) Afrique de l'Ouest 2026 : 8 pays",
+    "url": "https://africapaierh.com/juridique/le-smig-en-afrique-de-louest/",
+    "publisher": "africapaierh.com",
+    "source_type": "commercial",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BJ-01",
+      "reference": 29
+    }
+  },
+  {
+    "id": "SRC-BJ-030",
+    "title": "TALON signe le décret portant relèvement du SMIG - 24 HEURES AU BENIN",
+    "url": "https://www.24haubenin.info/TALON-signe-le-decret-portant-relevement-du-SMIG-41751-41751-41751-41751-41751-41751",
+    "publisher": "www.24haubenin.info",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BJ-01",
+      "reference": 30
+    }
+  },
+  {
+    "id": "SRC-BJ-034",
+    "title": "Statistiques 2025 de la cybercriminalité",
+    "url": "https://cnin.bj/statistiques",
+    "publisher": "CNIN",
+    "source_type": "official",
+    "published": null,
+    "observation_period": "2025",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BJ-01",
+      "reference": 34
+    }
+  },
+  {
+    "id": "SRC-BJ-037",
+    "title": "GitHub - bienvenuessegnon/zem-tarif: Application pour estimer une fourchette de prix de course en zémidjan à Cotonou, Abomey-Calavi et Porto-Novo. · GitHub",
+    "url": "https://github.com/bienvenuessegnon/zem-tarif",
+    "publisher": "github.com",
+    "source_type": "unclassified",
+    "published": null,
+    "observation_period": "2019",
+    "geographic_coverage": "Cotonou",
+    "population": null,
+    "method": "Dépôt de code reprenant une étude SSATP",
+    "limitations": "Source indirecte",
+    "cited_in": {
+      "study_id": "STU-BJ-01",
+      "reference": 37
+    }
+  },
+  {
+    "id": "SRC-BJ-043",
+    "title": "Bombardements israélo-américains au Moyent-Orient : premières secousses sur le prix de l’essence Kpayo au Bénin",
+    "url": "https://www.banouto.bj/economie/article/20260312-bombardements-israelo-americains-au-moyent-orient-premieres-secousses-sur-le-prix-de-l-essence-kpayo-au-benin",
+    "publisher": "www.banouto.bj",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BJ-01",
+      "reference": 43
+    }
+  },
+  {
+    "id": "SRC-BJ-044",
+    "title": "Flambée du prix du « kpayo » au Bénin : Premiers effets de la crise au Moyen-Orient. - PRIME NEWS MONDE",
+    "url": "https://www.primenewsmonde.bj/2026/03/16/flambee-du-prix-du-kpayo-au-benin-premiers-effets-de-la-crise-au-moyen-orient/",
+    "publisher": "www.primenewsmonde.bj",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BJ-01",
+      "reference": 44
+    }
+  },
+  {
+    "id": "SRC-BJ-047",
+    "title": "L’économie informelle au Bénin",
+    "url": "https://fongbebenin.com/coutumes/informel-1.html",
+    "publisher": "fongbebenin.com",
+    "source_type": "commercial",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BJ-01",
+      "reference": 47
+    }
+  },
+  {
+    "id": "SRC-BJ-048",
+    "title": "Mini-stations au Bénin : 3 ans après Sèmè-Kraké, le pari fragile de la réforme de l'essence « kpayo » - lamétéo.info",
+    "url": "https://www.lameteo.info/mini-stations-au-benin-3-ans-apres-seme-krake-le-pari-fragile-de-la-reforme-de-lessence-kpayo/",
+    "publisher": "www.lameteo.info",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BJ-01",
+      "reference": 48
+    }
+  },
+  {
+    "id": "SRC-BJ-054",
+    "title": "Travail en ligne payant par mobile money au Bénin 2026",
+    "url": "https://blog.iambeezy.app/fr/travail-en-ligne-mobile-money-benin-fr-2026/",
+    "publisher": "blog.iambeezy.app",
+    "source_type": "commercial",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BJ-01",
+      "reference": 54
+    }
+  },
+  {
+    "id": "SRC-BJ-057",
+    "title": "Français populaire béninois",
+    "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ais_populaire_b%C3%A9ninois",
+    "publisher": "fr.wikipedia.org",
+    "source_type": "reference_site",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BJ-01",
+      "reference": 57
+    }
+  },
+  {
+    "id": "SRC-BJ-058",
+    "title": "GitHub - elysekoffi-Dataanalysis/uemoa-inclusion-financiere: Étude de l’inclusion financière et du développement dans les pays de l’UEMOA (Excel, SQL, Power BI) · GitHub",
+    "url": "https://github.com/elysekoffi-Dataanalysis/uemoa-inclusion-financiere",
+    "publisher": "github.com",
+    "source_type": "unclassified",
+    "published": null,
+    "observation_period": "2024",
+    "geographic_coverage": "UEMOA",
+    "population": "Adultes",
+    "method": "Analyse non officielle des microdonnées Findex",
+    "limitations": "Non officielle",
+    "cited_in": {
+      "study_id": "STU-BJ-01",
+      "reference": 58
+    }
+  },
+  {
+    "id": "SRC-BJ-068",
+    "title": "Octobre 2025 RAPPORT 2025 ALLOCATION ET IMPACT",
+    "url": "https://odd.finances.bj/wp-content/uploads/2025/03/Benin_Rapport-dallocation-et-dimpact-Eurobond-ODD_2025.pdf",
+    "publisher": "odd.finances.bj",
+    "source_type": "official",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BJ-01",
+      "reference": 68
+    }
+  },
+  {
+    "id": "SRC-BJ-071",
+    "title": "Création d'entreprise Bénin : APIEx et IFU",
+    "url": "https://www.finaia.co/demarches/benin/creation-entreprise-apiex",
+    "publisher": "www.finaia.co",
+    "source_type": "commercial",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BJ-01",
+      "reference": 71
+    }
+  },
+  {
+    "id": "SRC-BJ-072",
+    "title": "Sole proprietorship benin company registration guide and tax rules",
+    "url": "https://www.acciyo.com/sole-proprietorship-benin-company-registration-guide-and-tax-rules/",
+    "publisher": "www.acciyo.com",
+    "source_type": "commercial",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BJ-01",
+      "reference": 72
+    }
+  },
+  {
+    "id": "SRC-BJ-073",
+    "title": "Créer son entreprise au Bénin en 2026 : SARL, SAS ou SA — démarches et délais",
+    "url": "https://www.cabinet-adjai.com/fr/blog/creer-entreprise-benin-sarl-sa-ohada-comparatif",
+    "publisher": "www.cabinet-adjai.com",
+    "source_type": "commercial",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BJ-01",
+      "reference": 73
+    }
+  },
+  {
+    "id": "SRC-BJ-074",
+    "title": "Créer une entreprise au Bénin en 2026 : coûts, démarches et formes juridiques",
+    "url": "https://www.yoon.africa/guide-pratique/creer-une-entreprise-au-benin-guide-complet",
+    "publisher": "www.yoon.africa",
+    "source_type": "commercial",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BJ-01",
+      "reference": 74
+    }
+  },
+  {
+    "id": "SRC-BJ-082",
+    "title": "Connectivité mobile au Bénin : 10,6 millions d’utilisateurs actifs recensés au troisième trimestre 2025 - LA MARINA BJ",
+    "url": "https://lamarinabj.com/index.php/2025/12/17/connectivite-mobile-au-benin-106-millions-dutilisateurs-actifs-recenses-au-troisieme-trimestre-2025/",
+    "publisher": "lamarinabj.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BJ-01",
+      "reference": 82
+    }
+  },
+  {
+    "id": "SRC-BJ-097",
+    "title": "Bénin : 1 500 interpellations liées à la cybercriminalité en 2025 - La Nouvelle Tribune",
+    "url": "https://lanouvelletribune.info/2026/01/benin-1-500-interpellations-liees-a-la-cybercriminalite-en-2025/",
+    "publisher": "lanouvelletribune.info",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BJ-01",
+      "reference": 97
+    }
+  },
+  {
+    "id": "SRC-BJ-099",
+    "title": "Face à la cybercriminalité, le Bénin renforce son action : Bilan 2025 du Centre national d’investigations - Le Béninois Libéré",
+    "url": "https://lebeninoislibere.bj/face-a-la-cybercriminalite-le-benin-renforce-son-action-bilan-2025-du-centre-national-dinvestigations/",
+    "publisher": "lebeninoislibere.bj",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BJ-01",
+      "reference": 99
+    }
+  },
+  {
+    "id": "SRC-BJ-801",
+    "title": "Rapport annuel d'activités 2025",
+    "url": "https://arcep.bj/wp-content/uploads/2026/05/Rapport-Annuel-dActivités-2025-ARCEP-BENIN.pdf",
+    "publisher": "ARCEP Bénin",
+    "source_type": "official",
+    "published": null,
+    "observation_period": "2025",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": null
+  },
+  {
+    "id": "SRC-CD-001",
+    "title": "Digital 2025: The Democratic Republic Of The Congo — DataReportal",
+    "url": "https://datareportal.com/reports/digital-2025-democratic-republic-of-the-congo",
+    "publisher": "DataReportal / Kepios",
+    "source_type": "data_aggregator",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CD-01",
+      "reference": 1
+    }
+  },
+  {
+    "id": "SRC-CD-002",
+    "title": "Digital 2026: The Democratic Republic Of The Congo — DataReportal",
+    "url": "https://datareportal.com/reports/digital-2026-democratic-republic-of-the-congo",
+    "publisher": "DataReportal / Kepios",
+    "source_type": "data_aggregator",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CD-01",
+      "reference": 2
+    }
+  },
+  {
+    "id": "SRC-CD-003",
+    "title": "Analyse Concurrence Digitale RDC : Outils et Méthodes",
+    "url": "https://wise-hustlers.com/blog/analyse-de-la-concurrence-digitale-outils-et-methodes-pour-le-marche-rdc-rdc",
+    "publisher": "wise-hustlers.com",
+    "source_type": "commercial",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CD-01",
+      "reference": 3
+    }
+  },
+  {
+    "id": "SRC-CD-010",
+    "title": "Délestages à Kinshasa : Teddy Lwamba annonce 134 MW supplémentaires pour soulager la capitale - Focus Actu",
+    "url": "https://www.focus-actu.cd/2026/10/02/delestages-a-kinshasa-teddy-lwamba-annonce-134-mw-supplementaires-pour-soulager-la-capitale/",
+    "publisher": "www.focus-actu.cd",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CD-01",
+      "reference": 10
+    }
+  },
+  {
+    "id": "SRC-CD-011",
+    "title": "Mbuji-Mayi plongé dans le noir depuis près de deux semaines",
+    "url": "https://www.nouveaumedia.cd/mbuji-mayi-plonge-dans-le-noir-depuis-pres-de-deux-semaines/",
+    "publisher": "www.nouveaumedia.cd",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CD-01",
+      "reference": 11
+    }
+  },
+  {
+    "id": "SRC-CD-012",
+    "title": "Kinshasa : tarifs bus explosent, les Kinois subissent la loi des chauffeurs",
+    "url": "https://www.congoquotidien.com/2026/04/29/transport-commun-kinshasa-tarifs-fluctuants/",
+    "publisher": "www.congoquotidien.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CD-01",
+      "reference": 12
+    }
+  },
+  {
+    "id": "SRC-CD-013",
+    "title": "Crise des transports à Kinshasa après de nouvelles taxes automobiles paralysantes - Journal de Kinshasa",
+    "url": "https://www.journaldekinshasa.com/crise-des-transports-a-kinshasa-apres-de-nouvelles-taxes-automobiles-paralysantes/",
+    "publisher": "www.journaldekinshasa.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CD-01",
+      "reference": 13
+    }
+  },
+  {
+    "id": "SRC-CD-015",
+    "title": "Crise monétaire à Bukavu : les habitants obligés de faire preuve d’une adaptabilité constante - Labeur Info",
+    "url": "https://labeur.info/crise-monetaire-a-bukavu-les-habitants-obliges-de-faire-preuve-dune-adaptabilite-constante/",
+    "publisher": "labeur.info",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CD-01",
+      "reference": 15
+    }
+  },
+  {
+    "id": "SRC-CD-017",
+    "title": "Goma : 3,5% de commission toujours perçus par les agents de mobile money à chaque retrait",
+    "url": "https://7sur7.cd/2025/11/27/goma-35-de-commission-toujours-percus-par-les-agents-de-mobile-money-chaque-retrait",
+    "publisher": "7sur7.cd",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CD-01",
+      "reference": 17
+    }
+  },
+  {
+    "id": "SRC-CD-018",
+    "title": "Crise à Goma : Les banques fermées, la population asphyxiée",
+    "url": "https://www.congoquotidien.com/2025/02/13/actualite-rdc-crise-banques-goma/",
+    "publisher": "www.congoquotidien.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CD-01",
+      "reference": 18
+    }
+  },
+  {
+    "id": "SRC-CD-019",
+    "title": "Étude de Cas : KinshasaShop et ses 5000 Commandes par Mois via WhatsApp",
+    "url": "https://whakup.com/blog/rdc/whatsapp-etude-cas-entreprise-kinshasa-ventes",
+    "publisher": "whakup.com",
+    "source_type": "commercial",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CD-01",
+      "reference": 19
+    }
+  },
+  {
+    "id": "SRC-CD-020",
+    "title": "Commerce en ligne à Kinshasa : la confiance, clé des achats",
+    "url": "https://www.congoquotidien.com/2026/09/19/commerce-ligne-kinshasa-arnaques/",
+    "publisher": "www.congoquotidien.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CD-01",
+      "reference": 20
+    }
+  },
+  {
+    "id": "SRC-CD-025",
+    "title": "Nord-Kivu : grève des petits commerçants de Butembo contre les « tracasseries fiscales et administratives »",
+    "url": "https://congorassure.cd/index.php/societe/2026/11/02/nord-kivu-greve-des-petits-commercants-de-butembo-contre-les-tracasseries",
+    "publisher": "congorassure.cd",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CD-01",
+      "reference": 25
+    }
+  },
+  {
+    "id": "SRC-CD-034",
+    "title": "Congo-Kinshasa: Conséquences des délestages électriques renforcés à Kinshasa - allAfrica.com",
+    "url": "https://fr.allafrica.com/stories/202611300389.html",
+    "publisher": "fr.allafrica.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CD-01",
+      "reference": 34
+    }
+  },
+  {
+    "id": "SRC-CD-041",
+    "title": "Achats et coût de la vie au Congo",
+    "url": "https://www.congo.fr/vie-pratique/shopping.html",
+    "publisher": "www.congo.fr",
+    "source_type": "unclassified",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CD-01",
+      "reference": 41
+    }
+  },
+  {
+    "id": "SRC-CD-042",
+    "title": "Franc congolais : la monnaie se redresse, et 87 % de l'argent reste en dollars",
+    "url": "https://beto.cd/franc-congolais-dollarisation-defiance-depots/",
+    "publisher": "beto.cd",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CD-01",
+      "reference": 42
+    }
+  },
+  {
+    "id": "SRC-CD-045",
+    "title": "RDC : le mobile money est-il un levier de l’inclusion financière ? - CIOMAG",
+    "url": "https://cio-mag.com/rdc-le-mobile-money-est-il-un-levier-de-linclusion-financiere/",
+    "publisher": "cio-mag.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CD-01",
+      "reference": 45
+    }
+  },
+  {
+    "id": "SRC-CD-046",
+    "title": "Towards the end of cash payments in US dollars in the DRC - BDO",
+    "url": "https://www.bdo-ea.com/fr-fr/insights/towards-the-end-of-cash-payments-in-us-dollars-in-the-drc",
+    "publisher": "www.bdo-ea.com",
+    "source_type": "unclassified",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CD-01",
+      "reference": 46
+    }
+  },
+  {
+    "id": "SRC-CD-048",
+    "title": "Banques de RDC : le Pari de la Modernisation Financière",
+    "url": "https://forbesafrique.com/banques-de-rdc-le-pari-de-la-modernisation-financiere/",
+    "publisher": "Forbes Afrique",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CD-01",
+      "reference": 48
+    }
+  },
+  {
+    "id": "SRC-CD-049",
+    "title": "Afrique Centrale: Est de la RDC - Un an après la bataille de Goma, les blessures et la résilience",
+    "url": "https://fr.allafrica.com/stories/202601260200.html",
+    "publisher": "fr.allafrica.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CD-01",
+      "reference": 49
+    }
+  },
+  {
+    "id": "SRC-CD-050",
+    "title": "Conflit AFC/M23 à Bukavu : les opérateurs prélèvent systématiquement 10 % sur les transactions via Mobile Money",
+    "url": "https://deskeco.com/index.php/2025/04/08/conflit-afcm23-bukavu-les-operateurs-prelevent-systematiquement-10-sur-les-transactions-mobile-money",
+    "publisher": "deskeco.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CD-01",
+      "reference": 50
+    }
+  },
+  {
+    "id": "SRC-CD-051",
+    "title": "La République du cash : pourquoi la RDC résiste encore à la révolution du mobile money",
+    "url": "https://libregrandlac.com/article/8046/la-republique-du-cash-:-pourquoi-la-rdc-resiste-encore-a-la-revolution-du-mobile-money",
+    "publisher": "libregrandlac.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CD-01",
+      "reference": 51
+    }
+  },
+  {
+    "id": "SRC-CD-052",
+    "title": "Les tontines (likelemba) en RD Congo - REVUE-CRIGED",
+    "url": "https://criged-isc.org/pdfFile/78_20-35.pdf",
+    "publisher": "criged-isc.org",
+    "source_type": "academic",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CD-01",
+      "reference": 52
+    }
+  },
+  {
+    "id": "SRC-CD-055",
+    "title": "Pourquoi l'internet coûte si cher en RDC : le vrai prix du gigaoctet, et à qui il profite - BETO",
+    "url": "https://beto.cd/pourquoi-internet-coute-si-cher-rdc-prix-gigaoctet/",
+    "publisher": "beto.cd",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CD-01",
+      "reference": 55
+    }
+  },
+  {
+    "id": "SRC-CD-056",
+    "title": "Livraison e-commerce à Kinshasa : Guide et Options (2026)",
+    "url": "https://elitewebcongo.com/livraison-ecommerce-kinshasa-options-guide/",
+    "publisher": "elitewebcongo.com",
+    "source_type": "commercial",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CD-01",
+      "reference": 56
+    }
+  },
+  {
+    "id": "SRC-CD-057",
+    "title": "Vendre en Ligne Kinshasa 2026 : Plateformes et Guide",
+    "url": "https://blog.iambeezy.app/fr/vendre-en-ligne-kinshasa-2026/",
+    "publisher": "blog.iambeezy.app",
+    "source_type": "commercial",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CD-01",
+      "reference": 57
+    }
+  },
+  {
+    "id": "SRC-CD-058",
+    "title": "RDC : des arnaqueurs proposent des offres internet à bas prix pour vider les comptes Mobile Money",
+    "url": "https://www.radiookapi.net/2026/07/25/actualite/societe/rdc-des-arnaqueurs-proposent-des-offres-internet-bas-prix-pour-vider",
+    "publisher": "Radio Okapi",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CD-01",
+      "reference": 58
+    }
+  },
+  {
+    "id": "SRC-CD-059",
+    "title": "Butembo : deuxième jour de grève des commerçants contre la pression fiscale",
+    "url": "https://kivumorningpost.com/2026/11/03/butembo-deuxieme-jour-de-greve-des-commercants-contre-la-pression-fiscale/",
+    "publisher": "kivumorningpost.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CD-01",
+      "reference": 59
+    }
+  },
+  {
+    "id": "SRC-CD-060",
+    "title": "La COPEMECO est favorable au guichet unique pour les PME - Business et Finances",
+    "url": "https://business-et-finances.com/la-copemeco-est-favorable-au-guichet-unique-pour-les-pme/",
+    "publisher": "business-et-finances.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CD-01",
+      "reference": 60
+    }
+  },
+  {
+    "id": "SRC-CD-062",
+    "title": "L’escroquerie autour des transferts d’argent par Mobile money en RDC",
+    "url": "https://habarirdc.net/escroquerie-transfert-argent-mobile-money-rdc/",
+    "publisher": "habarirdc.net",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CD-01",
+      "reference": 62
+    }
+  },
+  {
+    "id": "SRC-CD-071",
+    "title": "Garanties de l’autonomie patrimoniale des jeunes Églises en République démocratique du Congo",
+    "url": "https://cairn.info/revue-l-annee-canonique-2008-1-page-317.htm",
+    "publisher": "cairn.info",
+    "source_type": "academic",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CD-01",
+      "reference": 71
+    }
+  },
+  {
+    "id": "SRC-CD-072",
+    "title": "Jeunes, culture de la rue et violence urbaine en Afrique / Youth, Street Culture and Urban Violence in Africa - Kinshasa. Anomie, ‘ambiance’ et violence - IFRA-Nigeria",
+    "url": "https://books.openedition.org/ifra/867?lang=en",
+    "publisher": "books.openedition.org",
+    "source_type": "academic",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CD-01",
+      "reference": 72
+    }
+  },
+  {
+    "id": "SRC-CD-073",
+    "title": "Lingala : Expressions verbales - ksludotique",
+    "url": "https://www.ksludotique.com/espace-lingala/lingala-expressions-verbales/",
+    "publisher": "www.ksludotique.com",
+    "source_type": "reference_site",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CD-01",
+      "reference": 73
+    }
+  },
+  {
+    "id": "SRC-CD-074",
+    "title": "Le parler kinois - MBOKAMOSIKA",
+    "url": "https://www.mbokamosika.com/2016/05/le-parler-kinois.html",
+    "publisher": "www.mbokamosika.com",
+    "source_type": "reference_site",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CD-01",
+      "reference": 74
+    }
+  },
+  {
+    "id": "SRC-CD-075",
+    "title": "Le parler kinois: Kinshasa réinvente le lingala ! — Arts.cd",
+    "url": "https://arts.cd/le-parler-kinois-kinshasa-reinvente-le-lingala",
+    "publisher": "arts.cd",
+    "source_type": "reference_site",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CD-01",
+      "reference": 75
+    }
+  },
+  {
+    "id": "SRC-CD-095",
+    "title": "GSJ: Volume 14, Issue 3, March 2026, Online: ISSN 2320-9186",
+    "url": "https://www.globalscientificjournal.com/researchpaper/Les_Motivations_sous_jacentes_l_Utilisation_de_l_Intelligence_Artificielle_par_les_tudiants_de_l_Universit_de_Kinshasa_.pdf",
+    "publisher": "www.globalscientificjournal.com",
+    "source_type": "academic",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CD-01",
+      "reference": 95
+    }
+  },
+  {
+    "id": "SRC-CD-100",
+    "title": "Rapport du marché de la téléphonie mobile, T4 2025",
+    "url": "https://arptc.gouv.cd/app/uploads/2026/04/ARPTC_RAPPORT-T4-25_10-04-2026.pdf",
+    "publisher": "ARPTC",
+    "source_type": "official",
+    "published": null,
+    "observation_period": "Quatrième trimestre 2025",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CD-01",
+      "reference": 100
+    }
+  },
+  {
+    "id": "SRC-CI-001",
+    "title": "Anstat",
+    "url": "https://www.anstat.ci/assets/publications/files/File_val_indicateur1767628335.pdf",
+    "publisher": "ANStat (Côte d'Ivoire)",
+    "source_type": "official",
+    "published": "Juillet 2022",
+    "observation_period": "Décembre 2021",
+    "geographic_coverage": "Côte d'Ivoire",
+    "population": "Tous les résidents",
+    "method": "Recensement",
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 1
+    }
+  },
+  {
+    "id": "SRC-CI-002",
+    "title": "Digital 2026: Côte D’Ivoire — DataReportal – Global Digital Insights",
+    "url": "https://datareportal.com/reports/digital-2026-cote-divoire",
+    "publisher": "DataReportal / Kepios",
+    "source_type": "data_aggregator",
+    "published": "Novembre 2025",
+    "observation_period": "Octobre 2025",
+    "geographic_coverage": "Côte d'Ivoire",
+    "population": "Population totale et audiences",
+    "method": "Agrégation de données ONU, GSMA et plateformes",
+    "limitations": "Audiences publicitaires, pas des personnes uniques",
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 2
+    }
+  },
+  {
+    "id": "SRC-CI-003",
+    "title": "ehcvm 2021-2022",
+    "url": "https://www.anstat.ci/assets/projet/ehcvm2021.pdf",
+    "publisher": "ANStat (Côte d'Ivoire)",
+    "source_type": "official",
+    "published": "2024-2025",
+    "observation_period": "2021-2022",
+    "geographic_coverage": "Côte d'Ivoire",
+    "population": "Ménages",
+    "method": "Enquête auprès des ménages",
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 3
+    }
+  },
+  {
+    "id": "SRC-CI-004",
+    "title": "Côte d'Ivoire : Selon le gouvernement, 37,5% de la population vit dans la pauvreté, le Bounkani, le Folon et la Bagoué, parmi les régions les plus touchées - KOACI",
+    "url": "https://www.koaci.com/article/2025/01/14/afrique/culture/cote-divoire-selon-le-gouvernement-375-de-la-population-vit-dans-la-pauvrete-le-bounkani-le-folon-et-la-bagoue-parmi-les-regions-les-plus-touchees_183742.html",
+    "publisher": "www.koaci.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 4
+    }
+  },
+  {
+    "id": "SRC-CI-006",
+    "title": "ANStat — Bulletin trimestriel des statistiques du marché du travail · page 1",
+    "url": "https://www.anstat.ci/assets/publications/files/File_val_indicateur_20261124132632_f8b9bcfe5b960219.pdf",
+    "publisher": "ANStat (Côte d'Ivoire)",
+    "source_type": "official",
+    "published": "Novembre 2026",
+    "observation_period": "Premier trimestre 2026",
+    "geographic_coverage": "Côte d'Ivoire",
+    "population": "16 ans et plus",
+    "method": "Enquête emploi",
+    "limitations": "Lecture de colonnes à vérifier selon l'étude",
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 6
+    }
+  },
+  {
+    "id": "SRC-CI-007",
+    "title": "LE TISSU PRODUCTIF IVOIRIEN : STRUCTURE, DYNAMIQUE ET CARACTÉRISTIQUES DES",
+    "url": "https://www.anstat.ci/assets/publications/files/File_val_indicateur_20261215064214_671f5f37b7372a50.pdf",
+    "publisher": "ANStat (Côte d'Ivoire)",
+    "source_type": "official",
+    "published": "Décembre 2026",
+    "observation_period": "2024-2025",
+    "geographic_coverage": "Côte d'Ivoire",
+    "population": "Entreprises et unités de production",
+    "method": "Recensement des entreprises",
+    "limitations": "Hors agriculture, transport informel et ambulants ; lu par extraits",
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 7
+    }
+  },
+  {
+    "id": "SRC-CI-008",
+    "title": "RAPPORT SUR LA SITUATION DE L’INCLUSION FINANCIERE DANS L’UEMOA AU COURS DE",
+    "url": "https://www.bceao.int/sites/default/files/2026-10/Rapport_Annuel_Inclusion_Financiere_2025.pdf",
+    "publisher": "BCEAO",
+    "source_type": "international_organization",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 8
+    }
+  },
+  {
+    "id": "SRC-CI-009",
+    "title": "Côte d'Ivoire : Inclusion financière, le Trésor public lance la bataille du compte bancaire et de l'assurance - KOACI",
+    "url": "https://www.koaci.com/article/2026/08/13/cote-divoire/economie/cote-divoire-inclusion-financiere-le-tresor-public-lance-la-bataille-du-compte-bancaire-et-de-lassurance_199521.html",
+    "publisher": "www.koaci.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 9
+    }
+  },
+  {
+    "id": "SRC-CI-010",
+    "title": "BankAssur Afrik - Côte d’Ivoire : Pourquoi 88,7% d’inclusion financière ne signifient pas que tout le monde est bancarisé",
+    "url": "https://bankassurafrik.com/news/cote-d-ivoire-pourquoi-88-7-d-inclusion-financiere-ne-signifient-pas-que-tout-le-monde-est-bancarise",
+    "publisher": "bankassurafrik.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 10
+    }
+  },
+  {
+    "id": "SRC-CI-011",
+    "title": "Paid Ads in Côte d’Ivoire: Reach Buyers Profitably",
+    "url": "https://ttgcreatives.com/articles/paid-ads-ppc-cote-divoire-market",
+    "publisher": "ttgcreatives.com",
+    "source_type": "commercial",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 11
+    }
+  },
+  {
+    "id": "SRC-CI-012",
+    "title": "Rapport ARTCI 2025 : Les Chiffres Clés du Secteur Telecom Ivoirien",
+    "url": "https://ouragafranck.wordpress.com/2025/09/15/rapport-artci-2025-les-chiffres-cles-du-secteur-telecom-ivoirien/",
+    "publisher": "ouragafranck.wordpress.com",
+    "source_type": "unclassified",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 12
+    }
+  },
+  {
+    "id": "SRC-CI-013",
+    "title": "E-commerce : le retrait de Jumia ouvre-t-il une nouvelle frontière aux acteurs africains ?",
+    "url": "https://forbesafrique.com/e-commerce-le-retrait-de-jumia-ouvre-t-il-une-nouvelle-frontiere-aux-acteurs-africains/",
+    "publisher": "Forbes Afrique",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 13
+    }
+  },
+  {
+    "id": "SRC-CI-016",
+    "title": "(PDF) FEMMES, REVENUS VIVRIERS ET LUTTE CONTRE LA PAUVRETE DANS LA SOUS-PREFECTURE DE TOUMODI (COTE D'IVOIRE)",
+    "url": "https://www.researchgate.net/publication/394529701_FEMMES_REVENUS_VIVRIERS_ET_LUTTE_CONTRE_LA_PAUVRETE_DANS_LA_SOUS-PREFECTURE_DE_TOUMODI_COTE_D'IVOIRE",
+    "publisher": "www.researchgate.net",
+    "source_type": "academic",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 16
+    }
+  },
+  {
+    "id": "SRC-CI-019",
+    "title": "Cerist",
+    "url": "https://asjp.cerist.dz/en/downArticle/531/10/1/174110",
+    "publisher": "asjp.cerist.dz",
+    "source_type": "academic",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 19
+    }
+  },
+  {
+    "id": "SRC-CI-020",
+    "title": "REPORTAGE. Francophonie : comment le nouchi, cet argot des quartiers d'Abidjan, enjaille peu à peu la langue française",
+    "url": "https://www.franceinfo.fr/culture/patrimoine/francophonie/reportage-francophonie-comment-le-nouchi-cet-argot-des-quartiers-d-abidjan-enjaille-peu-a-peu-la-langue-francaise_6433681.html",
+    "publisher": "www.franceinfo.fr",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 20
+    }
+  },
+  {
+    "id": "SRC-CI-022",
+    "title": "Résultats du RGPH 2021 en Côte d'Ivoire",
+    "url": "https://www.scribd.com/document/640125498/mpd-resultats-globaux",
+    "publisher": "www.scribd.com",
+    "source_type": "unclassified",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 22
+    }
+  },
+  {
+    "id": "SRC-CI-025",
+    "title": "Ministère du Plan et du Développement :: Indicateurs clés",
+    "url": "https://plan.gouv.ci/dashboard/6/indicateurs",
+    "publisher": "plan.gouv.ci",
+    "source_type": "official",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 25
+    }
+  },
+  {
+    "id": "SRC-CI-026",
+    "title": "Côte d’Ivoire: Enquête Démographique et de Santé (2021) - RHSC",
+    "url": "https://www.rhsupplies.org/activities-resources/publications/cote-divoire-enquete-demographique-et-de-sante-2021-8825/",
+    "publisher": "www.rhsupplies.org",
+    "source_type": "data_aggregator",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 26
+    }
+  },
+  {
+    "id": "SRC-CI-029",
+    "title": "Evolution du taux de Pauvrete en Côte d'Ivoire de 1985 à 2021",
+    "url": "https://data.gouv.ci/datasets/evolution-du-taux-de-pauvrete-en-cote-divoire-de-1985-a-2021",
+    "publisher": "data.gouv.ci",
+    "source_type": "official",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 29
+    }
+  },
+  {
+    "id": "SRC-CI-033",
+    "title": "Tendances du Marché du travail — Statistiques ONEF",
+    "url": "https://onef.ci/statistiques/marche-du-travail",
+    "publisher": "ONEF (Côte d'Ivoire)",
+    "source_type": "official",
+    "published": "2025-2026",
+    "observation_period": "2024",
+    "geographic_coverage": "Côte d'Ivoire",
+    "population": "Actifs",
+    "method": null,
+    "limitations": "Données provisoires, non validées",
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 33
+    }
+  },
+  {
+    "id": "SRC-CI-038",
+    "title": "Que la route soit bonne : Améliorer la mobilité urbaine à Abidjan, Groupe de la Banque mondiale, 2019",
+    "url": "https://www.wathi.org/que-la-route-soit-bonne-ameliorer-la-mobilite-urbaine-a-abidjan-groupe-de-la-banque-mondiale-2019/",
+    "publisher": "www.wathi.org",
+    "source_type": "unclassified",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 38
+    }
+  },
+  {
+    "id": "SRC-CI-039",
+    "title": "Adoption et usages des services de e-hailing pour la mobilité nocturne des femmes à Abidjan (Côte d’Ivoire)",
+    "url": "https://journals.openedition.org/echogeo/29090",
+    "publisher": "journals.openedition.org",
+    "source_type": "academic",
+    "published": "2025-2026",
+    "observation_period": null,
+    "geographic_coverage": "Abidjan",
+    "population": "Femmes",
+    "method": "Étude qualitative",
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 39
+    }
+  },
+  {
+    "id": "SRC-CI-049",
+    "title": "Top 10 African Countries Where Mobile Money Accounts Are Most Common in 2026",
+    "url": "https://www.africanexponent.com/top-10-african-countries-where-mobile-money-accounts-are-most-common-in-2026/",
+    "publisher": "www.africanexponent.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 49
+    }
+  },
+  {
+    "id": "SRC-CI-050",
+    "title": "HOME - IN CÔTE D'IVOIRE",
+    "url": "https://www.incotedivoire.net/article-flash/C%C3%B4te%20d%E2%80%99Ivoire:%20Mobile%20Money%20Drives%20Financial%20Inclusion,%20but%20Access%20to%20Credit%20Remains%20Limited",
+    "publisher": "www.incotedivoire.net",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 50
+    }
+  },
+  {
+    "id": "SRC-CI-052",
+    "title": "Inclusion financière en Côte d’Ivoire : les femmes réduisent l’écart grâce au mobile money - Afriveille",
+    "url": "https://afriveille.com/inclusion-financiere-en-cote-divoire-les-femmes-reduisent-lecart-grace-au-mobile-money/",
+    "publisher": "afriveille.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 52
+    }
+  },
+  {
+    "id": "SRC-CI-053",
+    "title": "Rapport ARTCI T4 2025 : Internet s'ancre dans le quotidien des Ivoiriens",
+    "url": "https://aristechnologies.ci/blog/rapport-artci-internet-cote-divoire-2025.html",
+    "publisher": "aristechnologies.ci",
+    "source_type": "commercial",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 53
+    }
+  },
+  {
+    "id": "SRC-CI-056",
+    "title": "Côte d’Ivoire : Wave bouleverse les habitudes de paiement du secteur informel — L'Economie",
+    "url": "https://leconomie.info/article/cote-divoire-wave-bouleverse-les-habitudes-de-paiement-du-secteur-informel",
+    "publisher": "leconomie.info",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 56
+    }
+  },
+  {
+    "id": "SRC-CI-067",
+    "title": "Sondage accablant d'Afrobaromètre \"Le gouvernement ivoirien ne se préoccupe pas suffisamment des problèmes des jeunes\" -",
+    "url": "https://connectionivoirienne.net/2024/05/09/sondage-accablant-dafrobarometre-le-gouvernement-ivoirien-ne-se-preoccupe-pas-suffisamment-des-problemes-des-jeunes/",
+    "publisher": "connectionivoirienne.net",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 67
+    }
+  },
+  {
+    "id": "SRC-CI-069",
+    "title": "Confiance dans le E-commerce à Abidjan",
+    "url": "https://fr.scribd.com/document/826901897/Tire-a-Part-Sagbo-Jean-Louis-Hippolyte-LOGNON",
+    "publisher": "fr.scribd.com",
+    "source_type": "unclassified",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 69
+    }
+  },
+  {
+    "id": "SRC-CI-073",
+    "title": "Facture normalisée électronique (FNE) en Côte d'Ivoire : le guide",
+    "url": "https://otto.hntic.fr/facture-normalisee-electronique",
+    "publisher": "otto.hntic.fr",
+    "source_type": "commercial",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 73
+    }
+  },
+  {
+    "id": "SRC-CI-074",
+    "title": "Electronic Invoice (FNE) Côte d’Ivoire 2026",
+    "url": "https://casskai.app/en/blog/facture-normalisee-electronique-fne-cote-divoire-2026",
+    "publisher": "casskai.app",
+    "source_type": "commercial",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 74
+    }
+  },
+  {
+    "id": "SRC-CI-078",
+    "title": "Faux QR codes et Mobile Money : le piège qui se glisse sur le comptoir du commerçant",
+    "url": "https://cybersecuritymag.africa/faux-qr-codes-et-mobile-money-le-piege-qui-se-glisse-sur-le-comptoir-du-commercant/",
+    "publisher": "cybersecuritymag.africa",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 78
+    }
+  },
+  {
+    "id": "SRC-CI-081",
+    "title": "Côte d'Ivoire : Téléphonie mobile, 59.942.676 d'abonnés au 30 juin 2025 et un chiffre d'affaires de plus de 257 milliards HT - KOACI",
+    "url": "https://www.koaci.com/index.php/article/2025/09/11/cote-divoire/societe/cote-divoire-telephonie-mobile-59942676-dabonnes-au-30-juin-2025-et-un-chiffre-daffaires-de-plus-de-257-milliards-ht_190072.html",
+    "publisher": "www.koaci.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 81
+    }
+  },
+  {
+    "id": "SRC-CI-086",
+    "title": "Le nouchi, l’argot d’Abidjan devenu parler national — Encyclopédie linguistique",
+    "url": "https://www.encyclopedie-linguistique.fr/argots-et-parlers/nouchi/",
+    "publisher": "www.encyclopedie-linguistique.fr",
+    "source_type": "academic",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 86
+    }
+  },
+  {
+    "id": "SRC-CI-090",
+    "title": "Le nouchi : une identité ivoirienne Hermann CHONOU",
+    "url": "https://journals.indexcopernicus.com/api/file/viewByFileId/118855",
+    "publisher": "journals.indexcopernicus.com",
+    "source_type": "academic",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 90
+    }
+  },
+  {
+    "id": "SRC-CI-091",
+    "title": "(titre non fourni par l'étude)",
+    "url": "https://revues.imist.ma/index.php/SLC/article/download/6286/3859",
+    "publisher": "revues.imist.ma",
+    "source_type": "academic",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 91
+    }
+  },
+  {
+    "id": "SRC-CI-101",
+    "title": "Cybercriminalité en Côte d'Ivoire : près de 23 milliards de FCFA perdus en 2025",
+    "url": "https://www.afriquesplus.com/article/cybercriminalite-en-cote-divoire-pres-de-23-milliards-de-fcfa-perdus-en-2025",
+    "publisher": "AfriquesPlus",
+    "source_type": "press",
+    "published": null,
+    "observation_period": "2025",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 101
+    }
+  },
+  {
+    "id": "SRC-CI-103",
+    "title": "Portail du gouvernement : bilan de la lutte contre l'incivisme sur Internet",
+    "url": "https://www.gouv.ci/actualite/acces-universel-a-lelectricite-le-taux-delectrification-des-localites-est-passe-de-331-en-2011-a-9567-en-juin-2025-1858",
+    "publisher": "Gouvernement de Côte d'Ivoire",
+    "source_type": "official",
+    "published": null,
+    "observation_period": "2024",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": "Le chiffre figure dans un encadré de la page, dont le sujet principal est l'électrification.",
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 103
+    }
+  },
+  {
+    "id": "SRC-CI-801",
+    "title": "EDS Côte d'Ivoire 2021, rapport de synthèse",
+    "url": "https://www.dhsprogram.com/pubs/pdf/SR280/SR280.pdf",
+    "publisher": "INS et ICF, programme DHS",
+    "source_type": "official",
+    "published": null,
+    "observation_period": "2021",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": null
+  },
+  {
+    "id": "SRC-CI-901",
+    "title": "(titre non fourni par l'étude)",
+    "url": "https://www.revues-ufhb-ci.org/fichiers/FICHIR_ARTICLE_3029.pdf",
+    "publisher": "www.revues-ufhb-ci.org",
+    "source_type": "academic",
+    "published": null,
+    "observation_period": "Données antérieures à 2023",
+    "geographic_coverage": "Côte d'Ivoire",
+    "population": "Jeunes diplômés",
+    "method": "Étude universitaire, base CREMIDE-CRDI",
+    "limitations": "Chiffres anciens",
+    "cited_in": {
+      "study_id": "STU-CI-02",
+      "reference": null
+    }
+  },
+  {
+    "id": "SRC-CI-902",
+    "title": "(titre non fourni par l'étude)",
+    "url": "https://socium.link/ressources/articles/smig-cote-divoire",
+    "publisher": "socium.link",
+    "source_type": "commercial",
+    "published": "Décembre 2026",
+    "observation_period": "2026-2027",
+    "geographic_coverage": "Côte d'Ivoire",
+    "population": "Salariés formels et employeurs",
+    "method": null,
+    "limitations": "Ne couvre pas l'informel",
+    "cited_in": {
+      "study_id": "STU-CI-02",
+      "reference": null
+    }
+  },
+  {
+    "id": "SRC-CI-903",
+    "title": "(titre non fourni par l'étude)",
+    "url": "https://news.abidjan.net/articles/746467/facturation-electronique-des-commercants-alertent-sur-les-risques-pour-les-pme",
+    "publisher": "Abidjan.net",
+    "source_type": "press",
+    "published": "2 février 2026",
+    "observation_period": "Janvier 2026",
+    "geographic_coverage": "Abidjan / national",
+    "population": "Commerçants, artisans et PME",
+    "method": "Article de presse",
+    "limitations": "Position syndicale",
+    "cited_in": {
+      "study_id": "STU-CI-02",
+      "reference": null
+    }
+  },
+  {
+    "id": "SRC-CI-904",
+    "title": "(titre non fourni par l'étude)",
+    "url": "https://www.revue-isg.com/index.php/home/article/download/2175/1676/7504",
+    "publisher": "www.revue-isg.com",
+    "source_type": "academic",
+    "published": "Octobre 2025",
+    "observation_period": "2022-2023",
+    "geographic_coverage": "Côte d'Ivoire",
+    "population": "PME et services comptables",
+    "method": "Étude académique",
+    "limitations": "La statistique de 65 % est citée d'un autre travail",
+    "cited_in": {
+      "study_id": "STU-CI-02",
+      "reference": null
+    }
+  },
+  {
+    "id": "SRC-CI-905",
+    "title": "(titre non fourni par l'étude)",
+    "url": "https://www.linfodrome.com/economie/129108-reclamations-clients-les-banques-ivoiriennes-obligees-de-repondre-sous-un-mois-des-janvier-2027",
+    "publisher": "Linfodrome",
+    "source_type": "press",
+    "published": "22 décembre 2026",
+    "observation_period": "2025-2026",
+    "geographic_coverage": "Abidjan / national",
+    "population": "Clients bancaires",
+    "method": "Article de presse",
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CI-02",
+      "reference": null
+    }
+  },
+  {
+    "id": "SRC-CI-906",
+    "title": "(titre non fourni par l'étude)",
+    "url": "https://www.aip.ci/cote-divoire-aip-les-tontines-alimentaires-un-dispositif-dentraide-et-depargne-au-profit-de-nombreuses-familles-modestes-a-abidjan-reportage/",
+    "publisher": "Agence ivoirienne de presse",
+    "source_type": "press",
+    "published": "2024-2026",
+    "observation_period": null,
+    "geographic_coverage": "Abidjan, Yopougon",
+    "population": "Femmes, familles modestes",
+    "method": "Reportage",
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CI-02",
+      "reference": null
+    }
+  },
+  {
+    "id": "SRC-CM-801",
+    "title": "ECAM 5 : indicateurs ODD",
+    "url": "https://web.archive.org/web/2025id_/https://ins-cameroun.cm/wp-content/uploads/2024/05/Page-ODD-ECAM5-Fr.pdf",
+    "publisher": "INS Cameroun",
+    "source_type": "official",
+    "published": null,
+    "observation_period": "2022",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": "Lu dans la copie archivée par web.archive.org ; le lien d'origine ne répondait plus.",
+    "cited_in": null
+  },
+  {
+    "id": "SRC-CM-802",
+    "title": "EESI 3, dépliant de l'enquête sur l'emploi",
+    "url": "https://web.archive.org/web/2025id_/https://ins-cameroun.cm/wp-content/uploads/2023/11/EESI3_Depliant_Emploi_FR_28_09_2023.pdf",
+    "publisher": "INS Cameroun",
+    "source_type": "official",
+    "published": null,
+    "observation_period": "2021",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": "Lu dans la copie archivée par web.archive.org ; le lien d'origine ne répondait plus.",
+    "cited_in": null
+  },
+  {
+    "id": "SRC-CM-803",
+    "title": "Secteur informel : en faits et chiffres",
+    "url": "https://cameroon-tribune.cm/article.html/61372/fr.html/secteur-informel-en-faits",
+    "publisher": "Cameroon Tribune, citant l'INS",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": null
+  },
+  {
+    "id": "SRC-CM-804",
+    "title": "Taux de pauvreté par région au Cameroun",
+    "url": "https://www.alwihdainfo.com/taux-de-pauvrete-par-region-au-cameroun-a145214/",
+    "publisher": "Alwihda Info, citant l'ECAM 5",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": null
+  },
+  {
+    "id": "SRC-NG-001",
+    "title": "(titre non fourni par l'étude)",
+    "url": "https://www.nigerianstat.gov.ng/download/1241429",
+    "publisher": "NBS (Nigeria)",
+    "source_type": "official",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 1
+    }
+  },
+  {
+    "id": "SRC-NG-003",
+    "title": "30% of Nigerians earn below ₦100,000; majority unsure income covers monthly costs — PiggyVest report",
+    "url": "https://techpoint.africa/insight/piggyvest-savings-report-2025/",
+    "publisher": "techpoint.africa",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 3
+    }
+  },
+  {
+    "id": "SRC-NG-005",
+    "title": "Nigeria Digital Statistics: 2022 vs 2026",
+    "url": "https://www.askyazi.com/useful-data-sources-for-africa/digital-nigeria-2022",
+    "publisher": "www.askyazi.com",
+    "source_type": "commercial",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 5
+    }
+  },
+  {
+    "id": "SRC-NG-010",
+    "title": "Nigeria Unemployment Rate: Understanding",
+    "url": "https://adediranadeyemi.com/blog/nigeria-unemployment-numbers-explained.html",
+    "publisher": "adediranadeyemi.com",
+    "source_type": "unclassified",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 10
+    }
+  },
+  {
+    "id": "SRC-NG-011",
+    "title": "Nigeria’s job creation crisis story",
+    "url": "https://ww.financialnigeria.com/nigeria-s-job-creation-crisis-story-blog-1024.html",
+    "publisher": "ww.financialnigeria.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 11
+    }
+  },
+  {
+    "id": "SRC-NG-012",
+    "title": "AD958: Nigerians say country is headed in wrong direction, oppose fuel-subsidy removal",
+    "url": "https://www.afrobarometer.org/publication/ad958-nigerians-say-country-is-headed-in-wrong-direction-oppose-fuel-subsidy-removal/",
+    "publisher": "Afrobarometer",
+    "source_type": "survey_institute",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 12
+    }
+  },
+  {
+    "id": "SRC-NG-014",
+    "title": "Nigeria 2024 Demographic and Health Survey Summary Report \\[SR294\\]",
+    "url": "https://dhsprogram.com/pubs/pdf/SR294/SR294.pdf",
+    "publisher": "DHS Program",
+    "source_type": "survey_institute",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 14
+    }
+  },
+  {
+    "id": "SRC-NG-017",
+    "title": "Nigeria General Household Survey-Panel (Wave 5) 2023/2024 Tracking Nigerian",
+    "url": "https://www.nigerianstat.gov.ng/pdfuploads/GHS-Panel%20Wave%205%20-%20Survey%20Report.pdf",
+    "publisher": "NBS (Nigeria)",
+    "source_type": "official",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 17
+    }
+  },
+  {
+    "id": "SRC-NG-019",
+    "title": "Key Highlights of Labour Statistics Q2’ 2024 Prepared by ADSR Research Team",
+    "url": "https://adsrng.com/download-material/167",
+    "publisher": "adsrng.com",
+    "source_type": "unclassified",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 19
+    }
+  },
+  {
+    "id": "SRC-NG-023",
+    "title": "\"Formal financial inclusion in Nigeria soars to 64%, driven by non-banking channels\" - Report - Nairametrics",
+    "url": "https://nairametrics.com/2023/12/13/formal-financial-inclusion-in-nigeria-soars-to-64-driven-by-non-banking-channels-report/",
+    "publisher": "nairametrics.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 23
+    }
+  },
+  {
+    "id": "SRC-NG-024",
+    "title": "New report shows wide disparity in financial inclusion",
+    "url": "https://a2f.ng/new-report-shows-wide-disparity-in-financial-inclusion/",
+    "publisher": "a2f.ng",
+    "source_type": "survey_institute",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 24
+    }
+  },
+  {
+    "id": "SRC-NG-027",
+    "title": "Over 50% of Nigerians struggle to cover basic expenses amid rising costs",
+    "url": "https://businessday.ng/business-economy/article/over-50-of-nigerians-struggle-to-cover-basic-expenses-amid-rising-costs-piggyvest/",
+    "publisher": "businessday.ng",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 27
+    }
+  },
+  {
+    "id": "SRC-NG-029",
+    "title": "Balancing Electricity Tariffs and Consumers’ Wallets: Insights from Nigerian Households and Firms - NISER",
+    "url": "https://niser.gov.ng/v2/balancing-electricity-tariffs-and-consumers-wallets-insights-from-nigerian-households-and-firms/",
+    "publisher": "NISER",
+    "source_type": "official",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 29
+    }
+  },
+  {
+    "id": "SRC-NG-034",
+    "title": "Nigeria Electricity Crisis: Affordability and Accessibility Challenges Revealed by CADEF Survey",
+    "url": "https://ng.headtopics.com/news/nigeria-electricity-crisis-affordability-and-accessibility-90407934",
+    "publisher": "ng.headtopics.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 34
+    }
+  },
+  {
+    "id": "SRC-NG-043",
+    "title": "Copyright ©Afrobarometer 2024 1 Dispatch No. 807",
+    "url": "https://www.afrobarometer.org/wp-content/uploads/2024/05/AD807-PAP15-Africans-bleak-views-of-economic-conditions-match-escalating-poverty-Afrobarometer-26may24-.pdf",
+    "publisher": "Afrobarometer",
+    "source_type": "survey_institute",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 43
+    }
+  },
+  {
+    "id": "SRC-NG-044",
+    "title": "Data for Governance Alliance Policy Brief No. 3 8",
+    "url": "https://africanlii.org/en/akn/gh/doc/briefing-paper/afrobarometer/2024-05-27/africans-bleak-views-of-economic-conditions-match-their-escalating-experience-of-poverty/eng@2024-05-27/source.pdf",
+    "publisher": "africanlii.org",
+    "source_type": "academic",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 44
+    }
+  },
+  {
+    "id": "SRC-NG-046",
+    "title": "Nigeria closer to 2024 financial inclusion target but gaps persist - Businessday NG",
+    "url": "https://businessday.ng/business-economy/article/nigeria-closer-to-2024-financial-inclusion-target-but-gaps-persist/",
+    "publisher": "businessday.ng",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 46
+    }
+  },
+  {
+    "id": "SRC-NG-047",
+    "title": "Regulated Financial Inclusion Of Adults In Nigeria Reaches 74%—-EFInA Survey - News Agency Of Nigeria",
+    "url": "https://nannews.ng/financial-inclusion-reaches-64-efina-survey-reveals/",
+    "publisher": "nannews.ng",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 47
+    }
+  },
+  {
+    "id": "SRC-NG-058",
+    "title": "Nigeria POS Charges 2026: Withdrawal Calculator + CBN Rules",
+    "url": "https://momocalc.com/nigeria/pos-charges",
+    "publisher": "momocalc.com",
+    "source_type": "commercial",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 58
+    }
+  },
+  {
+    "id": "SRC-NG-059",
+    "title": "How much do banks charge for POS transactions? (2026 guide)",
+    "url": "https://turnetfinance.ng/pos-transaction-charges/",
+    "publisher": "turnetfinance.ng",
+    "source_type": "commercial",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 59
+    }
+  },
+  {
+    "id": "SRC-NG-061",
+    "title": "Despite a ₦647 trillion payment boom, Nigeria’s informal sector stays cash-first - TechCabal",
+    "url": "https://techcabal.com/2025/10/17/moniepoint-informal-economy-report-2025-nigeria-digital-payments/",
+    "publisher": "techcabal.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 61
+    }
+  },
+  {
+    "id": "SRC-NG-062",
+    "title": "Nigeria’s Youngest Adults Worst Hit By Financial Strain, Report Shows",
+    "url": "https://weetracker.com/2026/03/25/gen-z-nigerians-economic-strain-piggyvest-report/",
+    "publisher": "weetracker.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 62
+    }
+  },
+  {
+    "id": "SRC-NG-063",
+    "title": "Navigating Nigeria’s Financial Landscape in 2025",
+    "url": "https://www.finremit.co.uk/navigating-nigerias-financial-landscape-in-2025/",
+    "publisher": "www.finremit.co.uk",
+    "source_type": "commercial",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 63
+    }
+  },
+  {
+    "id": "SRC-NG-064",
+    "title": "EFinA Report: Nigeria’s Formal Financial Inclusion Grows to 64% in 2023 - A2F - Unlocking Insights to Accelerate Financial and Economic Inclusion",
+    "url": "https://a2f.ng/efina-report-nigerias-formal-financial-inclusion-grows-to-64-in-2023/",
+    "publisher": "a2f.ng",
+    "source_type": "survey_institute",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 64
+    }
+  },
+  {
+    "id": "SRC-NG-065",
+    "title": "Report: 79% of informal businesses record spike in OpEx",
+    "url": "https://guardian.ng/news/report-79-of-informal-businesses-record-spike-in-opex/",
+    "publisher": "guardian.ng",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 65
+    }
+  },
+  {
+    "id": "SRC-NG-066",
+    "title": "Copyright ©Afrobarometer 2025 1 Dispatch No. 958",
+    "url": "https://www.afrobarometer.org/wp-content/uploads/2025/03/AD958-Nigerians-see-grim-economic-picture%5EJ-favour-reinstating-fuel-subsidy-Afrobarometer-19march25.pdf",
+    "publisher": "Afrobarometer",
+    "source_type": "survey_institute",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 66
+    }
+  },
+  {
+    "id": "SRC-NG-067",
+    "title": "Growth without relief: Africa’s gap between headlines and lives",
+    "url": "https://www.afrobarometer.org/articles/growth-without-relief-africas-gap-between-headlines-and-lives/",
+    "publisher": "Afrobarometer",
+    "source_type": "survey_institute",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 67
+    }
+  },
+  {
+    "id": "SRC-NG-074",
+    "title": "(titre non fourni par l'étude)",
+    "url": "https://iiardjournals.org/get/IJMCS/VOL.%209%20NO.%206%202025/What%20I%20Ordered%20VS%20What%20I%20Got%2049-73.pdf",
+    "publisher": "iiardjournals.org",
+    "source_type": "academic",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 74
+    }
+  },
+  {
+    "id": "SRC-NG-075",
+    "title": "What will it take for Nigerians to trust social commerce? - TechCabal",
+    "url": "https://techcabal.com/2022/09/26/what-will-it-take-for-nigerians-to-trust-social-commerce/",
+    "publisher": "techcabal.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 75
+    }
+  },
+  {
+    "id": "SRC-NG-076",
+    "title": "We've recovered N10bn in consumer complaints - FCCPC announce",
+    "url": "https://ladunliadinews.com/weve-recovered-n10bn-in-consumer-complaints-fccpc-announce/",
+    "publisher": "ladunliadinews.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 76
+    }
+  },
+  {
+    "id": "SRC-NG-077",
+    "title": "Banking, fintech consumers dominate 9,000 complaints in 6 months - FCCPC",
+    "url": "https://www.premiumtimesng.com/business/business-news/820426-banking-fintech-consumers-dominate-9000-complaints-in-6-months-fccpc.html",
+    "publisher": "www.premiumtimesng.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 77
+    }
+  },
+  {
+    "id": "SRC-NG-080",
+    "title": "Federal Govt, Moniepoint Report Highlights Small Businesses' Fragile State",
+    "url": "https://leadership.ng/federal-govt-moniepoint-report-highlights-small-businesses-fragile-state/",
+    "publisher": "leadership.ng",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 80
+    }
+  },
+  {
+    "id": "SRC-NG-082",
+    "title": "The Moniepoint 2025 Informal Economy Report: What’s New, And Why It Matters",
+    "url": "https://moniepoint.com/blog/the-moniepoint-2025-informal-economy-report-whats-new-and-why-it-matters",
+    "publisher": "moniepoint.com",
+    "source_type": "commercial",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 82
+    }
+  },
+  {
+    "id": "SRC-NG-084",
+    "title": "All You Need To Know About Nigeria's Newly Signed Tax Reform Acts",
+    "url": "https://www.legal500.com/intelligence/nigeria/tax/all-you-need-to-know-about-nigeria's-newly-signed-tax-reform-acts",
+    "publisher": "www.legal500.com",
+    "source_type": "unclassified",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 84
+    }
+  },
+  {
+    "id": "SRC-NG-086",
+    "title": "Nigeria’s tax system in 2026: A year of reforms, resistance and implementation - Valuechain",
+    "url": "https://www.thevaluechainng.com/nigerias-tax-system-in-2026-a-year-of-reforms-resistance-and-implementation/",
+    "publisher": "www.thevaluechainng.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 86
+    }
+  },
+  {
+    "id": "SRC-NG-087",
+    "title": "VAT in Nigeria for small businesses (2026 rules)",
+    "url": "https://startbuddi.com/blog/vat-for-small-businesses-in-nigeria/",
+    "publisher": "startbuddi.com",
+    "source_type": "commercial",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 87
+    }
+  },
+  {
+    "id": "SRC-NG-088",
+    "title": "Nigeria's new tax laws: a guide for small businesses",
+    "url": "https://georgeasonja.com/nigerias-new-tax-laws-a-first-year-guide-for-small-business-owners/",
+    "publisher": "georgeasonja.com",
+    "source_type": "unclassified",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 88
+    }
+  },
+  {
+    "id": "SRC-NG-089",
+    "title": "Small company tax exemption in Nigeria · Docufy",
+    "url": "https://docufy.ng/blog/small-company-tax-exemption-nigeria",
+    "publisher": "docufy.ng",
+    "source_type": "commercial",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 89
+    }
+  },
+  {
+    "id": "SRC-NG-090",
+    "title": "Taxes and Levies Nigerian Small Business Owners Should Know in 2026",
+    "url": "https://www.withinnigeria.com/2026/10/27/taxes-and-levies-nigerian-small-business-owners-should-know-in-2026/",
+    "publisher": "www.withinnigeria.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 90
+    }
+  },
+  {
+    "id": "SRC-NG-091",
+    "title": "Nigeria Broadband Penetration Crosses 60% as Data Use Hits Record » Financial Watch",
+    "url": "https://financialwatchngr.com/2026/12/06/nigeria-broadband-penetration-crosses-60-percent-october-2026-ncc/",
+    "publisher": "financialwatchngr.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 91
+    }
+  },
+  {
+    "id": "SRC-NG-095",
+    "title": "Digital 2027: Nigeria — DataReportal",
+    "url": "https://datareportal.com/reports/digital-2027-nigeria",
+    "publisher": "DataReportal / Kepios",
+    "source_type": "data_aggregator",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 95
+    }
+  },
+  {
+    "id": "SRC-NG-100",
+    "title": "Report: 88% of Nigerian adults use AI chatbots, far ahead of global average",
+    "url": "https://technext24.com/reviews/88-nigerian-adults-now-use-ai-chatbots/",
+    "publisher": "technext24.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 100
+    }
+  },
+  {
+    "id": "SRC-NG-103",
+    "title": "NaijaSenti: A Nigerian Twitter Sentiment Corpus for Multilingual Sentiment Analysis",
+    "url": "https://arxiv.org/pdf/2201.08277",
+    "publisher": "arxiv.org",
+    "source_type": "academic",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 103
+    }
+  },
+  {
+    "id": "SRC-NG-104",
+    "title": "A multilingual dataset for offensive language and hate speech detection for hausa, yoruba and igbo languages",
+    "url": "https://arxiv.org/pdf/2406.02169",
+    "publisher": "arxiv.org",
+    "source_type": "academic",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 104
+    }
+  },
+  {
+    "id": "SRC-NG-105",
+    "title": "(PDF) Television Programming and The Use of Pidgin in Nigeria (A Study Of Entertainment Programmes On Wazobia TV)",
+    "url": "https://www.academia.edu/45146248/Television_Programming_and_The_Use_of_Pidgin_in_Nigeria_A_Study_Of_Entertainment_Programmes_On_Wazobia_TV_",
+    "publisher": "www.academia.edu",
+    "source_type": "academic",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 105
+    }
+  },
+  {
+    "id": "SRC-NG-106",
+    "title": "Nigerian Pidgin - Wikiwand",
+    "url": "https://www.wikiwand.com/en/Nigerian%20Pidgin",
+    "publisher": "www.wikiwand.com",
+    "source_type": "reference_site",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 106
+    }
+  },
+  {
+    "id": "SRC-NG-112",
+    "title": "Digital payment fraud drops 51% to N25.85b, Lagos accounts for 63% - NIBSS",
+    "url": "https://nibss-plc.com.ng/digital-payment-fraud-drops-51-to-n25-85b-lagos-accounts-for-63/",
+    "publisher": "NIBSS",
+    "source_type": "official",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 112
+    }
+  },
+  {
+    "id": "SRC-NG-113",
+    "title": "Nigeria’s Banking Fraud Losses Drop 51% To ₦25.85bn As CBN Launches Rapid Anti-E-Fraud Strategy - Brand Spur",
+    "url": "https://brandspurng.com/2026/01/22/nigerias-banking-fraud-losses-drop-51-to-%E2%82%A625-85bn-as-cbn-launches-rapid-anti-e-fraud-strategy/",
+    "publisher": "brandspurng.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 113
+    }
+  },
+  {
+    "id": "SRC-NG-114",
+    "title": "Losses to fraud in banks decline, CBN intensifies measures - Vanguard News",
+    "url": "https://www.vanguardngr.com/2026/01/losses-to-fraud-in-banks-decline-cbn-intensifies-measures/",
+    "publisher": "www.vanguardngr.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 114
+    }
+  },
+  {
+    "id": "SRC-NG-801",
+    "title": "Nigeria Labour Force Survey, Q1 2024",
+    "url": "https://nigerianstat.gov.ng/download/1241562",
+    "publisher": "NBS",
+    "source_type": "official",
+    "published": null,
+    "observation_period": "Premier trimestre 2024",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": null
+  },
+  {
+    "id": "SRC-NG-802",
+    "title": "Nigeria Labour Force Survey, Q2 2024",
+    "url": "https://nigerianstat.gov.ng/download/1241594",
+    "publisher": "NBS",
+    "source_type": "official",
+    "published": null,
+    "observation_period": "Deuxième trimestre 2024",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": null
+  },
+  {
+    "id": "SRC-NG-803",
+    "title": "Nigeria Labour Force Survey Q2 2023, catalogue de microdonnées",
+    "url": "https://microdata.nigerianstat.gov.ng/index.php/catalog/75",
+    "publisher": "NBS",
+    "source_type": "official",
+    "published": null,
+    "observation_period": "Deuxième trimestre 2023",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": null
+  },
+  {
+    "id": "SRC-NG-804",
+    "title": "GHS-Panel Wave 5, Survey Report",
+    "url": "https://nigerianstat.gov.ng/pdfuploads/GHS-Panel%20Wave%205%20-%20Survey%20Report.pdf",
+    "publisher": "NBS",
+    "source_type": "official",
+    "published": null,
+    "observation_period": "2023-2024",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": null
+  },
+  {
+    "id": "SRC-NG-805",
+    "title": "E-payment transactions in Nigeria hit all-time high of N1.07 quadrillion in 2024",
+    "url": "https://nairametrics.com/2025/01/29/e-payment-transactions-in-nigeria-hit-all-time-high-of-n1-07-quadrillion-in-2024",
+    "publisher": "Nairametrics, citant NIBSS",
+    "source_type": "press",
+    "published": null,
+    "observation_period": "2023 et 2024",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": null
+  },
+  {
+    "id": "SRC-SN-001",
+    "title": "1 NOTE DE PRESSE - PRINCIPAUX RESULTATS DU RGPH-5 2023 NOTE DE PRESSE",
+    "url": "https://ambassadesenegal.be/wp-content/uploads/2024/07/NOTE-DE-PRESSE-OK.pdf",
+    "publisher": "ambassadesenegal.be",
+    "source_type": "official",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-SN-01",
+      "reference": 1
+    }
+  },
+  {
+    "id": "SRC-SN-002",
+    "title": "Rapport définitif sur les caractéristiques des ménages du 5e Recensement général de la population et",
+    "url": "https://www.vie-publique.sn/documents/10526/rapport-definitif-caracteristiques-menages-rgph-5-2023-ansd",
+    "publisher": "www.vie-publique.sn",
+    "source_type": "official",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-SN-01",
+      "reference": 2
+    }
+  },
+  {
+    "id": "SRC-SN-004",
+    "title": "Note d’informations Mars 2026 Enquête nationale sur l’Emploi au Sénégal (ENES)",
+    "url": "https://www.ansd.sn/sites/default/files/2026-03/Rapport_ENES_T4_2025_VF.pdf",
+    "publisher": "ANSD (Sénégal)",
+    "source_type": "official",
+    "published": "Mars 2026",
+    "observation_period": "Quatrième trimestre 2025",
+    "geographic_coverage": "Sénégal",
+    "population": "15 ans et plus",
+    "method": "Enquête emploi, environ 3 700 ménages",
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-SN-01",
+      "reference": 4
+    }
+  },
+  {
+    "id": "SRC-SN-005",
+    "title": "Enquête nationale sur l'emploi au Sénégal (ENES), quatrième trimestre 2025",
+    "url": "https://www.vie-publique.sn/documents/10426/enquete-nationale-sur-lemploi-au-senegal-enes-quatrieme-trimestre-2025-ansd",
+    "publisher": "www.vie-publique.sn",
+    "source_type": "official",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-SN-01",
+      "reference": 5
+    }
+  },
+  {
+    "id": "SRC-SN-007",
+    "title": "Cross-border insights from the World Bank’s Global Findex 2025",
+    "url": "https://www.fxcintel.com/research/reports/ct-world-bank-global-findex-2025-remittances",
+    "publisher": "www.fxcintel.com",
+    "source_type": "commercial",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-SN-01",
+      "reference": 7
+    }
+  },
+  {
+    "id": "SRC-SN-009",
+    "title": "(titre non fourni par l'étude)",
+    "url": "https://fr.allafrica.com/stories/202512170253.html",
+    "publisher": "fr.allafrica.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-SN-01",
+      "reference": 9
+    }
+  },
+  {
+    "id": "SRC-SN-010",
+    "title": "Digital 2026: Senegal — DataReportal – Global Digital Insights",
+    "url": "https://datareportal.com/reports/digital-2026-senegal",
+    "publisher": "DataReportal / Kepios",
+    "source_type": "data_aggregator",
+    "published": "Fin 2025",
+    "observation_period": "Octobre 2025",
+    "geographic_coverage": "Sénégal",
+    "population": "Population totale et audiences",
+    "method": "Agrégation de données ONU, GSMA et plateformes",
+    "limitations": "Audiences publicitaires, pas des personnes uniques",
+    "cited_in": {
+      "study_id": "STU-SN-01",
+      "reference": 10
+    }
+  },
+  {
+    "id": "SRC-SN-013",
+    "title": "RAPPORT DEFINITIF",
+    "url": "https://www.ansd.sn/sites/default/files/recensements/rapport/rapport_national/Rapport-def-RGPH-5.pdf",
+    "publisher": "ANSD (Sénégal)",
+    "source_type": "official",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-SN-01",
+      "reference": 13
+    }
+  },
+  {
+    "id": "SRC-SN-015",
+    "title": "(titre non fourni par l'étude)",
+    "url": "https://www.afrobarometer.org/wp-content/uploads/2025/06/AD1000-Jeunesse-senegalaise-peine-a-trouver-un-emploi-et-cherche-a-entreprendre-ou-a-emigrer%E2%80%AF_Afrobarometer-18June25.pdf",
+    "publisher": "Afrobarometer",
+    "source_type": "survey_institute",
+    "published": "Juin 2025",
+    "observation_period": "Février-mars 2025",
+    "geographic_coverage": "Sénégal",
+    "population": "1 200 adultes",
+    "method": "Sondage représentatif",
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-SN-01",
+      "reference": 15
+    }
+  },
+  {
+    "id": "SRC-SN-016",
+    "title": "PAUVRETÉ ET LIEU DE RÉSIDENCE : Plus de la moitié de la population en milieu rural en situation de pauvreté monétaire (53,3%)",
+    "url": "https://business221.com/2024/08/10/pauvrete-et-lieu-de-residence-plus-de-la-moitie-de-la-population-en-milieu-rural-en-situation-de-pauvrete-monetaire-533/",
+    "publisher": "business221.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-SN-01",
+      "reference": 16
+    }
+  },
+  {
+    "id": "SRC-SN-017",
+    "title": "(titre non fourni par l'étude)",
+    "url": "https://www.ansd.sn/sites/default/files/2024-07/NOTE%20DE%20PRESSE%20EHCVM%20II.pdf",
+    "publisher": "ANSD (Sénégal)",
+    "source_type": "official",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-SN-01",
+      "reference": 17
+    }
+  },
+  {
+    "id": "SRC-SN-023",
+    "title": "(titre non fourni par l'étude)",
+    "url": "https://lequotidien.sn/ansd-enquete-nationale-sur-lemploi-le-taux-de-chomage-a-la-baisse-de-2-6/",
+    "publisher": "lequotidien.sn",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-SN-01",
+      "reference": 23
+    }
+  },
+  {
+    "id": "SRC-SN-031",
+    "title": "Accès universel à l'électricité - Souveraineté énergétique du Sénégal",
+    "url": "https://acces-universel-electricite.gouv.sn/?lang=fr",
+    "publisher": "acces-universel-electricite.gouv.sn",
+    "source_type": "official",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-SN-01",
+      "reference": 31
+    }
+  },
+  {
+    "id": "SRC-SN-032",
+    "title": "Sénégal : près de 1 000 milliards FCFA d’engagements mobilisés pour l’accès universel à l’électricité - Africa3i",
+    "url": "https://africa3i.bj/senegal-pres-de-1-000-milliards-fcfa-dengagements-mobilises-pour-lacces-universel-a-lelectricite/",
+    "publisher": "africa3i.bj",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-SN-01",
+      "reference": 32
+    }
+  },
+  {
+    "id": "SRC-SN-036",
+    "title": "(titre non fourni par l'étude)",
+    "url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Senegal-2024-FRA.pdf",
+    "publisher": "Banque mondiale, Enterprise Surveys",
+    "source_type": "international_organization",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-SN-01",
+      "reference": 36
+    }
+  },
+  {
+    "id": "SRC-SN-046",
+    "title": "Top 10 African Countries Where the Most Adults Have a Bank or Mobile Account in 2026",
+    "url": "https://www.africanexponent.com/top-10-african-countries-where-the-most-adults-have-a-bank-or-mobile-account-in-2026/",
+    "publisher": "www.africanexponent.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-SN-01",
+      "reference": 46
+    }
+  },
+  {
+    "id": "SRC-SN-048",
+    "title": "(titre non fourni par l'étude)",
+    "url": "https://www.globalafricasciences.org/wp-content/uploads/2026/08/art-09-08-fr.pdf",
+    "publisher": "www.globalafricasciences.org",
+    "source_type": "academic",
+    "published": "Mars 2025",
+    "observation_period": "Février-mai 2023",
+    "geographic_coverage": "Rufisque",
+    "population": "Acheteurs et vendeurs en ligne",
+    "method": "Enquête qualitative et netnographie",
+    "limitations": "Une seule ville",
+    "cited_in": {
+      "study_id": "STU-SN-01",
+      "reference": 48
+    }
+  },
+  {
+    "id": "SRC-SN-061",
+    "title": "Rapport global du recensement général des entreprises",
+    "url": "https://www.ansd.sn/sites/default/files/2023-05/Rapport-global-juil-2017.pdf",
+    "publisher": "ANSD",
+    "source_type": "official",
+    "published": null,
+    "observation_period": "2016",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-SN-01",
+      "reference": 61
+    }
+  },
+  {
+    "id": "SRC-SN-067",
+    "title": "Sénégal : Starlink face au défi de la fracture numérique",
+    "url": "https://www.osiris.sn/senegal-starlink-face-au-defi-de-la-fracture-numerique.html",
+    "publisher": "www.osiris.sn",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-SN-01",
+      "reference": 67
+    }
+  },
+  {
+    "id": "SRC-SN-068",
+    "title": "Copyright ©Afrobarometer 2026",
+    "url": "https://www.afrobarometer.org/wp-content/uploads/2026/09/AD1227-PAP16-Social-cohesion-in-Africa-Bonds-and-belonging-Afrobarometer-3sept26.pdf",
+    "publisher": "Afrobarometer",
+    "source_type": "survey_institute",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-SN-01",
+      "reference": 68
+    }
+  },
+  {
+    "id": "SRC-SN-069",
+    "title": "MINISTERE DE L’ARTISANAT ET DE LA TRANSFORMATION DU SECTEUR INFORMEL",
+    "url": "https://www.ilo.org/media/372536/download",
+    "publisher": "Organisation internationale du Travail",
+    "source_type": "international_organization",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-SN-01",
+      "reference": 69
+    }
+  },
+  {
+    "id": "SRC-SN-070",
+    "title": "Sénégal: Aboubacar Sadikh Bèye, Directeur général de l'Ansd - La connaissance des tendances et trajectoires des entreprises sénégalaises reste un défi majeur du Système Statistique - allAfrica.com",
+    "url": "https://fr.allafrica.com/stories/202301300113.html",
+    "publisher": "fr.allafrica.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-SN-01",
+      "reference": 70
+    }
+  },
+  {
+    "id": "SRC-SN-071",
+    "title": "À Pointe-Sarène, un atelier révise la stratégie de formalisation de l’informel",
+    "url": "https://senego.com/a-pointe-sarene-un-atelier-revise-la-strategie-de-formalisation-de-linformel_2025665.html",
+    "publisher": "senego.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-SN-01",
+      "reference": 71
+    }
+  },
+  {
+    "id": "SRC-SN-089",
+    "title": "Enquête nationale des TIC/Sénégal: Tout sur l'usage de l'internet en 2024 - Digital Business Africa",
+    "url": "https://www.digitalbusiness.africa/enquete-nationale-des-tic-senegal-tout-sur-lusage-de-linternet-en-2024/",
+    "publisher": "www.digitalbusiness.africa",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-SN-01",
+      "reference": 89
+    }
+  },
+  {
+    "id": "SRC-SN-090",
+    "title": "Numérique : 99 % des foyers sénégalais équipés",
+    "url": "https://fr.apanews.net/news/numerique-99-des-foyers-senegalais-equipes/",
+    "publisher": "fr.apanews.net",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-SN-01",
+      "reference": 90
+    }
+  },
+  {
+    "id": "SRC-SN-098",
+    "title": "Langues du Sénégal : langue officielle, wolof et régions",
+    "url": "https://vivreausenegal.fr/decouvrir/langues",
+    "publisher": "vivreausenegal.fr",
+    "source_type": "commercial",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": "Sénégal",
+    "population": null,
+    "method": null,
+    "limitations": "Site d'information privé reprenant le recensement",
+    "cited_in": {
+      "study_id": "STU-SN-01",
+      "reference": 98
+    }
+  },
+  {
+    "id": "SRC-SN-099",
+    "title": "Les langues du Sénégal : le wolof, le pulaar, le sérère et les autres",
+    "url": "https://www.heritage.sn/articles/les-langues-du-senegal-le-wolof-le-pulaar-le-serere-et-les-autres",
+    "publisher": "www.heritage.sn",
+    "source_type": "reference_site",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-SN-01",
+      "reference": 99
+    }
+  },
+  {
+    "id": "SRC-SN-100",
+    "title": "(titre non fourni par l'étude)",
+    "url": "https://www.ansd.sn/sites/default/files/recensements/rapport/Chapitre%201-%20ETAT-STRUCTURE-POPULATION-Rapport-Provisoire-RGPH5_juillet2024_0.pdf",
+    "publisher": "ANSD (Sénégal)",
+    "source_type": "official",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-SN-01",
+      "reference": 100
+    }
+  },
+  {
+    "id": "SRC-SN-105",
+    "title": "Martine Dreyfus & Caroline Juillard Le jeu de l’alternance",
+    "url": "https://journals.openedition.org/etudesafricaines/115?file=1",
+    "publisher": "journals.openedition.org",
+    "source_type": "academic",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-SN-01",
+      "reference": 105
+    }
+  },
+  {
+    "id": "SRC-SN-106",
+    "title": "Two codes or one? The insiders' view and the description of codeswitching in Dakar: Journal of Multilingual and Multicultural Development: Vol 13, No 1-2",
+    "url": "https://www.tandfonline.com/doi/abs/10.1080/01434632.1992.9994485",
+    "publisher": "www.tandfonline.com",
+    "source_type": "academic",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-SN-01",
+      "reference": 106
+    }
+  },
+  {
+    "id": "SRC-SN-112",
+    "title": "Étude Afrobarometer : entre optimisme politique et malaise économique au Sénégal - RTMD",
+    "url": "https://rtmd.tv/etude-afrobarometer-entre-optimisme-politique-et-malaise-economique-au-senegal/",
+    "publisher": "rtmd.tv",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-SN-01",
+      "reference": 112
+    }
+  },
+  {
+    "id": "SRC-SN-114",
+    "title": "Arnaque via les plateformes de transfert d'argent: 60 plaintes, 13 arrestations, 150 millions détournés via Wave et Orange Money",
+    "url": "https://www.pressafrik.com/Arnaque-via-les-plateformes-de-transfert-d-argent-60-plaintes-13-arrestations-150-millions-detournes-via-Wave-et_a239918.html",
+    "publisher": "www.pressafrik.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-SN-01",
+      "reference": 114
+    }
+  },
+  {
+    "id": "SRC-SN-801",
+    "title": "Mobile money au Sénégal : Wave, 80 % du marché",
+    "url": "https://senego.com/mobile-money-au-senegal-wave-ecrase-la-concurrence-avec-80-du-marche_1997891.html",
+    "publisher": "Senego, citant la Commission bancaire de l'UMOA",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": null
+  },
+  {
+    "id": "SRC-TG-002",
+    "title": "Résultats du dernier recensement et données sur la pauvreté",
+    "url": "https://inseed.tg/presentation-des-resultats-du-dernier-recensement-general-de-la-population-et-des-donnees-sur-la-pauvrete-au-togo/",
+    "publisher": "INSEED",
+    "source_type": "official",
+    "published": null,
+    "observation_period": "2022",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-TG-01",
+      "reference": 2
+    }
+  },
+  {
+    "id": "SRC-TG-004",
+    "title": "(titre non fourni par l'étude)",
+    "url": "https://arcep.tg/wp-content/uploads/2026/09/Obs-marches_T2-2026.pdf",
+    "publisher": "ARCEP Togo",
+    "source_type": "official",
+    "published": "Septembre 2026",
+    "observation_period": "Avril-juin 2026",
+    "geographic_coverage": "Togo",
+    "population": "Abonnements",
+    "method": "Observatoire du régulateur",
+    "limitations": "Lignes, pas des personnes",
+    "cited_in": {
+      "study_id": "STU-TG-01",
+      "reference": 4
+    }
+  },
+  {
+    "id": "SRC-TG-005",
+    "title": "(titre non fourni par l'étude)",
+    "url": "https://www.afrobarometer.org/wp-content/uploads/2026/02/AD1134-Togolais-denoncent-la-deterioration-de-leurs-conditions-de-vie-Afrobarometer-24fev26.pdf",
+    "publisher": "Afrobarometer",
+    "source_type": "survey_institute",
+    "published": "Février 2026",
+    "observation_period": "Novembre 2024",
+    "geographic_coverage": "Togo",
+    "population": "1 200 adultes",
+    "method": "Sondage représentatif, ±3 points",
+    "limitations": "Mesure des perceptions",
+    "cited_in": {
+      "study_id": "STU-TG-01",
+      "reference": 5
+    }
+  },
+  {
+    "id": "SRC-TG-006",
+    "title": "Digital 2026: Togo — DataReportal – Global Digital Insights",
+    "url": "https://datareportal.com/reports/digital-2026-togo",
+    "publisher": "DataReportal / Kepios",
+    "source_type": "data_aggregator",
+    "published": "Novembre 2025",
+    "observation_period": "Octobre 2025",
+    "geographic_coverage": "Togo",
+    "population": "Population totale et audiences",
+    "method": "Agrégation de données ONU, GSMA et plateformes",
+    "limitations": "Audiences publicitaires",
+    "cited_in": {
+      "study_id": "STU-TG-01",
+      "reference": 6
+    }
+  },
+  {
+    "id": "SRC-TG-007",
+    "title": "Digital 2027: Togo — DataReportal – Global Digital Insights",
+    "url": "https://datareportal.com/reports/digital-2027-togo",
+    "publisher": "DataReportal / Kepios",
+    "source_type": "data_aggregator",
+    "published": "Novembre 2026",
+    "observation_period": "Octobre 2026",
+    "geographic_coverage": "Togo",
+    "population": "Population totale et audiences",
+    "method": "Agrégation de données ONU, GSMA et plateformes",
+    "limitations": "Audiences publicitaires",
+    "cited_in": {
+      "study_id": "STU-TG-01",
+      "reference": 7
+    }
+  },
+  {
+    "id": "SRC-TG-008",
+    "title": "Togo : 4 personnes sur 10 vivent dans l’extrême pauvreté selon un rapport - FIRST-NEWS MEDIA",
+    "url": "https://www.first-newsmedia.com/togo-4-personnes-sur-10-vivent-dans-lextreme-pauvrete-selon-un-rapport/",
+    "publisher": "www.first-newsmedia.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-TG-01",
+      "reference": 8
+    }
+  },
+  {
+    "id": "SRC-TG-010",
+    "title": "Enquête Régionale Intégrée sur l’Emploi et le Secteur Informel (ERI-ESI) Togo, 2017 - Institut National de la Statistique et des Etudes Economiques et Démographiques et AFRISTAT, 2019 - Togo Politique",
+    "url": "https://togopolitique.org/enquete-regionale-integree-sur-lemploi-et-le-secteur-informel-eri-esi-togo-2017-institut-national-de-la-statistique-et-des-etudes-economiques-et-demographiques-et-afristat-2019/",
+    "publisher": "togopolitique.org",
+    "source_type": "unclassified",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-TG-01",
+      "reference": 10
+    }
+  },
+  {
+    "id": "SRC-TG-011",
+    "title": "87,9% des emplois au Togo sont dans l’informel (INSEED) - Site officiel du Togo, République Togolaise",
+    "url": "https://www.republiquetogolaise.com/gouvernance-economique/1410-3659-87-9-des-emplois-au-togo-sont-dans-l-informel-inseed",
+    "publisher": "www.republiquetogolaise.com",
+    "source_type": "official",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-TG-01",
+      "reference": 11
+    }
+  },
+  {
+    "id": "SRC-TG-013",
+    "title": "Education en hausse, chômage en embuscade : L’impasse de la jeunesse togolaise",
+    "url": "https://www.afrobarometer.org/wp-content/uploads/2025/06/PP93-Education-en-hausse-et-chomage-en-embuscade-Limpasse-de-la-jeunesse-togolaise_Afrobarometer_24juin25.pdf",
+    "publisher": "Afrobarometer",
+    "source_type": "survey_institute",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-TG-01",
+      "reference": 13
+    }
+  },
+  {
+    "id": "SRC-TG-016",
+    "title": "Togo : nouvelle baisse du nombre de créations d’entreprises au premier semestre 2025 - Togo First",
+    "url": "https://www.togofirst.com/fr/gouvernance-economique/1007-16733-togo-nouvelle-baisse-du-nombre-de-creations-d-entreprises-au-premier-semestre-2025",
+    "publisher": "www.togofirst.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-TG-01",
+      "reference": 16
+    }
+  },
+  {
+    "id": "SRC-TG-017",
+    "title": "Énergies : le taux d’électrification national passe désormais à 75 % - Site officiel du Togo, République Togolaise",
+    "url": "https://www.republiquetogolaise.tg/energies/1212-11407-energies-le-taux-d-electrification-national-passe-desormais-a-75",
+    "publisher": "www.republiquetogolaise.tg",
+    "source_type": "official",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-TG-01",
+      "reference": 17
+    }
+  },
+  {
+    "id": "SRC-TG-019",
+    "title": "Togo : 9 sur 10 ménages ont accès à l’électricité en milieu urbain",
+    "url": "https://impartialactu.tg/togo-9-sur-10-menages-ont-acces-a-lelectricite-en-milieu-urbain/",
+    "publisher": "impartialactu.tg",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-TG-01",
+      "reference": 19
+    }
+  },
+  {
+    "id": "SRC-TG-020",
+    "title": "Contexte Au Togo, le taux national d’électrification a augmenté de",
+    "url": "https://www.giz.de/de/downloads/giz-2025-fr-factsheet-ProEnergie-EU.pdf",
+    "publisher": "GIZ",
+    "source_type": "international_organization",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-TG-01",
+      "reference": 20
+    }
+  },
+  {
+    "id": "SRC-TG-023",
+    "title": "Se déplacer au Togo : taxis, zémidjans, applis (2026)",
+    "url": "https://www.lemagvoyage.fr/togo/deplacement-togo-transports-applis-pass/",
+    "publisher": "www.lemagvoyage.fr",
+    "source_type": "commercial",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-TG-01",
+      "reference": 23
+    }
+  },
+  {
+    "id": "SRC-TG-024",
+    "title": "Voyage au Togo : quel budget prévoir ?",
+    "url": "https://www.lemagvoyage.fr/togo/budget-voyage-togo/",
+    "publisher": "www.lemagvoyage.fr",
+    "source_type": "commercial",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-TG-01",
+      "reference": 24
+    }
+  },
+  {
+    "id": "SRC-TG-035",
+    "title": "Promotion des Infrastructures Publiques Numériques : cfetogo.tg, une plateforme clé pour les entrepreneurs",
+    "url": "https://full-news.tg/promotion-infrastructures-publiques-numeriques-cfetogo-tg-plateforme-cle-entrepreneurs/",
+    "publisher": "full-news.tg",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-TG-01",
+      "reference": 35
+    }
+  },
+  {
+    "id": "SRC-TG-046",
+    "title": "Togo : NOVISSI 2 en cours dans le Grand Lomé - Revue du 6 janvier 2026",
+    "url": "https://actulome.com/novissi-2-21-000-beneficiaires-dans-le-grand-lome/",
+    "publisher": "actulome.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-TG-01",
+      "reference": 46
+    }
+  },
+  {
+    "id": "SRC-TG-047",
+    "title": "Novissi 2 : les transferts monétaires s’étendent à tout le territoire national",
+    "url": "https://togo-today.com/novissi-2-les-transferts-monetaires-setendent-a-tout-le-territoire-national/",
+    "publisher": "togo-today.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-TG-01",
+      "reference": 47
+    }
+  },
+  {
+    "id": "SRC-TG-048",
+    "title": "Transferts Monétaires et Gestion des Fonds Novissi - Togo",
+    "url": "https://www.africa-press.net/togo/economie/transferts-monetaires-et-gestion-des-fonds-novissi",
+    "publisher": "www.africa-press.net",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-TG-01",
+      "reference": 48
+    }
+  },
+  {
+    "id": "SRC-TG-050",
+    "title": "Z%C3%A9midjan",
+    "url": "https://en.wikipedia.org/wiki/Z%C3%A9midjan",
+    "publisher": "en.wikipedia.org",
+    "source_type": "reference_site",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-TG-01",
+      "reference": 50
+    }
+  },
+  {
+    "id": "SRC-TG-054",
+    "title": "Togo : alerte contre la recrudescence des arnaques aux achats en ligne - Icilome",
+    "url": "https://icilome.com/2026/12/togo-alerte-contre-la-recrudescence-des-arnaques-aux-achats-en-ligne/",
+    "publisher": "icilome.com",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-TG-01",
+      "reference": 54
+    }
+  },
+  {
+    "id": "SRC-TG-063",
+    "title": "Création d'entreprise Togo : CFE et carte unique",
+    "url": "https://www.finaia.co/demarches/togo/creation-entreprise-cfe",
+    "publisher": "www.finaia.co",
+    "source_type": "commercial",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-TG-01",
+      "reference": 63
+    }
+  },
+  {
+    "id": "SRC-TG-066",
+    "title": "11 556 entreprises crées par des Togolais en 2025",
+    "url": "https://togopost.tg/11-556-entreprises-crees-par-des-togolais-en-2025/",
+    "publisher": "togopost.tg",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-TG-01",
+      "reference": 66
+    }
+  },
+  {
+    "id": "SRC-TG-067",
+    "title": "Création d’entreprise au Togo : Un dynamisme confirmé avec 14202 entreprises créées en 2025 - ICI TOGO",
+    "url": "https://icitogo.tg/creation-dentreprise-au-togo-un-dynamisme-confirme-avec-14202-entreprises-creees-en-2025/",
+    "publisher": "icitogo.tg",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-TG-01",
+      "reference": 67
+    }
+  },
+  {
+    "id": "SRC-TG-068",
+    "title": "L’évolution de la création d’entreprise au Togo depuis 2023 : ce qui facilite les formalités au CFE - OTB",
+    "url": "https://openthebox.space/levolution-de-la-creation-dentreprise-au-togo-depuis-2023-ce-qui-change-vraiment-dans-les-formalites-au-cfe/",
+    "publisher": "openthebox.space",
+    "source_type": "unclassified",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-TG-01",
+      "reference": 68
+    }
+  },
+  {
+    "id": "SRC-TG-072",
+    "title": "Grille salariale zone franche Togo : salaire, heures, congés",
+    "url": "https://www.lqdd.org/grille-salariale-zone-franche-togo/",
+    "publisher": "www.lqdd.org",
+    "source_type": "unclassified",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-TG-01",
+      "reference": 72
+    }
+  },
+  {
+    "id": "SRC-TG-073",
+    "title": "Le SMIG dans 13 pays d'Afrique en 2026 : montants, textes et ...",
+    "url": "https://izipaie.com/en/resources/minimum-wage-africa-2026",
+    "publisher": "izipaie.com",
+    "source_type": "commercial",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-TG-01",
+      "reference": 73
+    }
+  },
+  {
+    "id": "SRC-TG-801",
+    "title": "Observatoire des marchés, T3 2025",
+    "url": "https://arcep.tg/wp-content/uploads/2026/01/Obs-marche%CC%81s_T3-2025.pdf",
+    "publisher": "ARCEP Togo",
+    "source_type": "official",
+    "published": null,
+    "observation_period": "Troisième trimestre 2025",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": null
+  },
+  {
+    "id": "SRC-TG-802",
+    "title": "Un puissant relais de croissance pour les opérateurs",
+    "url": "https://www.republicoftogo.com/toutes-les-rubriques/eco-finance/un-puissant-relais-de-croissance-pour-les-operateurs",
+    "publisher": "République togolaise, citant l'ARCEP",
+    "source_type": "official",
+    "published": null,
+    "observation_period": "Troisième trimestre 2026",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": null
+  },
+  {
+    "id": "SRC-TG-803",
+    "title": "Dépliant des résultats définitifs du RGPH-5",
+    "url": "https://inseed.tg/wp-content/uploads/2023/09/Depliant-Resultats-Definitifs_RGPH5_02Avril2023.pdf",
+    "publisher": "INSEED",
+    "source_type": "official",
+    "published": null,
+    "observation_period": "2022",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": null
+  },
+  {
+    "id": "SRC-TG-804",
+    "title": "ERI-ESI, revue régionale, cahier 3 : caractéristiques du marché du travail",
+    "url": "https://www.afristat.org/wp-content/uploads/2023/03/ERI-ESI-Revue-Regionale-2021-Cahier-3-Caracteristiques-du-marche-du-travail.pdf",
+    "publisher": "AFRISTAT",
+    "source_type": "international_organization",
+    "published": null,
+    "observation_period": "2017",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": null
+  },
+  {
+    "id": "SRC-CI-802",
+    "title": "Digital 2027: Côte d'Ivoire",
+    "url": "https://datareportal.com/reports/digital-2027-cote-divoire",
+    "publisher": "DataReportal",
+    "source_type": "data_aggregator",
+    "published": null,
+    "observation_period": "Octobre 2026",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": null
+  },
+  {
+    "id": "SRC-CM-805",
+    "title": "Digital 2027: Cameroon",
+    "url": "https://datareportal.com/reports/digital-2027-cameroon",
+    "publisher": "DataReportal",
+    "source_type": "data_aggregator",
+    "published": null,
+    "observation_period": "Octobre 2026",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": null
+  },
+  {
+    "id": "SRC-CM-806",
+    "title": "Facebook users in Cameroon, November 2026",
+    "url": "https://stats.napoleoncat.com/facebook-users-in-cameroon/2026/11/",
+    "publisher": "NapoleonCat",
+    "source_type": "data_aggregator",
+    "published": null,
+    "observation_period": "Novembre 2026",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": null
+  },
+  {
+    "id": "SRC-BJ-802",
+    "title": "The Little Data Book on Financial Inclusion 2025",
+    "url": "https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/Little-Data-Book-2025-Web.pdf",
+    "publisher": "Banque mondiale, Global Findex 2025",
+    "source_type": "international_organization",
+    "published": null,
+    "observation_period": "2024",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": null
+  },
+  {
+    "id": "SRC-BJ-092",
+    "title": "Langues au Bénin",
+    "url": "https://fr.wikipedia.org/wiki/Langues_au_B%C3%A9nin",
+    "publisher": "Wikipédia",
+    "source_type": "reference_site",
+    "published": null,
+    "observation_period": "2024",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BJ-01",
+      "reference": 92
+    }
+  },
+  {
+    "id": "SRC-BF-801",
+    "title": "Differentiated choices of urban modes of transport in Ouagadougou, Burkina Faso",
+    "url": "https://glasniksgd.rs/index.php/home/article/download/1558/pdf",
+    "publisher": "Glasnik Srpskog geografskog društva ; Ballo, Sigué et Yanogo",
+    "source_type": "academic",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": null
+  },
+  {
+    "id": "SRC-SN-043",
+    "title": "Présentation des résultats, ENTICS 2024",
+    "url": "https://artp.sn/sites/default/files/2025-07/PRESENTATION%20DES%20RESULTATS%20_ENTICS%202024.pdf",
+    "publisher": "ANSD et ARTP",
+    "source_type": "official",
+    "published": null,
+    "observation_period": "2024",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-SN-01",
+      "reference": 43
+    }
+  },
+  {
+    "id": "SRC-SN-805",
+    "title": "New Findex notes showcase digital financial inclusion in Sub-Saharan Africa",
+    "url": "https://blogs.worldbank.org/en/africacan/new-findex-notes-showcase-digital-financial-inclusion-sub-saharan-africa",
+    "publisher": "Banque mondiale",
+    "source_type": "international_organization",
+    "published": null,
+    "observation_period": "2014 et 2017",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": null
+  },
+  {
+    "id": "SRC-TG-805",
+    "title": "Social Assistance Transformation for Resilience Program, rapport PAD5374",
+    "url": "https://ewsdata.rightsindevelopment.org/files/documents/35/WB-P178835.pdf",
+    "publisher": "Banque mondiale, copie de l'Early Warning System",
+    "source_type": "international_organization",
+    "published": null,
+    "observation_period": "Août 2021",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": null
+  },
+  {
+    "id": "SRC-NG-002",
+    "title": "Nigeria's poverty rate hits 63% despite easing inflation",
+    "url": "https://tribuneonlineng.com/nigerias-poverty-rate-hits-63-despite-easing-inflation-world-bank/",
+    "publisher": "Tribune Online, citant la Banque mondiale",
+    "source_type": "press",
+    "published": null,
+    "observation_period": "2023 à 2025",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 2
+    }
+  },
+  {
+    "id": "SRC-CI-054",
+    "title": "Orange Money CI lance OM Business pour accélérer la digitalisation des commerces et PME",
+    "url": "https://www.agenceecofin.com/actualites-services/2106-139474-orange-money-ci-lance-om-business-pour-accelerer-la-digitalisation-des-commerces-et-pme",
+    "publisher": "Agence Ecofin",
+    "source_type": "press",
+    "published": null,
+    "observation_period": "2025",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": "Contenu promotionnel de l'opérateur relayé par l'agence.",
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 54
+    }
+  },
+  {
+    "id": "SRC-CI-076",
+    "title": "Facture normalisée électronique (FNE) : qui est concerné",
+    "url": "https://tech-toolsafrique.com/facture-normalisee-electronique-fne/",
+    "publisher": "Tech Tools Afrique",
+    "source_type": "commercial",
+    "published": null,
+    "observation_period": "2025",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CI-01",
+      "reference": 76
+    }
+  },
+  {
+    "id": "SRC-CI-803",
+    "title": "Wave Côte d'Ivoire : 60% de parts de marché, 21 millions de comptes",
+    "url": "https://digitalmag.ci/wave-cote-divoire-60-de-parts-de-marche-21-millions-de-comptes/",
+    "publisher": "Digital Mag Côte d'Ivoire",
+    "source_type": "press",
+    "published": null,
+    "observation_period": "Avril 2026",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": null
+  },
+  {
+    "id": "SRC-CI-804",
+    "title": "Arrêté n° 0337/MFB/DGI/DLCD/SDL/bke du 9 mai 2025, texte reproduit",
+    "url": "https://loidici.biz/2025/12/09/le-systeme-de-facturation-normalisee-electronique/lois-article-par-article/plus-de-textes-de-lois/74608/naty/",
+    "publisher": "Loidici",
+    "source_type": "reference_site",
+    "published": null,
+    "observation_period": "2025",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": "Reproduction par un site privé, pas le Journal officiel.",
+    "cited_in": null
+  },
+  {
+    "id": "SRC-CI-805",
+    "title": "Article sur le nouchi dans les réseaux sociaux",
+    "url": "https://interstudia.ub.ro/articles/925-1738231089_183f576872956e349efb.pdf",
+    "publisher": "Interstudia",
+    "source_type": "academic",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": null
+  },
+  {
+    "id": "SRC-SN-806",
+    "title": "Taxe sur les transferts d'argent : Orange Finances Mobiles Sénégal annonce l'application de la mesure",
+    "url": "https://www.osiris.sn/taxe-sur-les-transferts-d-argent-orange-finances-mobiles-senegal-annonce-l.html",
+    "publisher": "Osiris",
+    "source_type": "press",
+    "published": null,
+    "observation_period": "Décembre 2025",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": null
+  },
+  {
+    "id": "SRC-BJ-050",
+    "title": "100 expressions du français populaire béninois",
+    "url": "https://fongbebenin.com/vivre-la-langue/expressions-francais-populaire-beninois.html",
+    "publisher": "Fongbé Bénin",
+    "source_type": "reference_site",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BJ-01",
+      "reference": 50
+    }
+  },
+  {
+    "id": "SRC-BF-088",
+    "title": "Créer une entreprise au Burkina Faso 2027 : pièces et coût",
+    "url": "https://immoconnexion.com/creer-entreprise-burkina-faso/",
+    "publisher": "Immoconnexion, citant le portail MEBF",
+    "source_type": "commercial",
+    "published": null,
+    "observation_period": "Octobre 2026",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-BF-01",
+      "reference": 88
+    }
+  },
+  {
+    "id": "SRC-CM-807",
+    "title": "Décret n° 2023/00338/PM du 21 mars 2023 fixant le SMIG",
+    "url": "https://spm.gov.cm/site/sites/default/files/dpm_2023-00338_s.pdf",
+    "publisher": "Services du Premier ministre, Cameroun",
+    "source_type": "official",
+    "published": null,
+    "observation_period": "2023",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": null
+  },
+  {
+    "id": "SRC-CM-808",
+    "title": "Frais MTN MoMo au Cameroun : retrait et transfert en 9 exemples",
+    "url": "https://blog.iambeezy.app/fr/frais-mtn-momo-cameroun/",
+    "publisher": "I am Beezy, citant la grille MTN",
+    "source_type": "commercial",
+    "published": null,
+    "observation_period": "Décembre 2026",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": null
+  },
+  {
+    "id": "SRC-CM-809",
+    "title": "Simulateur de frais Mobile Money Cameroun 2026",
+    "url": "https://lefisk.cm/simulateurs/transfert-mobile-money",
+    "publisher": "LeFisk",
+    "source_type": "commercial",
+    "published": null,
+    "observation_period": "2026",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": null
+  },
+  {
+    "id": "SRC-TG-022",
+    "title": "Langues au Togo",
+    "url": "https://fr.wikipedia.org/wiki/Langues_au_Togo",
+    "publisher": "Wikipédia",
+    "source_type": "reference_site",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-TG-01",
+      "reference": 22
+    }
+  },
+  {
+    "id": "SRC-TG-037",
+    "title": "Frais TMoney (Mixx by Yas) Togo 2026",
+    "url": "https://momocalc.com/fr/togo/frais-tmoney",
+    "publisher": "Momocalc",
+    "source_type": "commercial",
+    "published": null,
+    "observation_period": "2026",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-TG-01",
+      "reference": 37
+    }
+  },
+  {
+    "id": "SRC-TG-061",
+    "title": "Dire ou ne pas dire",
+    "url": "https://mawulolo.mondoblog.org/2020/03/20/20-mars-journee-francophonie-expressions-francaises-du-togo/",
+    "publisher": "Mondoblog",
+    "source_type": "reference_site",
+    "published": null,
+    "observation_period": "2020",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-TG-01",
+      "reference": 61
+    }
+  },
+  {
+    "id": "SRC-TG-079",
+    "title": "Lomé : 12 expressions togolaises à connaître avant votre voyage",
+    "url": "https://admin.wakabileguide.com/lome-12-expressions-togolaises-a-connaitre/",
+    "publisher": "Wakabi",
+    "source_type": "reference_site",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-TG-01",
+      "reference": 79
+    }
+  },
+  {
+    "id": "SRC-TG-806",
+    "title": "Moov Money Togo",
+    "url": "https://ibrahimkamara.com/blog/moov-money-togo",
+    "publisher": "Blog citant la grille de Moov Africa Togo",
+    "source_type": "commercial",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": null
+  },
+  {
+    "id": "SRC-NG-018",
+    "title": "Final Report ELMA 2025, Nigeria",
+    "url": "https://www.giz.de/sites/default/files/media/els-document/2026-04/giz-elma2025-nigeria-final-external_0.pdf",
+    "publisher": "GIZ",
+    "source_type": "international_organization",
+    "published": null,
+    "observation_period": "2025",
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 18
+    }
+  },
+  {
+    "id": "SRC-NG-108",
+    "title": "Article sur le pidgin nigérian en ligne",
+    "url": "https://journals.e-palli.com/home/index.php/ajahs/article/download/4015/2106",
+    "publisher": "E-Palli, AJAHS",
+    "source_type": "academic",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-NG-01",
+      "reference": 108
+    }
+  },
+  {
+    "id": "SRC-NG-806",
+    "title": "Nigéria, L'aménagement linguistique dans le monde",
+    "url": "https://axl.cefan.ulaval.ca/afrique/nigeria.htm",
+    "publisher": "Université Laval",
+    "source_type": "academic",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": null
+  },
+  {
+    "id": "SRC-NG-807",
+    "title": "18 Nigerian slangs that will make you sound street smart",
+    "url": "https://www.legit.ng/997125-18-captivating-nigerian-slangs-will-make-sound-smart.html",
+    "publisher": "Legit.ng",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": null
+  },
+  {
+    "id": "SRC-CD-070",
+    "title": "Bukavu : la taxe RAM fait des victimes",
+    "url": "https://deboutrdc.info/bukavu-la-taxe-ram-fait-des-victimes/",
+    "publisher": "Debout RDC",
+    "source_type": "press",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": {
+      "study_id": "STU-CD-01",
+      "reference": 70
+    }
+  },
+  {
+    "id": "SRC-CD-801",
+    "title": "République démocratique du Congo, L'aménagement linguistique dans le monde",
+    "url": "https://axl.cefan.ulaval.ca/afrique/czaire.htm",
+    "publisher": "Université Laval",
+    "source_type": "academic",
+    "published": null,
+    "observation_period": null,
+    "geographic_coverage": null,
+    "population": null,
+    "method": null,
+    "limitations": null,
+    "cited_in": null
+  }
+]

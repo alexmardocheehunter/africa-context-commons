@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "id": "CM-DIG-001",
+  "country": "CM",
+  "domain": "DIG",
+  "title": "Internet et réseaux sociaux",
+  "description": "Internautes et comptes sur les réseaux.",
+  "geographic_scope": "National",
+  "population_scope": "Population totale",
+  "facts": [
+    {
+      "id": "CM-DIG-001.F1",
+      "statement": "14,3 millions de personnes utilisent Internet en octobre 2026, soit 46,3 % de la population.",
+      "evidence_type": "study_result",
+      "attribution": "DataReportal, Digital 2027",
+      "period": "Octobre 2026",
+      "source_ids": [
+        "SRC-CM-805"
+      ],
+      "evidence": {
+        "study_id": "STU-CM-01",
+        "quote": "14,3 millions d'internautes, portant la pénétration d'Internet à 46,3 % (contre 12,6 millions et 41,9 % fin 2025)"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CM-DIG-001.F2",
+      "statement": "DataReportal compte 6,10 millions d'identités sur les réseaux sociaux en octobre 2026.",
+      "evidence_type": "study_result",
+      "attribution": "DataReportal",
+      "period": "Octobre 2026",
+      "source_ids": [
+        "SRC-CM-805"
+      ],
+      "evidence": {
+        "study_id": "STU-CM-01",
+        "quote": "DataReportal (octobre 2026) comptabilise 6,10 millions d'identités réseaux sociaux (19,8 % de la population totale"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CM-DIG-001.F3",
+      "statement": "NapoleonCat relève 7,45 millions de comptes Facebook en novembre 2026.",
+      "evidence_type": "study_result",
+      "attribution": "NapoleonCat",
+      "period": "Novembre 2026",
+      "source_ids": [
+        "SRC-CM-806"
+      ],
+      "evidence": {
+        "study_id": "STU-CM-01",
+        "quote": "NapoleonCat (novembre 2026) relève 7,45 millions de comptes Facebook (23,7 % de la population ; 57,3 % d'hommes)"
+      },
+      "source_check": "figures_found",
+      "check_note": "La page donne 7 451 900 comptes."
+    }
+  ],
+  "divergences": [
+    {
+      "topic": "Taille des réseaux sociaux",
+      "facts": [
+        "CM-DIG-001.F2",
+        "CM-DIG-001.F3"
+      ],
+      "explanation": "Le total de DataReportal est inférieur aux seuls comptes Facebook de NapoleonCat : méthodes de comptage différentes."
+    }
+  ],
+  "confidence": "low",
+  "limitations": [
+    "L'étude ne donne aucun lien. Les sources rattachées ont été ajoutées lors de la vérification ; les affirmations sans source restent invérifiées.",
+    "WhatsApp et TikTok ne publient pas de statistiques nationales vérifiables."
+  ],
+  "last_reviewed": "2026-12-28"
+}

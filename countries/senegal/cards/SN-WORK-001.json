@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "id": "SN-WORK-001",
+  "country": "SN",
+  "domain": "WORK",
+  "title": "Emploi, statut et chômage",
+  "description": "Deux définitions du chômage et poids du travail indépendant.",
+  "geographic_scope": "National",
+  "population_scope": "Personnes de 15 ans et plus",
+  "facts": [
+    {
+      "id": "SN-WORK-001.F1",
+      "statement": "Au quatrième trimestre 2025, 54,5 % des actifs occupés sont indépendants.",
+      "evidence_type": "official_statistic",
+      "attribution": "ANSD, ENES",
+      "period": "Quatrième trimestre 2025",
+      "source_ids": [
+        "SRC-SN-004",
+        "SRC-SN-005"
+      ],
+      "evidence": {
+        "study_id": "STU-SN-01",
+        "quote": "54,5 % des actifs occupés sont indépendants (T4 2025, ENES) ; le chômage au sens strict du BIT est faible (5,4 %) mais le chômage élargi atteint 23,3 %."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "SN-WORK-001.F2",
+      "statement": "Le chômage élargi est de 23,3 % au quatrième trimestre 2025.",
+      "evidence_type": "official_statistic",
+      "attribution": "ANSD, ENES",
+      "period": "Quatrième trimestre 2025",
+      "source_ids": [
+        "SRC-SN-004",
+        "SRC-SN-005"
+      ],
+      "evidence": {
+        "study_id": "STU-SN-01",
+        "quote": "le chômage au sens strict du BIT est faible (5,4 %) mais le chômage élargi atteint 23,3 %"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "SN-WORK-001.F3",
+      "statement": "Le chômage au sens strict du BIT est de 5,4 % au même trimestre.",
+      "evidence_type": "official_statistic",
+      "attribution": "ANSD, ENES",
+      "period": "Quatrième trimestre 2025",
+      "source_ids": [
+        "SRC-SN-004",
+        "SRC-SN-005"
+      ],
+      "evidence": {
+        "study_id": "STU-SN-01",
+        "quote": "le chômage au sens strict du BIT est faible (5,4 %)"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "SN-WORK-001.F4",
+      "statement": "32,8 % des 15-24 ans ne sont ni en emploi, ni en études, ni en formation.",
+      "evidence_type": "official_statistic",
+      "attribution": "ANSD, ENES",
+      "period": "Deuxième trimestre 2025",
+      "source_ids": [
+        "SRC-SN-023"
+      ],
+      "evidence": {
+        "study_id": "STU-SN-01",
+        "quote": "32,8 % des 15-24 ans sont NEET (T2 2025)."
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [
+    {
+      "topic": "Chômage",
+      "facts": [
+        "SN-WORK-001.F2",
+        "SN-WORK-001.F3"
+      ],
+      "explanation": "23,3 % ou 5,4 % selon la définition, pour le même trimestre et la même enquête."
+    }
+  ],
+  "confidence": "medium",
+  "limitations": [
+    "Le chômage « élargi » inclut des personnes qui ne cherchent pas activement : ne pas le comparer au chômage BIT.",
+    "Le poids de l'informel date de 2019 dans la source citée ou vient d'un indicateur international."
+  ],
+  "last_reviewed": "2026-12-28"
+}

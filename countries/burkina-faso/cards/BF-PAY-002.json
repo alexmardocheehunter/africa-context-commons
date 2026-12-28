@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "id": "BF-PAY-002",
+  "country": "BF",
+  "domain": "PAY",
+  "title": "Tontines",
+  "description": "Participation mesurée et descriptions qualitatives.",
+  "geographic_scope": "National pour la mesure ; Nord pour l'exemple",
+  "population_scope": "Adultes ; femmes de groupements ruraux",
+  "facts": [
+    {
+      "id": "BF-PAY-002.F1",
+      "statement": "4,6 % des femmes et 1,1 % des hommes participent à une tontine.",
+      "evidence_type": "study_result",
+      "attribution": "Banque mondiale",
+      "period": "2024-2025",
+      "source_ids": [
+        "SRC-BF-056"
+      ],
+      "evidence": {
+        "study_id": "STU-BF-01",
+        "quote": "4,6 % des femmes et 1,1 % des hommes y participent (Banque mondiale)"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "BF-PAY-002.F2",
+      "statement": "À Ziga, 43,3 % des femmes enquêtées en 1995 participaient à une tontine.",
+      "evidence_type": "study_result",
+      "attribution": "Études académiques",
+      "period": "1995",
+      "source_ids": [
+        "SRC-BF-012",
+        "SRC-BF-063",
+        "SRC-BF-064"
+      ],
+      "evidence": {
+        "study_id": "STU-BF-01",
+        "quote": "la littérature qualitative décrit les tontines comme très répandues chez les femmes (43,3 % des femmes enquêtées à Ziga en 1995"
+      },
+      "source_check": "not_checked",
+      "check_note": "Chiffre absent des sources lisibles. Il pourrait venir d'un mémoire de 1995 sur l'épargne des femmes à Ziga, dont le texte n'est pas accessible en ligne."
+    },
+    {
+      "id": "BF-PAY-002.F3",
+      "statement": "Dans le Nord, des femmes épargnent dans des tontines de groupement, par exemple 250 FCFA par semaine.",
+      "evidence_type": "study_result",
+      "attribution": "Banque mondiale, étude qualitative",
+      "period": null,
+      "source_ids": [
+        "SRC-BF-012"
+      ],
+      "evidence": {
+        "study_id": "STU-BF-01",
+        "quote": "les femmes en tontines de groupement (par exemple une tontine hebdomadaire de 250 FCFA)"
+      },
+      "source_check": "not_checked",
+      "check_note": "La page citée ne contient ni ce montant ni le mot tontine."
+    }
+  ],
+  "divergences": [
+    {
+      "topic": "Diffusion des tontines",
+      "facts": [
+        "BF-PAY-002.F1",
+        "BF-PAY-002.F2"
+      ],
+      "explanation": "Époque, lieu et définition différents ; aucune des deux valeurs ne décrit l'ensemble des pratiques actuelles."
+    }
+  ],
+  "confidence": "low",
+  "limitations": [
+    "Les études qualitatives décrivent des tontines très répandues, l'enquête nationale une participation faible : la définition retenue change tout."
+  ],
+  "last_reviewed": "2026-12-28"
+}

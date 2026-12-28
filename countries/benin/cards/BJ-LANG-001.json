@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "id": "BJ-LANG-001",
+  "country": "BJ",
+  "domain": "LANG",
+  "title": "Expressions du français béninois",
+  "description": "Expressions attestées, surtout dans le Sud urbain.",
+  "geographic_scope": "Surtout les villes du Sud",
+  "population_scope": "Locuteurs du français béninois",
+  "facts": [
+    {
+      "id": "BJ-LANG-001.F1",
+      "statement": "« Bonne arrivée » signifie bienvenue.",
+      "evidence_type": "documented_observation",
+      "attribution": "Lexiques et guides",
+      "period": null,
+      "source_ids": [
+        "SRC-BJ-050",
+        "SRC-BJ-057"
+      ],
+      "evidence": {
+        "study_id": "STU-BJ-01",
+        "quote": "« Bonne arrivée » : bienvenue ;"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "BJ-LANG-001.F2",
+      "statement": "« Faire le point » signifie demander l'addition.",
+      "evidence_type": "documented_observation",
+      "attribution": "Lexiques et guides",
+      "period": null,
+      "source_ids": [
+        "SRC-BJ-050"
+      ],
+      "evidence": {
+        "study_id": "STU-BJ-01",
+        "quote": "« Faire le point » : demander l'addition ;"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "BJ-LANG-001.F3",
+      "statement": "« Faire MoMo » désigne souvent tout transfert mobile, quel que soit l'opérateur.",
+      "evidence_type": "documented_observation",
+      "attribution": "Lexique",
+      "period": null,
+      "source_ids": [
+        "SRC-BJ-057"
+      ],
+      "evidence": {
+        "study_id": "STU-BJ-01",
+        "quote": "« faire MoMo » est souvent employé pour désigner tout transfert mobile, quel que soit l'opérateur"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "BJ-LANG-001.F4",
+      "statement": "Le français est parlé par environ 33,7 % de la population.",
+      "evidence_type": "study_result",
+      "attribution": "Estimation",
+      "period": "2023",
+      "source_ids": [
+        "SRC-BJ-022",
+        "SRC-BJ-092"
+      ],
+      "evidence": {
+        "study_id": "STU-BJ-01",
+        "quote": "Le français est parlé par environ 33,7 % de la population (estimation 2023)."
+      },
+      "source_check": "figures_found",
+      "check_note": "Chiffre retrouvé sur Wikipédia, qui le date de 2024 et non de 2023."
+    }
+  ],
+  "divergences": [],
+  "confidence": "low",
+  "limitations": [
+    "Lexiques, guides et un article de 2001 : usage actuel à valider par un locuteur.",
+    "Ne pas généraliser au Nord ni au milieu rural.",
+    "Aucun corpus fiable des marqueurs d'accord et de désaccord."
+  ],
+  "last_reviewed": "2026-12-28"
+}

@@ -1,0 +1,203 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "card.schema.json",
+  "title": "Fiche de connaissance Africa Context Commons",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "id",
+    "country",
+    "domain",
+    "title",
+    "description",
+    "geographic_scope",
+    "population_scope",
+    "facts",
+    "divergences",
+    "confidence",
+    "limitations",
+    "last_reviewed"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}-[A-Z]{3,5}-[0-9]{3}$",
+      "description": "Identifiant stable, jamais réattribué. Voir docs/IDENTIFIERS.md."
+    },
+    "country": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}$",
+      "description": "Code ISO 3166-1 alpha-2"
+    },
+    "domain": {
+      "type": "string",
+      "pattern": "^[A-Z]{3,5}$",
+      "description": "Code déclaré dans domains/domains.json"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 5
+    },
+    "description": {
+      "type": "string",
+      "minLength": 20
+    },
+    "geographic_scope": {
+      "type": "string",
+      "minLength": 3
+    },
+    "population_scope": {
+      "type": "string",
+      "minLength": 3
+    },
+    "facts": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/fact"
+      }
+    },
+    "divergences": {
+      "type": "array",
+      "description": "Observations contradictoires, conservées côte à côte et jamais moyennées.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "topic",
+          "facts",
+          "explanation"
+        ],
+        "properties": {
+          "topic": {
+            "type": "string"
+          },
+          "facts": {
+            "type": "array",
+            "minItems": 2,
+            "uniqueItems": true,
+            "items": {
+              "type": "string"
+            }
+          },
+          "explanation": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "confidence": {
+      "enum": [
+        "high",
+        "medium",
+        "low"
+      ],
+      "description": "Voir docs/METHODOLOGY.md. 'high' exige que chaque affirmation ait été confirmée à la source par une personne."
+    },
+    "limitations": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "last_reviewed": {
+      "type": "string",
+      "format": "date",
+      "description": "Dernière relecture de la fiche contre l'étude archivée. Ce n'est pas une vérification de la source primaire."
+    }
+  },
+  "$defs": {
+    "fact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "statement",
+        "evidence_type",
+        "attribution",
+        "period",
+        "source_ids",
+        "evidence",
+        "source_check"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}-[A-Z]{3,5}-[0-9]{3}\\.F[0-9]+$"
+        },
+        "statement": {
+          "type": "string",
+          "minLength": 10
+        },
+        "evidence_type": {
+          "enum": [
+            "official_statistic",
+            "study_result",
+            "documented_observation",
+            "individual_testimony",
+            "recurring_trend",
+            "hypothesis",
+            "unknown"
+          ]
+        },
+        "attribution": {
+          "type": "string",
+          "description": "Producteur de l'information tel que l'étude le nomme"
+        },
+        "period": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Période d'observation, null si l'étude ne la donne pas"
+        },
+        "source_ids": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          },
+          "description": "Sources du registre. Vide si l'étude n'a pas donné de lien pour cette affirmation."
+        },
+        "evidence": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "study_id",
+            "quote"
+          ],
+          "properties": {
+            "study_id": {
+              "type": "string",
+              "pattern": "^STU-[A-Z]{2}-[0-9]{2}$"
+            },
+            "quote": {
+              "type": "string",
+              "minLength": 10,
+              "description": "Extrait exact de l'étude archivée, sans marqueurs de citation ni gras"
+            }
+          }
+        },
+        "source_check": {
+          "enum": [
+            "not_checked",
+            "figures_found",
+            "source_differs",
+            "confirmed"
+          ],
+          "description": "not_checked : non vérifié ou non retrouvé. figures_found : chiffres retrouvés dans une source et contexte relu par une IA, sans lecture humaine. source_differs : la source dit autre chose que l'étude ; l'affirmation suit la source. confirmed : une personne a lu la source et confirme l'affirmation."
+        },
+        "check_note": {
+          "type": "string",
+          "minLength": 10,
+          "description": "Ce que la vérification a constaté. Obligatoire avec source_differs."
+        }
+      }
+    }
+  }
+}

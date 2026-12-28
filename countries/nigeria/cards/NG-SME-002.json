@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "id": "NG-SME-002",
+  "country": "NG",
+  "domain": "SME",
+  "title": "Réforme fiscale de 2026 et seuil des petites entreprises",
+  "description": "Nouvelles lois fiscales et seuil d'exonération contesté.",
+  "geographic_scope": "National",
+  "population_scope": "Entreprises",
+  "facts": [
+    {
+      "id": "NG-SME-002.F1",
+      "statement": "Quatre lois fiscales signées le 26 juin 2025 s'appliquent depuis le 1er janvier 2026.",
+      "evidence_type": "documented_observation",
+      "attribution": "Sources juridiques et presse",
+      "period": "Depuis janvier 2026",
+      "source_ids": [
+        "SRC-NG-084"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "Quatre lois signées le 26 juin 2025, en vigueur au 1er janvier 2026"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "NG-SME-002.F2",
+      "statement": "Le seuil d'exonération des petites entreprises est donné à ₦100 millions de chiffre d'affaires et ₦250 millions d'actifs immobilisés.",
+      "evidence_type": "documented_observation",
+      "attribution": "Sources juridiques et presse",
+      "period": "2026",
+      "source_ids": [
+        "SRC-NG-086",
+        "SRC-NG-087",
+        "SRC-NG-088"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "chiffre d'affaires ≤ ₦100 millions et actifs immobilisés ≤ ₦250 millions ; les services professionnels sont exclus ; TVA maintenue à 7,5 %"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "NG-SME-002.F3",
+      "statement": "Le texte publié au Journal officiel fixerait ce seuil à ₦50 millions.",
+      "evidence_type": "documented_observation",
+      "attribution": "Source secondaire, à vérifier",
+      "period": "2026",
+      "source_ids": [
+        "SRC-NG-089",
+        "SRC-NG-090"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "le texte publié au Journal officiel fixerait le seuil à ₦50 millions, contre ₦100 millions dans la copie certifiée de l'Assemblée nationale"
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [
+    {
+      "topic": "Seuil d'exonération",
+      "facts": [
+        "NG-SME-002.F2",
+        "NG-SME-002.F3"
+      ],
+      "explanation": "₦100 millions ou ₦50 millions selon la version du texte. Non tranché."
+    }
+  ],
+  "confidence": "low",
+  "limitations": [
+    "Les textes officiels n'ont pas été consultés : vérifier le seuil avant tout usage.",
+    "Une exonération ne dispense pas de l'enregistrement ni des déclarations."
+  ],
+  "last_reviewed": "2026-12-28"
+}

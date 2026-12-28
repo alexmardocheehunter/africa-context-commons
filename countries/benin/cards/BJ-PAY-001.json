@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "id": "BJ-PAY-001",
+  "country": "BJ",
+  "domain": "PAY",
+  "title": "Marché du mobile money",
+  "description": "Opérateurs, comptes et structure du marché.",
+  "geographic_scope": "National",
+  "population_scope": "Comptes actifs (ARCEP) ; adultes (Findex)",
+  "facts": [
+    {
+      "id": "BJ-PAY-001.F1",
+      "statement": "L'ARCEP recense 11 649 735 comptes actifs au 31 décembre 2025.",
+      "evidence_type": "official_statistic",
+      "attribution": "ARCEP Bénin",
+      "period": "31 décembre 2025",
+      "source_ids": [
+        "SRC-BJ-801"
+      ],
+      "evidence": {
+        "study_id": "STU-BJ-01",
+        "quote": "| Comptes actifs | 11 649 735 (+3,58 %) | ARCEP, 31/12/2025 |"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "BJ-PAY-001.F2",
+      "statement": "Les comptes se répartissent entre MTN (51 %), Celtiis (27 %) et Moov (22 %).",
+      "evidence_type": "official_statistic",
+      "attribution": "ARCEP Bénin",
+      "period": "2025",
+      "source_ids": [
+        "SRC-BJ-801"
+      ],
+      "evidence": {
+        "study_id": "STU-BJ-01",
+        "quote": "| Parts de comptes | MTN 51 %, Celtiis 27 %, Moov 22 % | ARCEP 2025 |"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "BJ-PAY-001.F3",
+      "statement": "Le taux de pénétration publié par l'ARCEP est de 88,09 %.",
+      "evidence_type": "official_statistic",
+      "attribution": "ARCEP Bénin",
+      "period": "2025",
+      "source_ids": [
+        "SRC-BJ-801"
+      ],
+      "evidence": {
+        "study_id": "STU-BJ-01",
+        "quote": "| Taux de pénétration | 88,09 % | ARCEP 2025 |"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "BJ-PAY-001.F4",
+      "statement": "Environ 45 % des adultes interrogés ont un compte mobile money et environ 52 % un compte, quel qu'il soit.",
+      "evidence_type": "study_result",
+      "attribution": "Global Findex 2025, analyse secondaire",
+      "period": "2024",
+      "source_ids": [
+        "SRC-BJ-058",
+        "SRC-BJ-802"
+      ],
+      "evidence": {
+        "study_id": "STU-BJ-01",
+        "quote": "Environ 52 % des adultes interrogés ont un compte ; environ 45 % ont un compte Mobile Money (pondéré)."
+      },
+      "source_check": "figures_found",
+      "check_note": "Le tableau de la Banque mondiale donne 51,8 % pour un compte et 44,9 % pour le mobile money."
+    },
+    {
+      "id": "BJ-PAY-001.F5",
+      "statement": "Orange Money n'opère pas au Bénin.",
+      "evidence_type": "documented_observation",
+      "attribution": "Blog commercial cité par l'étude",
+      "period": null,
+      "source_ids": [
+        "SRC-BJ-054"
+      ],
+      "evidence": {
+        "study_id": "STU-BJ-01",
+        "quote": "Orange Money n'opère pas au Bénin."
+      },
+      "source_check": "figures_found",
+      "check_note": "Déduction du blog : le régulateur recense trois fournisseurs et Orange Money n'en fait pas partie."
+    }
+  ],
+  "divergences": [
+    {
+      "topic": "Diffusion du mobile money",
+      "facts": [
+        "BJ-PAY-001.F3",
+        "BJ-PAY-001.F4"
+      ],
+      "explanation": "88,09 % (comptes rapportés à la population) contre environ 45 % (adultes interrogés). Unités différentes."
+    }
+  ],
+  "confidence": "medium",
+  "limitations": [
+    "L'ARCEP compte des comptes, Findex des personnes.",
+    "Les chiffres Findex viennent d'une analyse non officielle des microdonnées.",
+    "La présence de Wave au Bénin n'est pas confirmée."
+  ],
+  "last_reviewed": "2026-12-28"
+}

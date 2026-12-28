@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "BJ-TRUST-001",
+  "country": "BJ",
+  "domain": "TRUST",
+  "title": "Cybercriminalité et plaintes",
+  "description": "Plaintes enregistrées par le centre national d'investigations numériques.",
+  "geographic_scope": "National",
+  "population_scope": "Plaignants",
+  "facts": [
+    {
+      "id": "BJ-TRUST-001.F1",
+      "statement": "6 520 plaintes et 6,44 milliards FCFA de préjudice sont recensés en 2025, dont 66,8 % de fraudes financières.",
+      "evidence_type": "official_statistic",
+      "attribution": "CNIN",
+      "period": "2025",
+      "source_ids": [
+        "SRC-BJ-034"
+      ],
+      "evidence": {
+        "study_id": "STU-BJ-01",
+        "quote": "6 520 plaintes et 6,44 milliards FCFA de préjudice en 2025 ; 66,8 % de fraudes financières"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "BJ-TRUST-001.F2",
+      "statement": "La hausse des plaintes reflète en partie une confiance accrue dans le dépôt de plainte, selon le directeur du CNIN.",
+      "evidence_type": "documented_observation",
+      "attribution": "Directeur du CNIN, presse",
+      "period": "2025",
+      "source_ids": [
+        "SRC-BJ-097",
+        "SRC-BJ-099"
+      ],
+      "evidence": {
+        "study_id": "STU-BJ-01",
+        "quote": "la hausse des plaintes reflète en partie une confiance accrue dans le dépôt de plainte, et pas seulement une hausse des fraudes."
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [],
+  "confidence": "medium",
+  "limitations": [
+    "Selon le directeur du CNIN, la hausse des plaintes reflète aussi une confiance accrue dans le dépôt de plainte."
+  ],
+  "last_reviewed": "2026-12-28"
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "id": "BJ-WORK-001",
+  "country": "BJ",
+  "domain": "WORK",
+  "title": "Emploi informel et sous-emploi",
+  "description": "Chômage officiel faible, sous-emploi élevé.",
+  "geographic_scope": "National",
+  "population_scope": "Travailleurs",
+  "facts": [
+    {
+      "id": "BJ-WORK-001.F1",
+      "statement": "90,1 % des travailleurs sont informels et 72 % sont en sous-emploi.",
+      "evidence_type": "study_result",
+      "attribution": "Banque mondiale",
+      "period": null,
+      "source_ids": [
+        "SRC-BJ-001",
+        "SRC-BJ-007",
+        "SRC-BJ-004"
+      ],
+      "evidence": {
+        "study_id": "STU-BJ-01",
+        "quote": "Selon la Banque mondiale, 90,1 % des travailleurs sont informels et 72 % sont en sous-emploi."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "BJ-WORK-001.F2",
+      "statement": "Le chômage officiel est de 2,4 %.",
+      "evidence_type": "official_statistic",
+      "attribution": "Statistique officielle citée par l'étude",
+      "period": null,
+      "source_ids": [
+        "SRC-BJ-004",
+        "SRC-BJ-068"
+      ],
+      "evidence": {
+        "study_id": "STU-BJ-01",
+        "quote": "Le chômage officiel est de 2,4 % (1,9 % dans l'EHCVM 2021-22)"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "BJ-WORK-001.F3",
+      "statement": "Le SMIG est de 52 000 FCFA par mois depuis le 1er janvier 2023.",
+      "evidence_type": "documented_observation",
+      "attribution": "Décret n° 2022-692",
+      "period": "Depuis janvier 2023",
+      "source_ids": [
+        "SRC-BJ-029",
+        "SRC-BJ-030"
+      ],
+      "evidence": {
+        "study_id": "STU-BJ-01",
+        "quote": "SMIG : 52 000 FCFA par mois depuis le 1er janvier 2023 (décret n° 2022-692, hausse de 30 %)."
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [],
+  "confidence": "medium",
+  "limitations": [
+    "Le taux de chômage officiel ne rend pas compte du sous-emploi."
+  ],
+  "last_reviewed": "2026-12-28"
+}

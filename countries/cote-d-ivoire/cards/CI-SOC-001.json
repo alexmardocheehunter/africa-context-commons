@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "id": "CI-SOC-001",
+  "country": "CI",
+  "domain": "SOC",
+  "title": "Pauvreté et écarts entre villes et campagnes",
+  "description": "Niveau de pauvreté monétaire et perception de la gestion des prix.",
+  "geographic_scope": "National",
+  "population_scope": "Ménages ; adultes pour le sondage d'opinion",
+  "facts": [
+    {
+      "id": "CI-SOC-001.F1",
+      "statement": "La pauvreté monétaire touche 37,5 % de la population en 2021, avec un seuil de 1 012 FCFA par jour et par personne.",
+      "evidence_type": "official_statistic",
+      "attribution": "EHCVM 2021",
+      "period": "2021",
+      "source_ids": [
+        "SRC-CI-003",
+        "SRC-CI-004"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-01",
+        "quote": "Pauvreté : 37,5 % en 2021 (EHCVM), seuil de 1 012 FCFA par jour et par personne (30 793 FCFA par mois)"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CI-SOC-001.F2",
+      "statement": "La pauvreté atteint 54,5 % en milieu rural contre 22,2 % en milieu urbain.",
+      "evidence_type": "official_statistic",
+      "attribution": "ANStat / ministère du Plan",
+      "period": "2021",
+      "source_ids": [
+        "SRC-CI-029"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-01",
+        "quote": "Pauvreté 2021 : 54,5 % en milieu rural contre 22,2 % en milieu urbain (ANStat/MEPD)."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CI-SOC-001.F3",
+      "statement": "88 % des jeunes Ivoiriens jugent que le gouvernement gère mal la stabilité des prix.",
+      "evidence_type": "study_result",
+      "attribution": "Afrobarometer, 1 200 adultes",
+      "period": "Janvier 2024",
+      "source_ids": [
+        "SRC-CI-067"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-01",
+        "quote": "88 % jugent que le gouvernement gère mal la stabilité des prix."
+      },
+      "source_check": "source_differs",
+      "check_note": "L'étude ne précise pas la population. Le communiqué d'Afrobarometer attribue ce chiffre aux jeunes Ivoiriens, pas à l'ensemble des 1 200 adultes interrogés."
+    }
+  ],
+  "divergences": [],
+  "confidence": "medium",
+  "limitations": [
+    "Les données de pauvreté datent de 2021 ; les résultats de l'enquête 2025-2026 ne sont pas disponibles dans les études.",
+    "Le sondage mesure des perceptions, pas des revenus."
+  ],
+  "last_reviewed": "2026-12-28"
+}

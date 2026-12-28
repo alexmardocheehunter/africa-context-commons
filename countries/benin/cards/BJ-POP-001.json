@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0",
+  "id": "BJ-POP-001",
+  "country": "BJ",
+  "domain": "POP",
+  "title": "Population et ménages",
+  "description": "Estimations de population et structure des ménages.",
+  "geographic_scope": "National",
+  "population_scope": "Résidents et ménages",
+  "facts": [
+    {
+      "id": "BJ-POP-001.F1",
+      "statement": "L'ONU, reprise par DataReportal, estime la population à 14,9 millions en octobre 2025.",
+      "evidence_type": "study_result",
+      "attribution": "ONU via DataReportal",
+      "period": "Octobre 2025",
+      "source_ids": [
+        "SRC-BJ-003"
+      ],
+      "evidence": {
+        "study_id": "STU-BJ-01",
+        "quote": "Population : 14,9 millions d'habitants en octobre 2025, en hausse de 353 000 (+2,4 %) en un an."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "BJ-POP-001.F2",
+      "statement": "Une projection nationale citée par Trading Economics donne 14,19 millions d'habitants en 2025.",
+      "evidence_type": "official_statistic",
+      "attribution": "INStaD, citation indirecte",
+      "period": "2025",
+      "source_ids": [
+        "SRC-BJ-013"
+      ],
+      "evidence": {
+        "study_id": "STU-BJ-01",
+        "quote": "Trading Economics, citant l'INStaD, donne 14,19 millions d'habitants en 2025."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "BJ-POP-001.F3",
+      "statement": "Un ménage compte en moyenne 5,2 personnes en 2017-2018 et 4,8 en 2021-2022, selon deux enquêtes.",
+      "evidence_type": "official_statistic",
+      "attribution": "EDSB-V ; MICS6, INStaD",
+      "period": "2017-2018 et 2021-2022",
+      "source_ids": [
+        "SRC-BJ-016",
+        "SRC-BJ-017"
+      ],
+      "evidence": {
+        "study_id": "STU-BJ-01",
+        "quote": "Taille moyenne du ménage : 5,2 personnes (EDSB-V, 2017-18) ; 4,8 personnes (MICS, 2021-22)."
+      },
+      "source_check": "not_checked",
+      "check_note": "4,8 personnes est confirmé par le rapport MICS (SRC-BJ-017). 5,2 personnes (EDSB-V) n'a pas été retrouvé."
+    },
+    {
+      "id": "BJ-POP-001.F4",
+      "statement": "24,9 % des ménages sont dirigés par une femme selon l'EDSB-V, 27,0 % selon la MICS.",
+      "evidence_type": "official_statistic",
+      "attribution": "EDSB-V ; MICS6",
+      "period": "2017-2018 et 2021-2022",
+      "source_ids": [
+        "SRC-BJ-017",
+        "SRC-BJ-018",
+        "SRC-BJ-019"
+      ],
+      "evidence": {
+        "study_id": "STU-BJ-01",
+        "quote": "Ménages dirigés par une femme : 24,9 % (EDSB-V ; 24,7 % en urbain, 25,0 % en rural) ; 27,0 % (MICS)."
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [
+    {
+      "topic": "Population totale",
+      "facts": [
+        "BJ-POP-001.F1",
+        "BJ-POP-001.F2"
+      ],
+      "explanation": "Projections onusienne et nationale différentes (14,9 contre 14,19 millions)."
+    }
+  ],
+  "confidence": "medium",
+  "limitations": [
+    "Les résultats du recensement de 2025 n'ont pas été trouvés et remplaceront ces valeurs.",
+    "Les enquêtes auprès des ménages emploient des définitions différentes."
+  ],
+  "last_reviewed": "2026-12-28"
+}

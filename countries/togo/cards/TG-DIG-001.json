@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "id": "TG-DIG-001",
+  "country": "TG",
+  "domain": "DIG",
+  "title": "Internet et réseaux sociaux",
+  "description": "Internautes, abonnements et audience de Facebook.",
+  "geographic_scope": "National",
+  "population_scope": "Population totale",
+  "facts": [
+    {
+      "id": "TG-DIG-001.F1",
+      "statement": "3,94 millions de personnes utilisent Internet en octobre 2026 (39,5 %), contre 3,62 millions un an plus tôt.",
+      "evidence_type": "study_result",
+      "attribution": "DataReportal",
+      "period": "Octobre 2025 et octobre 2026",
+      "source_ids": [
+        "SRC-TG-006",
+        "SRC-TG-007"
+      ],
+      "evidence": {
+        "study_id": "STU-TG-01",
+        "quote": "| Internautes | 3,62 millions (37,0 %), oct. 2025 ; 3,94 millions (39,5 %), oct. 2026 | DataReportal 2026 / 2027 |"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "TG-DIG-001.F2",
+      "statement": "L'ARCEP compte 6 982 197 abonnements data mobile.",
+      "evidence_type": "official_statistic",
+      "attribution": "ARCEP Togo",
+      "period": "Deuxième trimestre 2026",
+      "source_ids": [
+        "SRC-TG-004"
+      ],
+      "evidence": {
+        "study_id": "STU-TG-01",
+        "quote": "| Abonnements data mobile / haut débit (3G/4G/5G) | 6 982 197 / 5 707 226 (64,8 %) | ARCEP, 2e trim. 2026 |"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "TG-DIG-001.F3",
+      "statement": "L'audience publicitaire de Facebook est de 944 000, à 68,8 % masculine.",
+      "evidence_type": "study_result",
+      "attribution": "Meta via DataReportal",
+      "period": "Octobre 2026",
+      "source_ids": [
+        "SRC-TG-007"
+      ],
+      "evidence": {
+        "study_id": "STU-TG-01",
+        "quote": "| Facebook (audience publicitaire) | 944 000 ; 68,8 % d'hommes, 31,2 % de femmes | DataReportal 2027 |"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "TG-DIG-001.F4",
+      "statement": "99,3 % des lignes mobiles sont prépayées.",
+      "evidence_type": "official_statistic",
+      "attribution": "ARCEP Togo",
+      "period": "Deuxième trimestre 2026",
+      "source_ids": [
+        "SRC-TG-004"
+      ],
+      "evidence": {
+        "study_id": "STU-TG-01",
+        "quote": "99,3 % des lignes mobiles sont prépayées (ARCEP)."
+      },
+      "source_check": "figures_found",
+      "check_note": "Calculé à partir du tableau de l'ARCEP : 10 403 906 lignes prépayées sur 10 478 813."
+    }
+  ],
+  "divergences": [
+    {
+      "topic": "Internautes et abonnements",
+      "facts": [
+        "TG-DIG-001.F1",
+        "TG-DIG-001.F2"
+      ],
+      "explanation": "3,94 millions de personnes contre près de 7 millions de lignes."
+    }
+  ],
+  "confidence": "medium",
+  "limitations": [
+    "Les abonnements ne sont pas des personnes.",
+    "L'audience publicitaire de Facebook sous-estime sans doute les usages partagés."
+  ],
+  "last_reviewed": "2026-12-28"
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "id": "TG-CONS-001",
+  "country": "TG",
+  "domain": "CONS",
+  "title": "Paiement après réception et arnaques en ligne",
+  "description": "Conseils de prévention pour les achats en ligne.",
+  "geographic_scope": "National",
+  "population_scope": "Acheteurs en ligne",
+  "facts": [
+    {
+      "id": "TG-CONS-001.F1",
+      "statement": "Une campagne associative de décembre 2026 recommande d'« éviter tout paiement avant la réception du colis ».",
+      "evidence_type": "documented_observation",
+      "attribution": "Mouvement Martin Luther King, Icilome",
+      "period": "Décembre 2026",
+      "source_ids": [
+        "SRC-TG-054"
+      ],
+      "evidence": {
+        "study_id": "STU-TG-01",
+        "quote": "Elle recommande d'« éviter tout paiement avant la réception du colis » et de se méfier des faux vendeurs sur Facebook, WhatsApp et TikTok"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "TG-CONS-001.F2",
+      "statement": "Le marchandage est la norme pour le zémidjan et les achats de marché.",
+      "evidence_type": "recurring_trend",
+      "attribution": "Guides de voyage",
+      "period": null,
+      "source_ids": [
+        "SRC-TG-023",
+        "SRC-TG-024",
+        "SRC-TG-050"
+      ],
+      "evidence": {
+        "study_id": "STU-TG-01",
+        "quote": "Le marchandage est la norme pour le zémidjan et les achats de marché, selon plusieurs guides ; aucune étude quantitative trouvée."
+      },
+      "source_check": "not_checked"
+    }
+  ],
+  "divergences": [],
+  "confidence": "low",
+  "limitations": [
+    "Il s'agit d'un discours de prévention : la fréquence réelle des arnaques n'est pas mesurée."
+  ],
+  "last_reviewed": "2026-12-28"
+}

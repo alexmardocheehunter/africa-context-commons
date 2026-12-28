@@ -1,0 +1,23 @@
+name: Erreur ou information dépassée / Report an error
+description: Signaler une affirmation fausse, imprécise ou périmée. English is welcome.
+body:
+  - type: input
+    id: fact
+    attributes:
+      label: Identifiant / Fact ID
+      placeholder: SN-PAY-002.F1
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Ce qui ne va pas / What is wrong
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source et date / Source and date
+      description: Lien vers la source qui le montre. Aucune donnée personnelle. / Link to the source. No personal data.
+    validations:
+      required: true

@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "SN-SOC-001",
+  "country": "SN",
+  "domain": "SOC",
+  "title": "Pauvreté et accès à l'électricité",
+  "description": "Écarts entre Dakar, les villes et le monde rural.",
+  "geographic_scope": "National",
+  "population_scope": "Ménages",
+  "facts": [
+    {
+      "id": "SN-SOC-001.F1",
+      "statement": "La pauvreté monétaire est de 37,5 % : 20,0 % en ville et 53,3 % en milieu rural.",
+      "evidence_type": "official_statistic",
+      "attribution": "ANSD, EHCVM II",
+      "period": "2021-2022",
+      "source_ids": [
+        "SRC-SN-016"
+      ],
+      "evidence": {
+        "study_id": "STU-SN-01",
+        "quote": "| Pauvreté monétaire | 37,5 % (urbain 20,0 %, rural 53,3 %) | ANSD, EHCVM II 2021/2022 (publié juillet 2024)"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "SN-SOC-001.F2",
+      "statement": "La pauvreté va de 9,3 % à Dakar à 65,7 % à Kédougou.",
+      "evidence_type": "official_statistic",
+      "attribution": "ANSD, EHCVM II",
+      "period": "2021-2022",
+      "source_ids": [
+        "SRC-SN-016",
+        "SRC-SN-017"
+      ],
+      "evidence": {
+        "study_id": "STU-SN-01",
+        "quote": "| Dakar / Kédougou | 9,3 % / 65,7 % | EHCVM II"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "SN-SOC-001.F3",
+      "statement": "En 2024, 86,2 % de la population a accès à l'électricité, 69,8 % en milieu rural.",
+      "evidence_type": "official_statistic",
+      "attribution": "Portail gouvernemental de l'électrification",
+      "period": "2024",
+      "source_ids": [
+        "SRC-SN-031",
+        "SRC-SN-032"
+      ],
+      "evidence": {
+        "study_id": "STU-SN-01",
+        "quote": "Électricité en 2024 : 86,2 % au niveau national, 69,8 % en rural"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "SN-SOC-001.F4",
+      "statement": "59 % des personnes interrogées citent le coût de la vie parmi les problèmes du pays.",
+      "evidence_type": "study_result",
+      "attribution": "Afrobarometer, 1 200 adultes",
+      "period": "Février-mars 2025",
+      "source_ids": [
+        "SRC-SN-015",
+        "SRC-SN-112"
+      ],
+      "evidence": {
+        "study_id": "STU-SN-01",
+        "quote": "| Coût de la vie | Cité par 59 % (Afrobarometer 2025, RTMD)"
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [],
+  "confidence": "medium",
+  "limitations": [
+    "Les données de pauvreté datent de 2021-2022 et précèdent la crise de la dette et les nouvelles taxes."
+  ],
+  "last_reviewed": "2026-12-28"
+}

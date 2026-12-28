@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "id": "CM-POP-001",
+  "country": "CM",
+  "domain": "POP",
+  "title": "Population et urbanisation",
+  "description": "Projections, faute de recensement depuis 2005.",
+  "geographic_scope": "National",
+  "population_scope": "Résidents",
+  "facts": [
+    {
+      "id": "CM-POP-001.F1",
+      "statement": "Les projections de l'ONU donnent 30,8 millions d'habitants fin 2026.",
+      "evidence_type": "study_result",
+      "attribution": "ONU via DataReportal",
+      "period": "Fin 2026",
+      "source_ids": [
+        "SRC-CM-805"
+      ],
+      "evidence": {
+        "study_id": "STU-CM-01",
+        "quote": "À fin 2026, les projections de l'ONU compilées par DataReportal estiment la population à 30,8 millions d'habitants"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CM-POP-001.F2",
+      "statement": "L'ONU situe 76,2 % des habitants dans des villes et bourgs fin 2026.",
+      "evidence_type": "study_result",
+      "attribution": "ONU, degré d'urbanisation",
+      "period": "Fin 2026",
+      "source_ids": [
+        "SRC-CM-805"
+      ],
+      "evidence": {
+        "study_id": "STU-CM-01",
+        "quote": "situe 76,2 % des habitants dans des villes et bourgs fin 2026 (contre 23,8 % en milieu rural)"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CM-POP-001.F3",
+      "statement": "Les enquêtes auprès des ménages donnaient 50,9 % d'urbains en 2018.",
+      "evidence_type": "official_statistic",
+      "attribution": "Enquêtes démographiques et ménages",
+      "period": "2018",
+      "source_ids": [],
+      "evidence": {
+        "study_id": "STU-CM-01",
+        "quote": "tandis que les définitions administratives classiques utilisées dans les enquêtes démographiques et ménages donnaient 50,9 % d'urbains en 2018"
+      },
+      "source_check": "not_checked",
+      "check_note": "Aucune source trouvée pour ce taux."
+    }
+  ],
+  "divergences": [
+    {
+      "topic": "Taux d'urbanisation",
+      "facts": [
+        "CM-POP-001.F2",
+        "CM-POP-001.F3"
+      ],
+      "explanation": "76,2 % contre 50,9 % : définition spatiale de l'ONU ou définition administrative, à huit ans d'écart."
+    }
+  ],
+  "confidence": "low",
+  "limitations": [
+    "L'étude ne donne aucun lien. Les sources rattachées ont été ajoutées lors de la vérification ; les affirmations sans source restent invérifiées.",
+    "Le dernier recensement général date de 2005 ; tous les chiffres récents sont des projections."
+  ],
+  "last_reviewed": "2026-12-28"
+}

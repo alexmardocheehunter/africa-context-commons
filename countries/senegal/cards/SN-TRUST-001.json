@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "id": "SN-TRUST-001",
+  "country": "SN",
+  "domain": "TRUST",
+  "title": "Confiance interpersonnelle et fraudes",
+  "description": "Cercles de confiance et fraudes documentées.",
+  "geographic_scope": "National",
+  "population_scope": "Adultes pour le sondage ; victimes pour les fraudes",
+  "facts": [
+    {
+      "id": "SN-TRUST-001.F1",
+      "statement": "99 % font confiance à leur famille et 83 % à leurs voisins.",
+      "evidence_type": "study_result",
+      "attribution": "Afrobarometer",
+      "period": "2024-2025",
+      "source_ids": [
+        "SRC-SN-068"
+      ],
+      "evidence": {
+        "study_id": "STU-SN-01",
+        "quote": "famille 99 %, voisins 83 % (parmi les plus élevées d'Afrique), autres cercles 63 à 72 %."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "SN-TRUST-001.F2",
+      "statement": "Un mode d'arnaque documenté : un faux agent invoque une fraude, obtient le code secret et vide le compte.",
+      "evidence_type": "documented_observation",
+      "attribution": "Division spéciale de cybersécurité, PressAfrik",
+      "period": "2025",
+      "source_ids": [
+        "SRC-SN-114"
+      ],
+      "evidence": {
+        "study_id": "STU-SN-01",
+        "quote": "un faux agent invoque une fraude, obtient le code secret et vide le compte (DSC, PressAfrik, 2025)"
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [],
+  "confidence": "medium",
+  "limitations": [
+    "Les fraudes sont documentées par la presse, sans mesure de leur fréquence."
+  ],
+  "last_reviewed": "2026-12-28"
+}

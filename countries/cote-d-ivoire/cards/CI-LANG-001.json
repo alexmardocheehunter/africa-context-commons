@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "id": "CI-LANG-001",
+  "country": "CI",
+  "domain": "LANG",
+  "title": "Français, dioula et nouchi",
+  "description": "Statut des langues et exemples de termes attestés.",
+  "geographic_scope": "National pour le statut ; surtout Abidjan pour le nouchi",
+  "population_scope": "Locuteurs urbains et jeunes pour le nouchi",
+  "facts": [
+    {
+      "id": "CI-LANG-001.F1",
+      "statement": "Le français est la seule langue officielle.",
+      "evidence_type": "documented_observation",
+      "attribution": "Étude linguistique",
+      "period": null,
+      "source_ids": [
+        "SRC-CI-086"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-01",
+        "quote": "Le français est la seule langue officielle."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CI-LANG-001.F2",
+      "statement": "Le dioula est la langue véhiculaire du commerce, très présente sur les marchés.",
+      "evidence_type": "study_result",
+      "attribution": "Études linguistiques",
+      "period": null,
+      "source_ids": [
+        "SRC-CI-019",
+        "SRC-CI-086"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-01",
+        "quote": "Le dioula (langue mandingue) est la langue véhiculaire du commerce, très présente sur les marchés."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CI-LANG-001.F3",
+      "statement": "Le nouchi est apparu à la fin des années 1970 dans des quartiers populaires d'Abidjan.",
+      "evidence_type": "study_result",
+      "attribution": "Études linguistiques",
+      "period": "Depuis les années 1970",
+      "source_ids": [
+        "SRC-CI-020",
+        "SRC-CI-086"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-01",
+        "quote": "Apparu à la fin des années 1970 dans les quartiers populaires d'Abidjan, d'abord comme argot de jeunes marginaux"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CI-LANG-001.F4",
+      "statement": "« Soutra » signifie aider ; le terme est attesté comme venant du dioula.",
+      "evidence_type": "documented_observation",
+      "attribution": "Source lexicale",
+      "period": null,
+      "source_ids": [
+        "SRC-CI-090",
+        "SRC-CI-805"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-01",
+        "quote": "| soutra | aider | dioula"
+      },
+      "source_check": "figures_found",
+      "check_note": "L'article lu donne le sens « venir en aide » et une origine dioula."
+    },
+    {
+      "id": "CI-LANG-001.F5",
+      "statement": "« Enjaillement » désigne le plaisir ou la joie, en nouchi.",
+      "evidence_type": "documented_observation",
+      "attribution": "Source lexicale",
+      "period": null,
+      "source_ids": [
+        "SRC-CI-091"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-01",
+        "quote": "| enjaillement / enjailler | plaisir, joie ; s'amuser | nouchi"
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [],
+  "confidence": "medium",
+  "limitations": [
+    "Termes surtout urbains et générationnels : ne pas les prêter à un aîné rural ni à un cadre en contexte formel.",
+    "Le nouchi évolue vite.",
+    "Un locuteur doit valider les termes avant tout usage dans un produit."
+  ],
+  "last_reviewed": "2026-12-28"
+}

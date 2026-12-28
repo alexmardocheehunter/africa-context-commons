@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "id": "CI-LIFE-001",
+  "country": "CI",
+  "domain": "LIFE",
+  "title": "Se déplacer à Abidjan",
+  "description": "Modes de transport, temps et dépense quotidienne.",
+  "geographic_scope": "Abidjan",
+  "population_scope": "Ménages abidjanais",
+  "facts": [
+    {
+      "id": "CI-LIFE-001.F1",
+      "statement": "Un ménage abidjanais effectue en moyenne 6,09 déplacements par jour ouvrable, d'environ 33 minutes chacun, pour 1 075 FCFA par jour.",
+      "evidence_type": "study_result",
+      "attribution": "Banque mondiale",
+      "period": "Publié en 2019",
+      "source_ids": [
+        "SRC-CI-038"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-01",
+        "quote": "un ménage abidjanais effectue en moyenne 6,09 déplacements par jour ouvrable, d'environ 33 minutes chacun, pour une dépense de 1 075 FCFA par jour."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CI-LIFE-001.F2",
+      "statement": "Les plus pauvres font 60 % de leurs déplacements à pied, contre environ 25 % pour les plus riches.",
+      "evidence_type": "study_result",
+      "attribution": "Banque mondiale",
+      "period": "Publié en 2019",
+      "source_ids": [
+        "SRC-CI-038"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-01",
+        "quote": "Les plus pauvres font 60 % de leurs déplacements à pied (environ 25 % pour les plus riches)"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CI-LIFE-001.F3",
+      "statement": "Des femmes enquêtées se reportent la nuit vers le taxi compteur, la voiture personnelle ou les VTC, faute de transport public nocturne sûr.",
+      "evidence_type": "study_result",
+      "attribution": "EchoGéo, étude qualitative",
+      "period": null,
+      "source_ids": [
+        "SRC-CI-039"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-01",
+        "quote": "la nuit, les femmes se reportent sur le taxi compteur, la voiture personnelle ou les VTC (e-hailing), faute de transport public nocturne sûr."
+      },
+      "source_check": "figures_found",
+      "check_note": "Enquête qualitative auprès de 30 femmes à Abidjan. Le lien avec l'absence de transport sûr est une interprétation des auteurs, pas une mesure."
+    }
+  ],
+  "divergences": [],
+  "confidence": "medium",
+  "limitations": [
+    "Données publiées en 2019, antérieures aux évolutions récentes du réseau et du prix du carburant.",
+    "Ne pas transposer hors d'Abidjan."
+  ],
+  "last_reviewed": "2026-12-28"
+}

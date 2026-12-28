@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "id": "CI-SME-001",
+  "country": "CI",
+  "domain": "SME",
+  "title": "Entreprises recensées et poids de l'informel",
+  "description": "Résultats du recensement général des entreprises et des établissements.",
+  "geographic_scope": "National, hors exploitations agricoles, transport informel et commerce ambulant",
+  "population_scope": "Entreprises et unités de production",
+  "facts": [
+    {
+      "id": "CI-SME-001.F1",
+      "statement": "Le recensement dénombre 1 501 189 entreprises : 92 913 formelles (6,2 %) et 1 408 276 unités informelles (93,8 %).",
+      "evidence_type": "official_statistic",
+      "attribution": "ANStat, RGEE-CI 2024",
+      "period": "2024",
+      "source_ids": [
+        "SRC-CI-007"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-01",
+        "quote": "1 501 189 entreprises recensées : 92 913 formelles (6,2 %) et 1 408 276 unités de production informelles (93,8 %)."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CI-SME-001.F2",
+      "statement": "595 061 unités sont des étalagistes, soit 39,6 % du total.",
+      "evidence_type": "official_statistic",
+      "attribution": "ANStat, RGEE-CI 2024",
+      "period": "2024",
+      "source_ids": [
+        "SRC-CI-007"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-01",
+        "quote": "595 061 étalagistes, soit 39,6 % des unités ; hors étalagistes, le taux d'informalité « strict » est de 89,7 %."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CI-SME-001.F3",
+      "statement": "L'informel dépasse 91 % des unités dans toutes les régions.",
+      "evidence_type": "official_statistic",
+      "attribution": "ANStat, RGEE-CI 2024",
+      "period": "2024",
+      "source_ids": [
+        "SRC-CI-007"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-01",
+        "quote": "Dans toutes les régions, l'informel dépasse 91 %."
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [],
+  "confidence": "medium",
+  "limitations": [
+    "Le recensement exclut l'agriculture, le transport informel, les ambulants, les indépendants sans local et les vendeurs en ligne.",
+    "L'étude n'a lu que des extraits du rapport."
+  ],
+  "last_reviewed": "2026-12-28"
+}

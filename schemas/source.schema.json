@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "source.schema.json",
+  "title": "Entrée du registre des sources",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "url",
+    "publisher",
+    "source_type",
+    "published",
+    "observation_period",
+    "geographic_coverage",
+    "population",
+    "method",
+    "limitations",
+    "cited_in"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^SRC-[A-Z]{2}-[0-9]{3}$"
+    },
+    "title": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string",
+      "pattern": "^https?://"
+    },
+    "publisher": {
+      "type": "string",
+      "description": "Organisme ou, à défaut, nom de domaine"
+    },
+    "source_type": {
+      "enum": [
+        "official",
+        "international_organization",
+        "survey_institute",
+        "academic",
+        "data_aggregator",
+        "press",
+        "commercial",
+        "operator",
+        "reference_site",
+        "unclassified"
+      ]
+    },
+    "published": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "observation_period": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "geographic_coverage": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "population": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "method": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "limitations": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "cited_in": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "required": [
+        "study_id",
+        "reference"
+      ],
+      "properties": {
+        "study_id": {
+          "type": "string"
+        },
+        "reference": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Numéro de la source dans la bibliographie de l'étude"
+        }
+      },
+      "description": "null si la source a été ajoutée lors d'une vérification, hors des études"
+    }
+  }
+}

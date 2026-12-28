@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "id": "NG-PAY-002",
+  "country": "NG",
+  "domain": "PAY",
+  "title": "Virement instantané, agents POS et espèces",
+  "description": "Moyens de paiement réellement utilisés et frais des agents.",
+  "geographic_scope": "National",
+  "population_scope": "Transactions ; entreprises informelles pour la part des espèces",
+  "facts": [
+    {
+      "id": "NG-PAY-002.F1",
+      "statement": "NIBSS a traité 11,2 milliards de transactions électroniques en 2024, contre 9,7 milliards en 2023.",
+      "evidence_type": "official_statistic",
+      "attribution": "NIBSS",
+      "period": "2023 et 2024",
+      "source_ids": [
+        "SRC-NG-805"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "11,2 milliards de transactions en 2024 pour ₦1,07 quadrillion, contre 9,7 milliards en 2023 (statistiques NIBSS)"
+      },
+      "source_check": "source_differs",
+      "check_note": "L'étude attribuait ce volume au seul système NIP. L'article cité le donne pour l'ensemble des transactions traitées par NIBSS. Le volume propre au NIP varie selon les relais."
+    },
+    {
+      "id": "NG-PAY-002.F2",
+      "statement": "Les espèces représentent 51 % des encaissements des entreprises informelles et les virements 39 %.",
+      "evidence_type": "study_result",
+      "attribution": "Moniepoint, Informal Economy Report 2025",
+      "period": "2024-2025",
+      "source_ids": [
+        "SRC-NG-061"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "espèces : 51 % des encaissements ; virements : 39 %"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "NG-PAY-002.F3",
+      "statement": "Un agent prend ₦200 à ₦400 pour un retrait de ₦10 000.",
+      "evidence_type": "documented_observation",
+      "attribution": "Sources secondaires",
+      "period": null,
+      "source_ids": [
+        "SRC-NG-058",
+        "SRC-NG-059"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "Majoration réelle de l'agent : ₦200 à ₦400 pour un retrait de ₦10 000 (2 à 4 %), davantage en cas de pénurie de cash."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "NG-PAY-002.F4",
+      "statement": "Les acteurs visibles de l'argent mobile sont des fintechs, des microbanques et des banques, pas les opérateurs télécoms.",
+      "evidence_type": "recurring_trend",
+      "attribution": "Synthèse de l'étude",
+      "period": null,
+      "source_ids": [],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "Au Nigeria, les opérateurs télécoms ne dominent pas l'argent mobile. Les acteurs visibles sont les fintechs et microbanques agréées par la CBN (Moniepoint, OPay, PalmPay) et les banques"
+      },
+      "source_check": "not_checked"
+    }
+  ],
+  "divergences": [],
+  "confidence": "medium",
+  "limitations": [
+    "La part des espèces vient d'un acteur privé du paiement.",
+    "La marge des agents est rapportée par des sources secondaires et varie avec la disponibilité du cash.",
+    "Le modèle du mobile money ouest-africain francophone ne s'applique pas."
+  ],
+  "last_reviewed": "2026-12-28"
+}

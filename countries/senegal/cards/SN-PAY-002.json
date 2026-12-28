@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "id": "SN-PAY-002",
+  "country": "SN",
+  "domain": "PAY",
+  "title": "Taxe sur les transferts d'argent",
+  "description": "Taxe appliquée depuis décembre 2025.",
+  "geographic_scope": "National",
+  "population_scope": "Usagers des transferts, paiements et retraits mobiles",
+  "facts": [
+    {
+      "id": "SN-PAY-002.F1",
+      "statement": "La loi n° 2025-17 du 27 septembre 2025 instaure une taxe de 0,5 % du montant, plafonnée à 2 000 FCFA.",
+      "evidence_type": "documented_observation",
+      "attribution": "Communiqué d'Orange Finances Mobiles Sénégal, AllAfrica",
+      "period": "Depuis le 17 décembre 2025",
+      "source_ids": [
+        "SRC-SN-009",
+        "SRC-SN-806"
+      ],
+      "evidence": {
+        "study_id": "STU-SN-01",
+        "quote": "loi n° 2025-17 du 27 septembre 2025 ; 0,5 % du montant, plafond de 2 000 FCFA"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "SN-PAY-002.F2",
+      "statement": "Les retraits sont concernés au-delà de 20 000 FCFA retirés en 24 h.",
+      "evidence_type": "documented_observation",
+      "attribution": "Communiqué d'Orange Finances Mobiles Sénégal, AllAfrica",
+      "period": "Depuis le 17 décembre 2025",
+      "source_ids": [
+        "SRC-SN-009",
+        "SRC-SN-806"
+      ],
+      "evidence": {
+        "study_id": "STU-SN-01",
+        "quote": "transferts, paiements et retraits (au-delà de 20 000 FCFA retirés en 24 h) ; collecte depuis le 17 décembre 2025"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "SN-PAY-002.F3",
+      "statement": "Les usagers pourraient regrouper leurs opérations, fractionner leurs retraits ou revenir en partie au cash.",
+      "evidence_type": "hypothesis",
+      "attribution": "Hypothèse de l'étude",
+      "period": null,
+      "source_ids": [],
+      "evidence": {
+        "study_id": "STU-SN-01",
+        "quote": "regroupement d'opérations, fractionnement des retraits sous 20 000 FCFA, retour partiel au cash. Aucune donnée d'impact [Inconnu]."
+      },
+      "source_check": "not_checked"
+    }
+  ],
+  "divergences": [],
+  "confidence": "medium",
+  "limitations": [
+    "Aucune donnée d'impact n'est disponible.",
+    "Le texte de loi n'a pas été consulté directement."
+  ],
+  "last_reviewed": "2026-12-28"
+}

@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "id": "NG-PAY-003",
+  "country": "NG",
+  "domain": "PAY",
+  "title": "Épargne et tontines",
+  "description": "Capacité d'épargne déclarée et épargne informelle.",
+  "geographic_scope": "12 États couvrant les six zones ; national pour EFInA",
+  "population_scope": "Répondants de l'enquête PiggyVest ; adultes pour EFInA",
+  "facts": [
+    {
+      "id": "NG-PAY-003.F1",
+      "statement": "La part de personnes épargnant chaque mois est passée de 64 % en 2023 à 40 % en 2025.",
+      "evidence_type": "study_result",
+      "attribution": "PiggyVest Savings Report 2025",
+      "period": "2023 à 2025",
+      "source_ids": [
+        "SRC-NG-027",
+        "SRC-NG-062",
+        "SRC-NG-063"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "épargne mensuelle : 64 % en 2023, 57 % en 2024, 40 % en 2025"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "NG-PAY-003.F2",
+      "statement": "28 % des répondants n'ont aucun revenu.",
+      "evidence_type": "study_result",
+      "attribution": "PiggyVest Savings Report 2025",
+      "period": "Août 2025",
+      "source_ids": [
+        "SRC-NG-003",
+        "SRC-NG-027"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "28 % n'ont aucun revenu"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "NG-PAY-003.F3",
+      "statement": "L'inclusion informelle, dont les tontines, est de 10 %.",
+      "evidence_type": "study_result",
+      "attribution": "EFInA, A2F 2023",
+      "period": "2023",
+      "source_ids": [
+        "SRC-NG-063",
+        "SRC-NG-064"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "l'inclusion informelle est de 10 % selon EFInA 2023"
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [],
+  "confidence": "low",
+  "limitations": [
+    "L'enquête PiggyVest est privée et non probabiliste : elle surreprésente sans doute les personnes déjà connectées.",
+    "Les noms locaux des tontines doivent être sourcés par zone."
+  ],
+  "last_reviewed": "2026-12-28"
+}

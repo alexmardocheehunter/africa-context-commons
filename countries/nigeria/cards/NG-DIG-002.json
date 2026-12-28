@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "id": "NG-DIG-002",
+  "country": "NG",
+  "domain": "DIG",
+  "title": "Usage de l'IA : deux mesures très éloignées",
+  "description": "Usage déclaré par les connectés et diffusion dans la population.",
+  "geographic_scope": "National",
+  "population_scope": "Adultes interrogés en ligne ; population de 15 à 64 ans",
+  "facts": [
+    {
+      "id": "NG-DIG-002.F1",
+      "statement": "88 % des adultes interrogés en ligne ont utilisé un chatbot d'IA dans l'année.",
+      "evidence_type": "study_result",
+      "attribution": "Google / Ipsos, échantillon en ligne",
+      "period": "Publié en 2026",
+      "source_ids": [
+        "SRC-NG-100"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "88 % des adultes interrogés ont utilisé un chatbot d'IA dans l'année"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "NG-DIG-002.F2",
+      "statement": "10,4 % des 15-64 ans utilisent l'IA générative au deuxième trimestre 2026.",
+      "evidence_type": "study_result",
+      "attribution": "Microsoft, Global AI Diffusion",
+      "period": "Deuxième trimestre 2026",
+      "source_ids": [],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "10,4 % des 15-64 ans utilisent l'IA générative au T2 2026"
+      },
+      "source_check": "not_checked",
+      "check_note": "Aucune source trouvée pour le deuxième trimestre 2026. La presse, citant Microsoft, donne 10,1 % au premier trimestre 2026."
+    }
+  ],
+  "divergences": [
+    {
+      "topic": "Usage de l'IA",
+      "facts": [
+        "NG-DIG-002.F1",
+        "NG-DIG-002.F2"
+      ],
+      "explanation": "88 % des connectés interrogés contre 10,4 % de la population en âge de travailler : populations différentes."
+    }
+  ],
+  "confidence": "low",
+  "limitations": [
+    "Selon des analyses secondaires, la valeur de Microsoft serait une moyenne régionale et non une mesure nationale."
+  ],
+  "last_reviewed": "2026-12-28"
+}

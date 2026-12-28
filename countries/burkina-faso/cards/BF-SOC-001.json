@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "id": "BF-SOC-001",
+  "country": "BF",
+  "domain": "SOC",
+  "title": "Pauvreté et déplacements internes",
+  "description": "Pauvreté monétaire et personnes déplacées.",
+  "geographic_scope": "National ; zones d'insécurité mal couvertes",
+  "population_scope": "Ménages ; personnes déplacées enregistrées",
+  "facts": [
+    {
+      "id": "BF-SOC-001.F1",
+      "statement": "La pauvreté est de 43,2 % en 2021, contre 41,4 % en 2018.",
+      "evidence_type": "official_statistic",
+      "attribution": "INSD, EHCVM 2021",
+      "period": "2021",
+      "source_ids": [
+        "SRC-BF-014",
+        "SRC-BF-015",
+        "SRC-BF-017"
+      ],
+      "evidence": {
+        "study_id": "STU-BF-01",
+        "quote": "| Incidence nationale de la pauvreté | 43,2 % (41,4 % en 2018)"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "BF-SOC-001.F2",
+      "statement": "Elle va de 7,2 % à Ouagadougou et Bobo-Dioulasso à 52,7 % en milieu rural.",
+      "evidence_type": "official_statistic",
+      "attribution": "INSD, EHCVM 2021",
+      "period": "2021",
+      "source_ids": [
+        "SRC-BF-017"
+      ],
+      "evidence": {
+        "study_id": "STU-BF-01",
+        "quote": "| Urbain / Ouaga + Bobo / autres villes / rural | 16,6 % / 7,2 % / 31,7 % / 52,7 % |"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "BF-SOC-001.F3",
+      "statement": "2 062 534 personnes déplacées internes étaient enregistrées au 31 mars 2023.",
+      "evidence_type": "official_statistic",
+      "attribution": "CONASUR",
+      "period": "31 mars 2023",
+      "source_ids": [
+        "SRC-BF-001",
+        "SRC-BF-021"
+      ],
+      "evidence": {
+        "study_id": "STU-BF-01",
+        "quote": "2 062 534 personnes déplacées internes (PDI) enregistrées par le CONASUR au 31 mars 2023."
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [],
+  "confidence": "medium",
+  "limitations": [
+    "La vie quotidienne dans les zones d'insécurité est presque non documentée.",
+    "Le nombre total de déplacés n'a pas été mis à jour publiquement depuis mars 2023.",
+    "Les statistiques régionales suivent l'ancien découpage en 13 régions, remplacé en juillet 2025."
+  ],
+  "last_reviewed": "2026-12-28"
+}

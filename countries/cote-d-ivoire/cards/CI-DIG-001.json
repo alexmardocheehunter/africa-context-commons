@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "id": "CI-DIG-001",
+  "country": "CI",
+  "domain": "DIG",
+  "title": "Internet et réseaux sociaux",
+  "description": "Nombre d'internautes, d'abonnements et d'identités sur les réseaux sociaux.",
+  "geographic_scope": "National",
+  "population_scope": "Population totale ; les abonnements comptent des lignes",
+  "facts": [
+    {
+      "id": "CI-DIG-001.F1",
+      "statement": "13,4 millions de personnes utilisent Internet en octobre 2025, soit 40,7 % de la population.",
+      "evidence_type": "study_result",
+      "attribution": "Kepios / DataReportal",
+      "period": "Octobre 2025",
+      "source_ids": [
+        "SRC-CI-002",
+        "SRC-CI-011"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-01",
+        "quote": "| Internautes (individus) | 13,4 millions, 40,7 % de la population (octobre 2025) | Kepios/DataReportal"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CI-DIG-001.F2",
+      "statement": "En octobre 2026, 14,0 millions de personnes utilisent Internet (41,4 %).",
+      "evidence_type": "study_result",
+      "attribution": "DataReportal",
+      "period": "Octobre 2026",
+      "source_ids": [
+        "SRC-CI-802"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-02",
+        "quote": "une pénétration Internet encore minoritaire de 14,0 millions d'individus (41,4 %) et à 8,70 millions d'identités sur les réseaux sociaux"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CI-DIG-001.F3",
+      "statement": "Le régulateur compte 38,5 millions d'abonnements Internet mobile en décembre 2025.",
+      "evidence_type": "official_statistic",
+      "attribution": "ARTCI",
+      "period": "Décembre 2025",
+      "source_ids": [
+        "SRC-CI-053",
+        "SRC-CI-081"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-01",
+        "quote": "| Abonnements Internet mobile | 36,3 millions (juin 2025) ; 38,5 millions (décembre 2025) | ARTCI"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CI-DIG-001.F4",
+      "statement": "99,7 % des lignes mobiles sont prépayées.",
+      "evidence_type": "official_statistic",
+      "attribution": "ARTCI",
+      "period": "Juin 2025",
+      "source_ids": [
+        "SRC-CI-012"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-01",
+        "quote": "99,7 % des lignes mobiles sont prépayées (ARTCI, juin 2025)."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CI-DIG-001.F5",
+      "statement": "Les audiences de WhatsApp, TikTok et YouTube n'ont pas été obtenues.",
+      "evidence_type": "unknown",
+      "attribution": "Constat de l'étude",
+      "period": null,
+      "source_ids": [],
+      "evidence": {
+        "study_id": "STU-CI-01",
+        "quote": "les chiffres d'audience de WhatsApp, TikTok et YouTube pour la Côte d'Ivoire n'ont pas été obtenus dans cette recherche"
+      },
+      "source_check": "not_checked"
+    }
+  ],
+  "divergences": [
+    {
+      "topic": "Internautes et abonnements",
+      "facts": [
+        "CI-DIG-001.F1",
+        "CI-DIG-001.F3"
+      ],
+      "explanation": "13,4 millions de personnes contre 38,5 millions de lignes : unités différentes. Utiliser la première pour raisonner sur des individus."
+    }
+  ],
+  "confidence": "medium",
+  "limitations": [
+    "Un abonnement n'est pas une personne : la multi-possession de cartes SIM est courante.",
+    "Les audiences publicitaires surreprésentent les hommes et les urbains.",
+    "Les audiences de WhatsApp, TikTok et YouTube sont inconnues."
+  ],
+  "last_reviewed": "2026-12-28"
+}

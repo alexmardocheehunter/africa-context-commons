@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "id": "CD-SME-001",
+  "country": "CD",
+  "domain": "SME",
+  "title": "Taxes et contrôles vus par les commerçants",
+  "description": "Griefs exprimés par des PME et des commerçants.",
+  "geographic_scope": "National pour les organisations ; Butembo pour la grève",
+  "population_scope": "Commerçants et PME qui s'expriment",
+  "facts": [
+    {
+      "id": "CD-SME-001.F1",
+      "statement": "Des PME décrivent un empilement de taxes et de contrôles de nombreux services.",
+      "evidence_type": "recurring_trend",
+      "attribution": "Presse locale",
+      "period": "2026",
+      "source_ids": [
+        "SRC-CD-059"
+      ],
+      "evidence": {
+        "study_id": "STU-CD-01",
+        "quote": "Les PME décrivent un empilement de taxes et de contrôles"
+      },
+      "source_check": "not_checked"
+    },
+    {
+      "id": "CD-SME-001.F2",
+      "statement": "La COPEMECO demande un impôt « global, libératoire et incitatif ».",
+      "evidence_type": "documented_observation",
+      "attribution": "COPEMECO, organisation patronale",
+      "period": null,
+      "source_ids": [
+        "SRC-CD-060"
+      ],
+      "evidence": {
+        "study_id": "STU-CD-01",
+        "quote": "réclame un impôt « global, libératoire et incitatif »"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CD-SME-001.F3",
+      "statement": "En novembre 2026, les petits commerçants de Butembo ont lancé une « grève illimitée ».",
+      "evidence_type": "documented_observation",
+      "attribution": "Presse locale",
+      "period": "Novembre 2026",
+      "source_ids": [
+        "SRC-CD-025",
+        "SRC-CD-059"
+      ],
+      "evidence": {
+        "study_id": "STU-CD-01",
+        "quote": "En novembre 2026, les petits commerçants de Butembo ont fermé galeries et kiosques en « grève illimitée »."
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [],
+  "confidence": "low",
+  "limitations": [
+    "Prises de position d'acteurs concernés : elles ne mesurent pas la pression fiscale réelle.",
+    "Aucune statistique d'entreprises dans l'étude."
+  ],
+  "last_reviewed": "2026-12-28"
+}

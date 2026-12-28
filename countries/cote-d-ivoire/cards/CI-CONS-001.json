@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "id": "CI-CONS-001",
+  "country": "CI",
+  "domain": "CONS",
+  "title": "Achat en ligne : commerce social et paiement à la livraison",
+  "description": "Comment se concluent les achats à distance.",
+  "geographic_scope": "Surtout Abidjan",
+  "population_scope": "Acheteurs et vendeurs en ligne, non représentatifs",
+  "facts": [
+    {
+      "id": "CI-CONS-001.F1",
+      "statement": "Un e-commerçant interrogé par Forbes Afrique décrit surtout du « social commerce » et des achats par carte très rares.",
+      "evidence_type": "individual_testimony",
+      "attribution": "E-commerçant cité par Forbes Afrique",
+      "period": null,
+      "source_ids": [
+        "SRC-CI-013"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-01",
+        "quote": "« chez nous, on fait plus de social commerce que d'e-commerce : les achats spontanés par carte bancaire restent très rares"
+      },
+      "source_check": "not_checked"
+    },
+    {
+      "id": "CI-CONS-001.F2",
+      "statement": "Une étude sur la confiance rapporte un premier achat en ligne déclenché par l'achat réussi d'un collègue.",
+      "evidence_type": "individual_testimony",
+      "attribution": "Personne enquêtée, étude qualitative à Abidjan",
+      "period": null,
+      "source_ids": [
+        "SRC-CI-069"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-01",
+        "quote": "« J'ai commencé à acheter en ligne quand j'ai vu le téléphone et la télévision de mon collègue qui a dit qu'il a acheté ça sur Jumia. »"
+      },
+      "source_check": "not_checked"
+    },
+    {
+      "id": "CI-CONS-001.F3",
+      "statement": "Avec un vendeur inconnu, la règle de base est le paiement à la livraison ou un acompte plafonné à 30 %.",
+      "evidence_type": "recurring_trend",
+      "attribution": "Synthèse de l'étude, source non liée",
+      "period": null,
+      "source_ids": [],
+      "evidence": {
+        "study_id": "STU-CI-02",
+        "quote": "le paiement à la livraison constitue la règle de base avec un vendeur inconnu, ou un acompte plafonné à 30 %"
+      },
+      "source_check": "not_checked"
+    }
+  ],
+  "divergences": [],
+  "confidence": "low",
+  "limitations": [
+    "Sources qualitatives et témoignages, centrés sur Abidjan.",
+    "Aucune mesure de la part du paiement à la livraison."
+  ],
+  "last_reviewed": "2026-12-28"
+}

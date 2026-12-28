@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "id": "CI-TRUST-001",
+  "country": "CI",
+  "domain": "TRUST",
+  "title": "Fraudes numériques et preuves de confiance",
+  "description": "Ampleur déclarée de la cybercriminalité et formes d'arnaque.",
+  "geographic_scope": "National",
+  "population_scope": "Plaignants",
+  "facts": [
+    {
+      "id": "CI-TRUST-001.F1",
+      "statement": "L'ANSSI rapporte plus de 14 700 plaintes et environ 23 milliards FCFA de préjudice en 2025.",
+      "evidence_type": "official_statistic",
+      "attribution": "ANSSI, relayée par la presse",
+      "period": "2025",
+      "source_ids": [
+        "SRC-CI-101"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-01",
+        "quote": "Plus de 14 700 plaintes et environ 23 milliards FCFA (plus de 35 millions d'euros) de préjudice en 2025 selon l'ANSSI"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CI-TRUST-001.F2",
+      "statement": "La PLCC rapporte 12 100 affaires et 6 960 903 038 FCFA de préjudice en 2024.",
+      "evidence_type": "official_statistic",
+      "attribution": "PLCC, relayée par KOACI",
+      "period": "2024",
+      "source_ids": [
+        "SRC-CI-103"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-01",
+        "quote": "contre 12 100 affaires et 6 960 903 038 FCFA en 2024 selon le rapport PLCC 2024 (KOACI, mai 2025)"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CI-TRUST-001.F3",
+      "statement": "Une fraude signalée en octobre 2026 remplace le QR code de paiement d'un commerçant par un faux autocollant.",
+      "evidence_type": "documented_observation",
+      "attribution": "Presse spécialisée",
+      "period": "Octobre 2026",
+      "source_ids": [
+        "SRC-CI-078"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-01",
+        "quote": "remplacement de leur QR code de paiement par un faux autocollant (signalé en octobre 2026)"
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [],
+  "confidence": "low",
+  "limitations": [
+    "Les plaintes ne mesurent que les cas déclarés, et leur hausse peut refléter une meilleure déclaration.",
+    "Les chiffres 2024 et 2025 proviennent de deux organismes différents."
+  ],
+  "last_reviewed": "2026-12-28"
+}

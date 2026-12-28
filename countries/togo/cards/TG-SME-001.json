@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "id": "TG-SME-001",
+  "country": "TG",
+  "domain": "SME",
+  "title": "Création d'entreprises",
+  "description": "Créations enregistrées et coût de la formalité.",
+  "geographic_scope": "National",
+  "population_scope": "Entreprises enregistrées au CFE",
+  "facts": [
+    {
+      "id": "TG-SME-001.F1",
+      "statement": "Le CFE enregistre 14 202 créations en 2025, contre 15 654 en 2023.",
+      "evidence_type": "official_statistic",
+      "attribution": "CFE, relayé par la presse",
+      "period": "2023 à 2025",
+      "source_ids": [
+        "SRC-TG-035",
+        "SRC-TG-066",
+        "SRC-TG-067",
+        "SRC-TG-068"
+      ],
+      "evidence": {
+        "study_id": "STU-TG-01",
+        "quote": "Créations : 15 654 en 2023 (record) ; 14 919 à 14 921 en 2024 ; 14 202 en 2025 (−4,8 %)"
+      },
+      "source_check": "figures_found",
+      "check_note": "Une autre page citée (SRC-TG-068) donne 14 172 créations en 2025."
+    },
+    {
+      "id": "TG-SME-001.F2",
+      "statement": "Au centre de formalités, créer une entreprise individuelle coûte 25 400 FCFA et créer une société 28 250 FCFA, pour les nationaux et les ressortissants de la CEDEAO.",
+      "evidence_type": "documented_observation",
+      "attribution": "Presse citant le CFE",
+      "period": "2025",
+      "source_ids": [
+        "SRC-TG-035",
+        "SRC-TG-063"
+      ],
+      "evidence": {
+        "study_id": "STU-TG-01",
+        "quote": "Entreprise individuelle : 25 400 FCFA pour un national ou un ressortissant CEDEAO selon Full-News (2025, citant le CFE) ; 28 250 FCFA selon d'autres sources."
+      },
+      "source_check": "source_differs",
+      "check_note": "L'étude y voyait deux prix contradictoires pour une entreprise individuelle. Les sources donnent 25 400 FCFA pour l'entreprise individuelle et 28 250 FCFA pour une société."
+    },
+    {
+      "id": "TG-SME-001.F3",
+      "statement": "Les femmes ont créé 27 % des entreprises enregistrées au premier semestre 2025.",
+      "evidence_type": "official_statistic",
+      "attribution": "CFE, relayé par la presse",
+      "period": "Premier semestre 2025",
+      "source_ids": [
+        "SRC-TG-016"
+      ],
+      "evidence": {
+        "study_id": "STU-TG-01",
+        "quote": "Les femmes ont créé 27 % des entreprises enregistrées au CFE au premier semestre 2025."
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [],
+  "confidence": "medium",
+  "limitations": [
+    "Ces chiffres ne couvrent pas l'informel.",
+    "Les coûts viennent d'un article et d'un guide citant le centre de formalités."
+  ],
+  "last_reviewed": "2026-12-28"
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "id": "CD-TRUST-001",
+  "country": "CD",
+  "domain": "TRUST",
+  "title": "Prélèvements et arnaques : l'origine de la méfiance",
+  "description": "Le précédent de la taxe RAM et deux arnaques.",
+  "geographic_scope": "National ; Bukavu pour les témoignages",
+  "population_scope": "Abonnés mobiles",
+  "facts": [
+    {
+      "id": "CD-TRUST-001.F1",
+      "statement": "La taxe RAM, de 7 USD par an et par appareil, était prélevée automatiquement sur le crédit de communication.",
+      "evidence_type": "documented_observation",
+      "attribution": "Analyste du GEC, via 7sur7",
+      "period": "Octobre 2021",
+      "source_ids": [
+        "SRC-CD-070",
+        "SRC-CD-055"
+      ],
+      "evidence": {
+        "study_id": "STU-CD-01",
+        "quote": "La taxe était de 7 USD par an et par appareil, « payable en six échéances », prélevée automatiquement sur le crédit de communication à la recharge"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CD-TRUST-001.F2",
+      "statement": "De faux abonnements Starlink ont servi à vider des comptes mobile money.",
+      "evidence_type": "documented_observation",
+      "attribution": "Radio Okapi",
+      "period": "Juillet 2026",
+      "source_ids": [
+        "SRC-CD-058"
+      ],
+      "evidence": {
+        "study_id": "STU-CD-01",
+        "quote": "de faux abonnements Starlink jusqu'à cinq fois moins chers ont servi à vider des comptes mobile money"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CD-TRUST-001.F3",
+      "statement": "Un abonné raconte avoir perdu 2 000 USD après un appel se présentant comme la direction de l'opérateur.",
+      "evidence_type": "individual_testimony",
+      "attribution": "Abonné cité par Habari RDC",
+      "period": null,
+      "source_ids": [
+        "SRC-CD-062"
+      ],
+      "evidence": {
+        "study_id": "STU-CD-01",
+        "quote": "un abonné raconte avoir perdu 2 000 USD de cette façon"
+      },
+      "source_check": "not_checked"
+    }
+  ],
+  "divergences": [],
+  "confidence": "low",
+  "limitations": [
+    "Les montants collectés par la taxe RAM sont contestés et ne sont pas repris.",
+    "Des témoignages ne mesurent pas la fréquence des arnaques."
+  ],
+  "last_reviewed": "2026-12-28"
+}

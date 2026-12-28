@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "id": "NG-LIFE-001",
+  "country": "NG",
+  "domain": "LIFE",
+  "title": "Électricité et carburant",
+  "description": "Fourniture réelle, coût et prix de l'essence.",
+  "geographic_scope": "National ; échantillons d'États pour les enquêtes",
+  "population_scope": "Ménages ; clients de la bande A",
+  "facts": [
+    {
+      "id": "NG-LIFE-001.F1",
+      "statement": "Les clients de la bande A, censés recevoir au moins 20 heures de courant par jour, en reçoivent 10 en moyenne.",
+      "evidence_type": "study_result",
+      "attribution": "NISER",
+      "period": "2025",
+      "source_ids": [
+        "SRC-NG-029"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "10 h de courant par jour en moyenne pour les clients Band A, « far below the 20-hour benchmark »"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "NG-LIFE-001.F2",
+      "statement": "66 % des clients de la bande A ont moins de 8 heures de courant.",
+      "evidence_type": "study_result",
+      "attribution": "CADEF, 20 États et Abuja",
+      "period": "2026",
+      "source_ids": [
+        "SRC-NG-034"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "66 % des clients Band A ont moins de 8 h de courant"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "NG-LIFE-001.F3",
+      "statement": "79 % des ménages jugent le tarif inabordable.",
+      "evidence_type": "study_result",
+      "attribution": "NISER",
+      "period": "2025",
+      "source_ids": [
+        "SRC-NG-029"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "79 % des ménages jugent le tarif inabordable (88,7 % à Lagos, 72,9 % à Kano)"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "NG-LIFE-001.F4",
+      "statement": "Le litre d'essence est passé de ₦185 en 2023 à ₦1 025 en 2024 après la fin de la subvention.",
+      "evidence_type": "documented_observation",
+      "attribution": "Afrobarometer citant la presse",
+      "period": "2023 et 2024",
+      "source_ids": [
+        "SRC-NG-012"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "Le litre d'essence est passé de ₦185 (2023) à ₦1 025 (2024) après la suppression de la subvention"
+      },
+      "source_check": "figures_found",
+      "check_note": "Afrobarometer cite ici un article du journal Punch."
+    }
+  ],
+  "divergences": [
+    {
+      "topic": "Heures de courant en bande A",
+      "facts": [
+        "NG-LIFE-001.F1",
+        "NG-LIFE-001.F2"
+      ],
+      "explanation": "10 heures en moyenne (NISER) contre moins de 8 heures pour 66 % des clients (CADEF) : échantillons et années différents."
+    }
+  ],
+  "confidence": "medium",
+  "limitations": [
+    "Le CADEF est une association de consommateurs et le NISER présente une enquête commanditée.",
+    "Aucune donnée récente sur les parts de chaque mode de transport."
+  ],
+  "last_reviewed": "2026-12-28"
+}

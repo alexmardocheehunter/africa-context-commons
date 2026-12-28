@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "id": "BF-DIG-001",
+  "country": "BF",
+  "domain": "DIG",
+  "title": "Internet, réseaux sociaux et coût des données",
+  "description": "Part des internautes et effort financier.",
+  "geographic_scope": "National",
+  "population_scope": "Population totale",
+  "facts": [
+    {
+      "id": "BF-DIG-001.F1",
+      "statement": "DataReportal compte 5,75 millions d'internautes en janvier 2025 (24,2 %) et 6,99 millions en octobre 2026 (28,3 %).",
+      "evidence_type": "study_result",
+      "attribution": "DataReportal",
+      "period": "Janvier 2025 à octobre 2026",
+      "source_ids": [
+        "SRC-BF-006",
+        "SRC-BF-095",
+        "SRC-BF-096"
+      ],
+      "evidence": {
+        "study_id": "STU-BF-01",
+        "quote": "| Internautes | 5,75 M, soit 24,2 % (janvier 2025) ; 5,42 M, soit 22,4 % (fin 2025) ; 6,99 M, soit 28,3 % (octobre 2026) |"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "BF-DIG-001.F2",
+      "statement": "Le public de Facebook est de 3,40 millions, à 69,6 % masculin.",
+      "evidence_type": "study_result",
+      "attribution": "Meta via DataReportal",
+      "period": "Janvier 2025",
+      "source_ids": [
+        "SRC-BF-006"
+      ],
+      "evidence": {
+        "study_id": "STU-BF-01",
+        "quote": "| Public de Facebook | 3,40 M ; 69,6 % d'hommes ; 27,6 % des adultes | DataReportal, janvier 2025"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "BF-DIG-001.F3",
+      "statement": "Le coût de la data équivaut à 8,8 % du revenu national brut mensuel par habitant, contre un seuil d'abordabilité de 2 %.",
+      "evidence_type": "study_result",
+      "attribution": "UIT, relayée par la presse",
+      "period": "2025",
+      "source_ids": [
+        "SRC-BF-043"
+      ],
+      "evidence": {
+        "study_id": "STU-BF-01",
+        "quote": "le coût de la data équivaut à 8,8 % du revenu national brut mensuel par habitant (UIT, 2025), contre un seuil d'abordabilité de 2 %"
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [],
+  "confidence": "medium",
+  "limitations": [
+    "Les éditions de DataReportal varient sans que cela traduise forcément une évolution réelle.",
+    "WhatsApp, TikTok et YouTube ne sont pas mesurés."
+  ],
+  "last_reviewed": "2026-12-28"
+}

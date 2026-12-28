@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "id": "NG-TRUST-001",
+  "country": "NG",
+  "domain": "TRUST",
+  "title": "Fraude aux paiements",
+  "description": "Pertes déclarées et principale technique.",
+  "geographic_scope": "National",
+  "population_scope": "Transactions du système de paiement",
+  "facts": [
+    {
+      "id": "NG-TRUST-001.F1",
+      "statement": "Les pertes déclarées sont de ₦52,26 milliards en 2024, dont un incident unique de ₦31,1 milliards.",
+      "evidence_type": "official_statistic",
+      "attribution": "NIBSS",
+      "period": "2024",
+      "source_ids": [
+        "SRC-NG-112",
+        "SRC-NG-113"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "2024 : ₦52,26 milliards (70 111 cas), dont un incident unique de ₦31,1 milliards."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "NG-TRUST-001.F2",
+      "statement": "Elles tombent à ₦25,85 milliards en 2025, pour 67 518 cas.",
+      "evidence_type": "official_statistic",
+      "attribution": "NIBSS",
+      "period": "2025",
+      "source_ids": [
+        "SRC-NG-112",
+        "SRC-NG-114"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "2025 : ₦25,85 milliards (67 518 cas, −51 %)."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "NG-TRUST-001.F3",
+      "statement": "L'ingénierie sociale représente 47 % du volume des fraudes.",
+      "evidence_type": "official_statistic",
+      "attribution": "NIBSS",
+      "period": "2025",
+      "source_ids": [
+        "SRC-NG-112",
+        "SRC-NG-114",
+        "SRC-NG-113"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "L'ingénierie sociale représente 47 % du volume et environ ₦17,84 milliards de pertes"
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [],
+  "confidence": "medium",
+  "limitations": [
+    "Les pertes de 2024 sont gonflées par un seul incident de ₦31,1 milliards.",
+    "Les pertes ne sont que celles déclarées."
+  ],
+  "last_reviewed": "2026-12-28"
+}

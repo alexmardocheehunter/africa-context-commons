@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "id": "SN-CONS-001",
+  "country": "SN",
+  "domain": "CONS",
+  "title": "Achat en ligne et construction de la confiance",
+  "description": "Part des achats en ligne et étapes de la confiance.",
+  "geographic_scope": "National pour ENTICS ; Rufisque pour l'étude qualitative",
+  "population_scope": "Ménages ; acheteurs et vendeurs enquêtés à Rufisque",
+  "facts": [
+    {
+      "id": "SN-CONS-001.F1",
+      "statement": "16,6 % des ménages dakarois ont acheté ou vendu en ligne, contre 8,1 % au niveau national.",
+      "evidence_type": "official_statistic",
+      "attribution": "ANSD-ARTP, ENTICS 2024",
+      "period": "2024",
+      "source_ids": [
+        "SRC-SN-067"
+      ],
+      "evidence": {
+        "study_id": "STU-SN-01",
+        "quote": "cohérent avec ENTICS (16,6 % des ménages dakarois ont acheté ou vendu en ligne contre 8,1 % au niveau national)"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "SN-CONS-001.F2",
+      "statement": "Les acheteurs enquêtés « ont plus confiance au paiement après livraison ».",
+      "evidence_type": "study_result",
+      "attribution": "Kanteye et al., Global Africa",
+      "period": "2023",
+      "source_ids": [
+        "SRC-SN-048"
+      ],
+      "evidence": {
+        "study_id": "STU-SN-01",
+        "quote": "les acheteurs « ont plus confiance au paiement après livraison » (Kanteye et al., 2025)"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "SN-CONS-001.F3",
+      "statement": "La confiance se construit en trois temps : réputation et recommandations, premier achat honoré, puis répétition.",
+      "evidence_type": "study_result",
+      "attribution": "Kanteye et al., d'après Chouk",
+      "period": "2023",
+      "source_ids": [
+        "SRC-SN-048"
+      ],
+      "evidence": {
+        "study_id": "STU-SN-01",
+        "quote": "confiance initiale fondée sur la réputation et les recommandations, confiance « prouvée » après un premier achat honoré, confiance « confirmée » par la répétition"
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [],
+  "confidence": "medium",
+  "limitations": [
+    "L'étude qualitative porte sur une seule ville.",
+    "Les « 70 % de commandes payées à la livraison » viennent de blogs sans méthode et ne sont pas repris."
+  ],
+  "last_reviewed": "2026-12-28"
+}

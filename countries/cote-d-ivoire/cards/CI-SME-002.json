@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0",
+  "id": "CI-SME-002",
+  "country": "CI",
+  "domain": "SME",
+  "title": "Facture normalisée électronique (FNE)",
+  "description": "Obligation de facturation électronique et réactions des commerçants.",
+  "geographic_scope": "National",
+  "population_scope": "Entreprises soumises à l'obligation",
+  "facts": [
+    {
+      "id": "CI-SME-002.F1",
+      "statement": "Une étude rattache la réforme à l'arrêté n° 0337 du 9 mai 2025, avec un démarrage par régime entre juin et septembre 2025.",
+      "evidence_type": "documented_observation",
+      "attribution": "Guides et presse cités par l'étude",
+      "period": "2025",
+      "source_ids": [
+        "SRC-CI-073",
+        "SRC-CI-074",
+        "SRC-CI-076",
+        "SRC-CI-804"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-01",
+        "quote": "Arrêté n° 0337 du 9 mai 2025 ; démarrage par régime entre juin et septembre 2025"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CI-SME-002.F2",
+      "statement": "Un article de presse cite le même arrêté sous le n° 0377 ; le texte reproduit en ligne porte le n° 0337.",
+      "evidence_type": "documented_observation",
+      "attribution": "Non précisée",
+      "period": "2025",
+      "source_ids": [
+        "SRC-CI-903",
+        "SRC-CI-804"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-02",
+        "quote": "issue de l'arrêté n°0377 du 9 mai 2025 et de la loi de finances 2026"
+      },
+      "source_check": "source_differs",
+      "check_note": "Le n° 0377 de l'étude vient d'un article d'Abidjan.net. Le texte de l'arrêté reproduit par un site juridique et deux guides donnent 0337."
+    },
+    {
+      "id": "CI-SME-002.F3",
+      "statement": "Des syndicats de commerçants (UCEAO, SYCAOPAO) ont alerté fin janvier 2026 sur les risques pour la survie des PME.",
+      "evidence_type": "documented_observation",
+      "attribution": "Abidjan.net",
+      "period": "Janvier 2026",
+      "source_ids": [
+        "SRC-CI-903"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-02",
+        "quote": "Fin janvier 2026, l'Union des Commerçants des États de l'Afrique de l'Ouest (UCEAO) et le Syndicat des Commerçants, Artisans et Opérateurs Économiques (SYCAOPAO) ont publiquement alerté sur les risques pesant sur la survie des PME"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CI-SME-002.F4",
+      "statement": "Une revue citant des travaux de 2022 indique que 65 % des PME rencontrent des obstacles face à la numérisation fiscale.",
+      "evidence_type": "study_result",
+      "attribution": "Revue ISG, citation indirecte",
+      "period": "2022",
+      "source_ids": [
+        "SRC-CI-904"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-02",
+        "quote": "une recherche académique publiée en 2025 citant Diabaté et Leblanc (2022) rappelle que 65 % des PME rencontrent des obstacles face à l'inclusion numérique fiscale imposée par la DGI"
+      },
+      "source_check": "figures_found",
+      "check_note": "Citation indirecte : le travail de 2022 n'a pas été lu. Le même article donne aussi 68 % pour les difficultés d'adaptation des PME, en citant les mêmes auteurs."
+    }
+  ],
+  "divergences": [
+    {
+      "topic": "Numéro de l'arrêté",
+      "facts": [
+        "CI-SME-002.F1",
+        "CI-SME-002.F2"
+      ],
+      "explanation": "Le texte de l'arrêté reproduit en ligne porte le n° 0337. Le n° 0377 vient d'un article de presse et semble être une inversion de chiffres."
+    }
+  ],
+  "confidence": "low",
+  "limitations": [
+    "Les montants des sanctions viennent de guides privés et n'ont pas été vérifiés auprès de la DGI.",
+    "Le numéro de l'arrêté a été lu dans une reproduction, pas au Journal officiel.",
+    "La position des syndicats ne mesure pas l'opinion de l'ensemble des commerçants."
+  ],
+  "last_reviewed": "2026-12-28"
+}

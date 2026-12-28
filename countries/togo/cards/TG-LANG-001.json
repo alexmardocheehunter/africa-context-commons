@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "id": "TG-LANG-001",
+  "country": "TG",
+  "domain": "LANG",
+  "title": "Langues et expressions attestées",
+  "description": "Statut des langues et expressions du français togolais.",
+  "geographic_scope": "National pour le statut ; surtout Lomé et le Sud pour les expressions",
+  "population_scope": "Locuteurs du français togolais",
+  "facts": [
+    {
+      "id": "TG-LANG-001.F1",
+      "statement": "Le français est la langue officielle ; l'éwé et le kabiyè sont langues nationales.",
+      "evidence_type": "documented_observation",
+      "attribution": "Étude",
+      "period": null,
+      "source_ids": [
+        "SRC-TG-022"
+      ],
+      "evidence": {
+        "study_id": "STU-TG-01",
+        "quote": "Le français est la langue officielle ; l'éwé et le kabiyè sont langues nationales."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "TG-LANG-001.F2",
+      "statement": "« On est ensemble » peut vouloir dire « de rien », « je te soutiens » ou « on se comprend ».",
+      "evidence_type": "documented_observation",
+      "attribution": "Blog de bénévole ; guide local",
+      "period": null,
+      "source_ids": [
+        "SRC-TG-079"
+      ],
+      "evidence": {
+        "study_id": "STU-TG-01",
+        "quote": "| « On est ensemble » | Français du Togo | « De rien » ; « je te soutiens » ; « on se comprend » |"
+      },
+      "source_check": "not_checked",
+      "check_note": "Retrouvé en partie : le guide local donne « nous nous comprenons », « merci » et « je te soutiens ». Le sens « de rien » n'a pas été retrouvé."
+    },
+    {
+      "id": "TG-LANG-001.F3",
+      "statement": "Un « maisonnier » est un propriétaire bailleur.",
+      "evidence_type": "documented_observation",
+      "attribution": "Mondoblog",
+      "period": "2020",
+      "source_ids": [
+        "SRC-TG-061"
+      ],
+      "evidence": {
+        "study_id": "STU-TG-01",
+        "quote": "| « Maisonnier » | Français du Togo | Propriétaire bailleur |"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "TG-LANG-001.F4",
+      "statement": "La répartition chiffrée des locuteurs est inconnue.",
+      "evidence_type": "unknown",
+      "attribution": "Constat de l'étude",
+      "period": null,
+      "source_ids": [],
+      "evidence": {
+        "study_id": "STU-TG-01",
+        "quote": "la répartition chiffrée des locuteurs ; aucune donnée du RGPH-5 sur les langues n'a été trouvée."
+      },
+      "source_check": "not_checked"
+    }
+  ],
+  "divergences": [],
+  "confidence": "low",
+  "limitations": [
+    "Les expressions viennent surtout de blogs d'observateurs et doivent être validées par un locuteur.",
+    "Aucune expression kabiyè, tem ou moba n'a été trouvée.",
+    "Ne pas attribuer les expressions éwé et mina au centre ni au nord."
+  ],
+  "last_reviewed": "2026-12-28"
+}

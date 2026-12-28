@@ -1,0 +1,10 @@
+[
+  { "code": "BF", "name": "Burkina Faso", "slug": "burkina-faso" },
+  { "code": "BJ", "name": "Bénin", "slug": "benin" },
+  { "code": "CD", "name": "République démocratique du Congo", "slug": "rd-congo" },
+  { "code": "CI", "name": "Côte d'Ivoire", "slug": "cote-d-ivoire" },
+  { "code": "CM", "name": "Cameroun", "slug": "cameroun" },
+  { "code": "NG", "name": "Nigeria", "slug": "nigeria" },
+  { "code": "SN", "name": "Sénégal", "slug": "senegal" },
+  { "code": "TG", "name": "Togo", "slug": "togo" }
+]

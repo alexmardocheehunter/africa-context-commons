@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "id": "TG-WORK-001",
+  "country": "TG",
+  "domain": "WORK",
+  "title": "Emploi informel, salaire minimum et jeunes",
+  "description": "Repères sur le travail.",
+  "geographic_scope": "National",
+  "population_scope": "Actifs ; jeunes de 18 à 35 ans pour le sondage",
+  "facts": [
+    {
+      "id": "TG-WORK-001.F1",
+      "statement": "91,6 % des emplois sont informels, 99,7 % dans l'agriculture.",
+      "evidence_type": "official_statistic",
+      "attribution": "INSEED / AFRISTAT, ERI-ESI",
+      "period": "2017",
+      "source_ids": [
+        "SRC-TG-010",
+        "SRC-TG-011",
+        "SRC-TG-804"
+      ],
+      "evidence": {
+        "study_id": "STU-TG-01",
+        "quote": "91,6 % des emplois sont informels ; 99,7 % dans l'agriculture ; 87,9 % des emplois non agricoles"
+      },
+      "source_check": "not_checked",
+      "check_note": "99,7 % dans l'agriculture est confirmé par AFRISTAT. Pour l'ensemble des emplois, AFRISTAT calcule 93,2 % à partir de la même enquête, et non 91,6 %."
+    },
+    {
+      "id": "TG-WORK-001.F2",
+      "statement": "46 % des jeunes se déclarent sans emploi et en recherche.",
+      "evidence_type": "study_result",
+      "attribution": "Afrobarometer, note PP93",
+      "period": "Novembre 2024",
+      "source_ids": [
+        "SRC-TG-013"
+      ],
+      "evidence": {
+        "study_id": "STU-TG-01",
+        "quote": "46 % des jeunes se déclarent sans emploi et en recherche, contre 23 à 29 % des autres tranches d'âge"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "TG-WORK-001.F3",
+      "statement": "Le SMIG est de 52 500 FCFA par mois depuis le 1er janvier 2023.",
+      "evidence_type": "documented_observation",
+      "attribution": "Arrêté n° 3790, via des sites juridiques",
+      "period": "Depuis janvier 2023",
+      "source_ids": [
+        "SRC-TG-072",
+        "SRC-TG-073"
+      ],
+      "evidence": {
+        "study_id": "STU-TG-01",
+        "quote": "52 500 FCFA par mois depuis le 1er janvier 2023, soit 302,89 FCFA de l'heure"
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [],
+  "confidence": "medium",
+  "limitations": [
+    "L'enquête sur l'informel date de 2017.",
+    "Le chômage du sondage est autodéclaré et ne se compare pas au taux BIT."
+  ],
+  "last_reviewed": "2026-12-28"
+}

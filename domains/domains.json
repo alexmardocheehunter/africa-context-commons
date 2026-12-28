@@ -1,0 +1,12 @@
+[
+  { "code": "POP", "name": "Population et territoires", "description": "Effectifs, âges, ménages, urbanisation, écarts entre régions." },
+  { "code": "SOC", "name": "Réalités sociales et conditions de vie", "description": "Pauvreté, accès aux services essentiels, préoccupations déclarées." },
+  { "code": "WORK", "name": "Travail et emploi", "description": "Emploi, chômage, informalité, salaires." },
+  { "code": "SME", "name": "Entreprises, PME et secteur informel", "description": "Tissu productif, formalisation, obligations, financement." },
+  { "code": "PAY", "name": "Paiements et finance du quotidien", "description": "Mobile money, banque, espèces, frais, tontines." },
+  { "code": "DIG", "name": "Usages numériques", "description": "Téléphone, Internet, réseaux sociaux, IA, coûts et freins." },
+  { "code": "CONS", "name": "Consommation et achat", "description": "Prix, découverte, commerce social, livraison." },
+  { "code": "LANG", "name": "Langues et expressions", "description": "Langues parlées, expressions attestées et leur contexte." },
+  { "code": "LIFE", "name": "Vie quotidienne et contraintes locales", "description": "Transport, énergie, logement, déplacements." },
+  { "code": "TRUST", "name": "Confiance et adoption", "description": "Facteurs de confiance, fraudes, freins à l'adoption." }
+]

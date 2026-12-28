@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "id": "CI-WORK-001",
+  "country": "CI",
+  "domain": "WORK",
+  "title": "Emploi et informalité",
+  "description": "Poids de l'emploi informel, chômage et rôle du réseau personnel dans l'accès à l'emploi.",
+  "geographic_scope": "National",
+  "population_scope": "Personnes de 16 ans et plus ; jeunes diplômés pour l'étude universitaire",
+  "facts": [
+    {
+      "id": "CI-WORK-001.F1",
+      "statement": "L'emploi informel représente 86,5 % de l'emploi au premier trimestre 2026.",
+      "evidence_type": "official_statistic",
+      "attribution": "ANStat, bulletin trimestriel",
+      "period": "Premier trimestre 2026",
+      "source_ids": [
+        "SRC-CI-006",
+        "SRC-CI-033"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-01",
+        "quote": "| Emploi informel | 81,5 % (T1 2026, lecture à vérifier) ; 82,3 % en 2024 (ENEM, en attente de validation) |"
+      },
+      "source_check": "source_differs",
+      "check_note": "L'étude donnait 81,5 % pour ce trimestre. Dans le bulletin de l'ANStat, 81,5 % est la moyenne de l'année 2025 ; le premier trimestre 2026 est à 86,5 %."
+    },
+    {
+      "id": "CI-WORK-001.F2",
+      "statement": "Une seconde étude retient 82,4 % d'emploi informel et cite l'objectif public de 73,5 % d'ici 2030.",
+      "evidence_type": "official_statistic",
+      "attribution": "Programme national de réduction de l'informalité",
+      "period": null,
+      "source_ids": [],
+      "evidence": {
+        "study_id": "STU-CI-02",
+        "quote": "le poids massif de l'informel (82,4 % de l'emploi, que le Programme National de Réduction de l'Informalité ambitionne de ramener à 73,5 % d'ici 2030)"
+      },
+      "source_check": "not_checked",
+      "check_note": "82,4 % est la valeur du quatrième trimestre 2025 dans le bulletin de l'ANStat (SRC-CI-006). L'objectif de 73,5 % n'a pas été retrouvé."
+    },
+    {
+      "id": "CI-WORK-001.F3",
+      "statement": "Le chômage au sens du BIT est de 3,7 % au premier trimestre 2026.",
+      "evidence_type": "official_statistic",
+      "attribution": "ANStat, bulletin trimestriel",
+      "period": "Premier trimestre 2026",
+      "source_ids": [
+        "SRC-CI-006"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-01",
+        "quote": "chômage BIT faible (3,7 % au premier trimestre 2026) mais trompeur"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CI-WORK-001.F4",
+      "statement": "Parmi les jeunes diplômés enquêtés, 85,04 % de ceux qui ont cherché par leur réseau social sont en emploi, contre 62,50 % de ceux qui ont utilisé les démarches formelles.",
+      "evidence_type": "study_result",
+      "attribution": "Revue universitaire UFHB, base CREMIDE-CRDI",
+      "period": "Données antérieures à 2023",
+      "source_ids": [
+        "SRC-CI-901"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-02",
+        "quote": "établit que 85,04 % des jeunes en emploi ont mobilisé leur réseau social (famille, amis, relations) contre 62,50 % ayant utilisé les démarches formelles"
+      },
+      "source_check": "source_differs",
+      "check_note": "L'étude, comme le texte de l'article, présente ces taux comme des parts des jeunes en emploi. Le tableau 1 de l'article montre l'inverse : 85,04 % en emploi et 14,96 % au chômage parmi ceux qui sont passés par leur réseau, 62,50 % et 37,5 % pour le mode formel."
+    },
+    {
+      "id": "CI-WORK-001.F5",
+      "statement": "Le salaire minimum (SMIG) est fixé à 75 000 FCFA brut par mois depuis le 1er janvier 2023.",
+      "evidence_type": "documented_observation",
+      "attribution": "Portails spécialisés paie",
+      "period": "Depuis janvier 2023",
+      "source_ids": [
+        "SRC-CI-902"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-02",
+        "quote": "le SMIG est fixé à 75 000 FCFA brut/mois depuis le 1er janvier 2023"
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [
+    {
+      "topic": "Taux d'emploi informel",
+      "facts": [
+        "CI-WORK-001.F1",
+        "CI-WORK-001.F2"
+      ],
+      "explanation": "Le bulletin de l'ANStat explique l'écart : 86,5 % au premier trimestre 2026, 82,4 % au quatrième trimestre 2025, 81,5 % en moyenne sur 2025."
+    }
+  ],
+  "confidence": "medium",
+  "limitations": [
+    "Taux d'emploi informel et taux d'informalité des entreprises sont deux mesures distinctes.",
+    "Le taux trimestriel d'emploi informel varie fortement : ne pas en tirer une tendance."
+  ],
+  "last_reviewed": "2026-12-28"
+}

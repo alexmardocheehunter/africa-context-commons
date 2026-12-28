@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "id": "BF-CONS-001",
+  "country": "BF",
+  "domain": "CONS",
+  "title": "Signaux de confiance dans l'achat en ligne",
+  "description": "Ce qui rassure un acheteur.",
+  "geographic_scope": "Non précisé, surtout urbain",
+  "population_scope": "Acheteurs en ligne enquêtés",
+  "facts": [
+    {
+      "id": "BF-CONS-001.F1",
+      "statement": "Une étude relève quatre spécificités : paiement à la livraison, retour flexible, inspection avant paiement et recommandation de l'entourage.",
+      "evidence_type": "study_result",
+      "attribution": "Revue africaine de recherche (QEAFB)",
+      "period": null,
+      "source_ids": [
+        "SRC-BF-071"
+      ],
+      "evidence": {
+        "study_id": "STU-BF-01",
+        "quote": "Spécificités burkinabè : paiement à la livraison ; politique de retour flexible ; inspection du produit avant paiement ; recommandation de l'entourage, qui joue le rôle de « tiers de confiance »."
+      },
+      "source_check": "not_checked",
+      "check_note": "La page de la revue citée ne s'ouvre pas ; les quatre spécificités n'ont pas pu être vérifiées."
+    },
+    {
+      "id": "BF-CONS-001.F2",
+      "statement": "Des guides de vendeurs décrivent un parcours allant de TikTok à WhatsApp, puis au paiement mobile ou à la livraison.",
+      "evidence_type": "recurring_trend",
+      "attribution": "Guides de vendeurs",
+      "period": null,
+      "source_ids": [
+        "SRC-BF-070"
+      ],
+      "evidence": {
+        "study_id": "STU-BF-01",
+        "quote": "vidéo sur TikTok, conclusion sur WhatsApp, paiement par Orange Money, Moov Money ou Wave, ou à la livraison"
+      },
+      "source_check": "not_checked"
+    }
+  ],
+  "divergences": [],
+  "confidence": "low",
+  "limitations": [
+    "Étude qualitative dont la date et l'échantillon ne sont pas précisés.",
+    "Les guides de vendeurs sont intéressés."
+  ],
+  "last_reviewed": "2026-12-28"
+}

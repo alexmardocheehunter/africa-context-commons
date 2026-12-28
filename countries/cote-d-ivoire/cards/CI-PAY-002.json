@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "id": "CI-PAY-002",
+  "country": "CI",
+  "domain": "PAY",
+  "title": "Frais, opérateurs et parts de marché du mobile money",
+  "description": "Opérateurs présents, tarifs relevés et parts de marché revendiquées.",
+  "geographic_scope": "National",
+  "population_scope": "Utilisateurs de mobile money",
+  "facts": [
+    {
+      "id": "CI-PAY-002.F1",
+      "statement": "Au 30 juin 2025, le régulateur compte 16,2 millions d'abonnés Orange Money, 8,0 millions MTN et 2,3 millions Moov.",
+      "evidence_type": "official_statistic",
+      "attribution": "ARTCI ; Wave n'est pas comptabilisé",
+      "period": "30 juin 2025",
+      "source_ids": [
+        "SRC-CI-012"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-01",
+        "quote": "(abonnés ARTCI au 30 juin 2025) : Orange Money 16,2 millions, MTN Mobile Money 8,0 millions, Moov Money 2,3 millions, soit 26,5 millions"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CI-PAY-002.F2",
+      "statement": "Wave applique 1 % sur les transferts ; avant son arrivée, la presse situait les frais entre 3 et 10 %.",
+      "evidence_type": "documented_observation",
+      "attribution": "Presse économique",
+      "period": null,
+      "source_ids": [
+        "SRC-CI-056"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-01",
+        "quote": "Wave applique 1 % sur les transferts ; avant son arrivée, les opérateurs facturaient entre 3 et 10 % selon la presse."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CI-PAY-002.F3",
+      "statement": "Orange revendique 58 % du mobile money en 2025.",
+      "evidence_type": "documented_observation",
+      "attribution": "Déclaration d'opérateur, Agence Ecofin",
+      "period": "2025",
+      "source_ids": [
+        "SRC-CI-054"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-01",
+        "quote": "Orange Côte d'Ivoire revendique 58 % du mobile money en 2025 (Agence Ecofin)"
+      },
+      "source_check": "figures_found",
+      "check_note": "Chiffre revendiqué par l'opérateur dans un contenu promotionnel ; il contredit celui de Wave."
+    },
+    {
+      "id": "CI-PAY-002.F4",
+      "statement": "Le directeur général de Wave revendique près de 60 % de parts de marché en avril 2026.",
+      "evidence_type": "documented_observation",
+      "attribution": "Déclaration d'opérateur, Abidjan Économie",
+      "period": "Avril 2026",
+      "source_ids": [
+        "SRC-CI-803"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-01",
+        "quote": "a revendiqué le 29 avril 2026 « près de 60 % de parts de marché, avec plus de 21 millions de comptes ouverts »"
+      },
+      "source_check": "figures_found",
+      "check_note": "Chiffre revendiqué par l'entreprise ; la page lue donne 60 %, sans « près de »."
+    },
+    {
+      "id": "CI-PAY-002.F5",
+      "statement": "Un analyste local crédite Wave d'environ 70 % du marché en octobre 2026.",
+      "evidence_type": "documented_observation",
+      "attribution": "Analyste local, non nommé",
+      "period": "Octobre 2026",
+      "source_ids": [],
+      "evidence": {
+        "study_id": "STU-CI-02",
+        "quote": "Porté par Wave (crédité d'environ 70 % du marché par un analyste local en octobre 2026)"
+      },
+      "source_check": "not_checked",
+      "check_note": "Cet analyste n'a pas été retrouvé. L'étude rapporte par ailleurs que Wave revendiquait lui-même plus de 70 % en mars 2026."
+    }
+  ],
+  "divergences": [
+    {
+      "topic": "Parts de marché",
+      "facts": [
+        "CI-PAY-002.F3",
+        "CI-PAY-002.F4",
+        "CI-PAY-002.F5"
+      ],
+      "explanation": "Orange et Wave revendiquent chacun la majorité, sur des périmètres différents (comptes, valeur, revenus). Ne fixer aucune part de marché."
+    }
+  ],
+  "confidence": "low",
+  "limitations": [
+    "Aucune source neutre ne tranche les parts de marché ; toutes celles citées viennent des opérateurs, de blogs ou d'analystes.",
+    "Les tarifs changent vite et peuvent différer entre l'application et l'agent."
+  ],
+  "last_reviewed": "2026-12-28"
+}

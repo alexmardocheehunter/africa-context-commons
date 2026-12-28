@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "id": "TG-LIFE-001",
+  "country": "TG",
+  "domain": "LIFE",
+  "title": "Accès à l'électricité : des chiffres divergents",
+  "description": "Taux nationaux et ruraux selon les sources.",
+  "geographic_scope": "National",
+  "population_scope": "Ménages ou population, selon la source",
+  "facts": [
+    {
+      "id": "TG-LIFE-001.F1",
+      "statement": "Le ministère annonce 75 % d'accès au niveau national et moins de 35 % en milieu rural.",
+      "evidence_type": "official_statistic",
+      "attribution": "Ministère de l'Énergie",
+      "period": "Décembre 2025",
+      "source_ids": [
+        "SRC-TG-017"
+      ],
+      "evidence": {
+        "study_id": "STU-TG-01",
+        "quote": "75 % au niveau national, moins de 35 % en milieu rural."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "TG-LIFE-001.F2",
+      "statement": "L'enquête auprès des ménages donne 70,3 % de ménages raccordés, dont environ 5 sur 10 en milieu rural.",
+      "evidence_type": "official_statistic",
+      "attribution": "EHCVM-2",
+      "period": "2021-2022",
+      "source_ids": [
+        "SRC-TG-019"
+      ],
+      "evidence": {
+        "study_id": "STU-TG-01",
+        "quote": "70,3 % des ménages raccordés, environ 9 sur 10 en ville et 5 sur 10 en milieu rural."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "TG-LIFE-001.F3",
+      "statement": "La GIZ donne 70 % en 2024, environ 80 % en ville et 10 % en zone rurale.",
+      "evidence_type": "study_result",
+      "attribution": "GIZ",
+      "period": "2024",
+      "source_ids": [
+        "SRC-TG-020"
+      ],
+      "evidence": {
+        "study_id": "STU-TG-01",
+        "quote": "70 % en 2024, environ 80 % en zone urbaine et 10 % en zone rurale."
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [
+    {
+      "topic": "Accès rural",
+      "facts": [
+        "TG-LIFE-001.F1",
+        "TG-LIFE-001.F2",
+        "TG-LIFE-001.F3"
+      ],
+      "explanation": "De 10 % à environ 50 % selon la définition. Aucune valeur unique ne doit être retenue."
+    }
+  ],
+  "confidence": "low",
+  "limitations": [
+    "Les définitions diffèrent : ménages ou population, réseau ou solaire. Modéliser une fourchette."
+  ],
+  "last_reviewed": "2026-12-28"
+}

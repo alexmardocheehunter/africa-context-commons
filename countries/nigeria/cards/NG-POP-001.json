@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "id": "NG-POP-001",
+  "country": "NG",
+  "domain": "POP",
+  "title": "Population et ménages",
+  "description": "Estimations de population et structure des ménages.",
+  "geographic_scope": "National",
+  "population_scope": "Résidents et ménages",
+  "facts": [
+    {
+      "id": "NG-POP-001.F1",
+      "statement": "La population est estimée à environ 244 millions d'habitants en octobre 2026.",
+      "evidence_type": "study_result",
+      "attribution": "DataReportal, projection",
+      "period": "Octobre 2026",
+      "source_ids": [
+        "SRC-NG-005"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "Population d'environ 244 millions (oct. 2026, DataReportal Digital 2027)"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "NG-POP-001.F2",
+      "statement": "45 % de la population des ménages a moins de 15 ans.",
+      "evidence_type": "official_statistic",
+      "attribution": "NDHS 2023-24",
+      "period": "Décembre 2023 - mai 2024",
+      "source_ids": [
+        "SRC-NG-014"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "45 % de la population des ménages a moins de 15 ans"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "NG-POP-001.F3",
+      "statement": "Un ménage compte en moyenne 4,5 membres et 19 % des ménages sont dirigés par une femme, selon la NDHS.",
+      "evidence_type": "official_statistic",
+      "attribution": "NDHS 2023-24",
+      "period": "Décembre 2023 - mai 2024",
+      "source_ids": [
+        "SRC-NG-014"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "NDHS 2023-24 : 4,5 membres en moyenne, 19 % de ménages dirigés par une femme"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "NG-POP-001.F4",
+      "statement": "L'enquête GHS-Panel donne 5,6 personnes par ménage : 4,9 en ville et 6,0 en zone rurale.",
+      "evidence_type": "official_statistic",
+      "attribution": "NBS / Banque mondiale, GHS-Panel vague 5",
+      "period": "2023-2024",
+      "source_ids": [
+        "SRC-NG-017",
+        "SRC-NG-804"
+      ],
+      "evidence": {
+        "study_id": "STU-NG-01",
+        "quote": "donne 5,6 personnes par ménage (4,9 en ville, 6,0 en zone rurale)"
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [
+    {
+      "topic": "Taille des ménages",
+      "facts": [
+        "NG-POP-001.F3",
+        "NG-POP-001.F4"
+      ],
+      "explanation": "4,5 contre 5,6 : l'étude attribue l'écart aux définitions et à l'échantillonnage."
+    }
+  ],
+  "confidence": "medium",
+  "limitations": [
+    "Aucun recensement depuis 2006 : tous les chiffres de population sont des projections.",
+    "La taille des ménages varie selon l'enquête."
+  ],
+  "last_reviewed": "2026-12-28"
+}

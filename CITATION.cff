@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: Africa Context Commons
+message: Citez aussi l'identifiant de l'affirmation utilisée et sa source primaire.
+type: dataset
+authors:
+  - name: Africa Context Commons contributors
+version: "0.1"
+date-released: "2026-12-28"
+license: CC-BY-4.0
+url: https://github.com/alexmardocheehunter/africa-context-commons

@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "id": "TG-SOC-001",
+  "country": "TG",
+  "domain": "SOC",
+  "title": "Pauvreté monétaire et pauvreté vécue",
+  "description": "Deux mesures de la pauvreté.",
+  "geographic_scope": "National",
+  "population_scope": "Ménages ; adultes pour le sondage",
+  "facts": [
+    {
+      "id": "TG-SOC-001.F1",
+      "statement": "La pauvreté monétaire est de 43,8 % en 2021-2022 : 58,2 % en milieu rural contre 26,2 % en milieu urbain.",
+      "evidence_type": "official_statistic",
+      "attribution": "EHCVM-2 ; Banque mondiale via la presse",
+      "period": "2021-2022",
+      "source_ids": [
+        "SRC-TG-008"
+      ],
+      "evidence": {
+        "study_id": "STU-TG-01",
+        "quote": "43,8 % au niveau national (fait établi). 58,2 % en milieu rural contre 26,2 % en milieu urbain, selon des chiffres Banque mondiale repris par la presse togolaise"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "TG-SOC-001.F2",
+      "statement": "75 % des personnes interrogées vivent une pauvreté modérée (45 %) ou forte (30 %).",
+      "evidence_type": "study_result",
+      "attribution": "Afrobarometer, 1 200 adultes",
+      "period": "Novembre 2024",
+      "source_ids": [
+        "SRC-TG-005"
+      ],
+      "evidence": {
+        "study_id": "STU-TG-01",
+        "quote": "75 % de pauvreté vécue modérée (45 %) ou forte (30 %) ; Kara 88 %, la région la plus touchée."
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [],
+  "confidence": "medium",
+  "limitations": [
+    "Les taux urbain et rural sont repris par la presse, sans lecture de la source primaire.",
+    "La région la plus touchée change d'une enquête à l'autre."
+  ],
+  "last_reviewed": "2026-12-28"
+}

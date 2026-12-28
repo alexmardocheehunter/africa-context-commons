@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "CD-LIFE-001",
+  "country": "CD",
+  "domain": "LIFE",
+  "title": "Délestages et transport",
+  "description": "Coupures d'électricité et prix des trajets.",
+  "geographic_scope": "Kinshasa et Mbuji-Mayi",
+  "population_scope": "Habitants des villes citées",
+  "facts": [
+    {
+      "id": "CD-LIFE-001.F1",
+      "statement": "À Kinshasa, la puissance injectée est de 390 à 450 MW pour une demande d'environ 620 MW, avec des coupures allant jusqu'à 12 heures par jour.",
+      "evidence_type": "documented_observation",
+      "attribution": "SNEL, déclaration relayée par la presse",
+      "period": "2026",
+      "source_ids": [
+        "SRC-CD-010"
+      ],
+      "evidence": {
+        "study_id": "STU-CD-01",
+        "quote": "Le DG de la SNEL reconnaît une puissance injectée à Kinshasa de 390 à 450 MW, pour une demande d'environ 620 MW. Les délestages peuvent atteindre 12 heures par jour."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CD-LIFE-001.F2",
+      "statement": "Pendant les coupures, des habitants paient pour recharger leur téléphone.",
+      "evidence_type": "documented_observation",
+      "attribution": "Presse",
+      "period": "2026",
+      "source_ids": [
+        "SRC-CD-034"
+      ],
+      "evidence": {
+        "study_id": "STU-CD-01",
+        "quote": "Pendant les coupures, les habitants affluent vers des points de recharge payants"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CD-LIFE-001.F3",
+      "statement": "À Kinshasa, un trajet peut passer de 1 000-1 500 à 3 000-5 000 francs selon l'heure, la pluie et les embouteillages.",
+      "evidence_type": "documented_observation",
+      "attribution": "Presse",
+      "period": "2025-2026",
+      "source_ids": [
+        "SRC-CD-012",
+        "SRC-CD-013"
+      ],
+      "evidence": {
+        "study_id": "STU-CD-01",
+        "quote": "Les tarifs varient selon l'heure, la pluie et les embouteillages : un trajet peut passer de 1 000-1 500 FC à 3 000-5 000 FC."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CD-LIFE-001.F4",
+      "statement": "À Mbuji-Mayi, la coupure de novembre 2025 a aussi privé d'eau potable presque tous les quartiers.",
+      "evidence_type": "documented_observation",
+      "attribution": "Presse",
+      "period": "Novembre 2025",
+      "source_ids": [
+        "SRC-CD-011"
+      ],
+      "evidence": {
+        "study_id": "STU-CD-01",
+        "quote": "à Mbuji-Mayi, la coupure a aussi provoqué une pénurie d'eau potable dans presque tous les quartiers"
+      },
+      "source_check": "source_differs",
+      "check_note": "L'étude rattachait ce fait à la coupure de mai 2026. L'article cité date du 25 novembre 2025 et décrit la coupure commencée le 13 novembre."
+    }
+  ],
+  "divergences": [],
+  "confidence": "medium",
+  "limitations": [
+    "Chiffres de puissance déclarés par la société d'électricité.",
+    "Presque rien sur le monde rural."
+  ],
+  "last_reviewed": "2026-12-28"
+}

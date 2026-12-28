@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "id": "CM-WORK-001",
+  "country": "CM",
+  "domain": "WORK",
+  "title": "Emploi informel et salaire minimum",
+  "description": "Poids de l'informel et niveaux du SMIG.",
+  "geographic_scope": "National",
+  "population_scope": "Actifs",
+  "facts": [
+    {
+      "id": "CM-WORK-001.F1",
+      "statement": "86,6 % des emplois appartiennent au secteur informel.",
+      "evidence_type": "official_statistic",
+      "attribution": "INS, EESI 3",
+      "period": "2021",
+      "source_ids": [
+        "SRC-CM-802"
+      ],
+      "evidence": {
+        "study_id": "STU-CM-01",
+        "quote": "86,6 % des emplois appartiennent au secteur informel (88,3 % dans l'informel agricole et 85,4 % dans le non-agricole)"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CM-WORK-001.F2",
+      "statement": "Le SMIG est de 60 000 FCFA brut par mois dans le secteur privé non agricole et de 45 000 FCFA dans l'agriculture.",
+      "evidence_type": "documented_observation",
+      "attribution": "Décret n° 2023/00338/PM",
+      "period": "Depuis mars 2023",
+      "source_ids": [
+        "SRC-CM-807"
+      ],
+      "evidence": {
+        "study_id": "STU-CM-01",
+        "quote": "le SMIG s'établit à 60 000 FCFA brut/mois dans le secteur privé non agricole (soit 56 130 FCFA net après cotisation pension CNPS 4,2 %, CFC 1 % et RAV 750 F, sans IRPP sous 62 000 F ; 346 FCFA/heure sur 40 h/semaine ; coût employeur d'environ 69 270 FCFA) et à 45 000 FCFA brut dans l'agriculture"
+      },
+      "source_check": "figures_found",
+      "check_note": "Lu dans le décret. Un décret de 2024 a modifié le montant des agents de l'État, absent de cette fiche."
+    },
+    {
+      "id": "CM-WORK-001.F3",
+      "statement": "Le revenu mensuel moyen dans l'informel est de 83 409 FCFA.",
+      "evidence_type": "official_statistic",
+      "attribution": "INS, EESI 3",
+      "period": "2021",
+      "source_ids": [
+        "SRC-CM-803"
+      ],
+      "evidence": {
+        "study_id": "STU-CM-01",
+        "quote": "Dans le secteur informel (EESI 3), le revenu mensuel moyen atteint 83 409 FCFA (669 FCFA/heure)"
+      },
+      "source_check": "figures_found",
+      "check_note": "Retrouvé dans la presse citant l'INS, pas dans le rapport de l'INS."
+    }
+  ],
+  "divergences": [],
+  "confidence": "low",
+  "limitations": [
+    "L'étude ne donne aucun lien. Les sources rattachées ont été ajoutées lors de la vérification ; les affirmations sans source restent invérifiées.",
+    "L'enquête sur l'emploi date de 2021."
+  ],
+  "last_reviewed": "2026-12-28"
+}

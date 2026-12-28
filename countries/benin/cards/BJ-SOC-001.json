@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "id": "BJ-SOC-001",
+  "country": "BJ",
+  "domain": "SOC",
+  "title": "Manques vécus et accès à l'électricité",
+  "description": "Privations déclarées et écart d'accès au réseau.",
+  "geographic_scope": "National",
+  "population_scope": "Adultes pour le sondage ; ménages pour l'électricité",
+  "facts": [
+    {
+      "id": "BJ-SOC-001.F1",
+      "statement": "Dans l'année, 86 % des personnes interrogées ont manqué de revenu en espèces, 57 % de soins, 51 % d'eau potable et 50 % de nourriture.",
+      "evidence_type": "study_result",
+      "attribution": "Afrobarometer, 1 200 adultes",
+      "period": "Janvier-février 2024",
+      "source_ids": [
+        "SRC-BJ-007"
+      ],
+      "evidence": {
+        "study_id": "STU-BJ-01",
+        "quote": "51 % des Béninois déclarent avoir manqué d'eau potable au moins « quelques fois » dans l'année ; 50 % ont manqué de nourriture ; 57 % de soins ; 86 % de revenu en espèces."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "BJ-SOC-001.F2",
+      "statement": "42,57 % des ménages ont accès à l'électricité : 71,2 % en ville et 13,1 % en milieu rural.",
+      "evidence_type": "official_statistic",
+      "attribution": "Pacte national de l'énergie",
+      "period": "2024",
+      "source_ids": [
+        "SRC-BJ-005"
+      ],
+      "evidence": {
+        "study_id": "STU-BJ-01",
+        "quote": "42,57 % des ménages y ont accès (environ 1,05 million de ménages). L'accès est de 71,2 % en urbain et de 13,1 % en rural."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "BJ-SOC-001.F3",
+      "statement": "87 % désapprouvent la gestion de la stabilité des prix par le gouvernement.",
+      "evidence_type": "study_result",
+      "attribution": "Afrobarometer, 1 200 adultes",
+      "period": "Janvier-février 2024",
+      "source_ids": [
+        "SRC-BJ-007"
+      ],
+      "evidence": {
+        "study_id": "STU-BJ-01",
+        "quote": "87 % désapprouvent la gestion de la stabilité des prix par le gouvernement"
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [],
+  "confidence": "medium",
+  "limitations": [
+    "Le sondage date de début 2024.",
+    "Les taux d'électrification varient selon les sources."
+  ],
+  "last_reviewed": "2026-12-28"
+}

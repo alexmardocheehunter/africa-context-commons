@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "id": "SN-POP-001",
+  "country": "SN",
+  "domain": "POP",
+  "title": "Population, âges et ménages",
+  "description": "Résultats du cinquième recensement général.",
+  "geographic_scope": "National",
+  "population_scope": "Résidents et ménages ordinaires",
+  "facts": [
+    {
+      "id": "SN-POP-001.F1",
+      "statement": "Le recensement de 2023 compte 18 126 390 résidents, dont 75 % ont moins de 35 ans.",
+      "evidence_type": "official_statistic",
+      "attribution": "ANSD, RGPH-5",
+      "period": "Mai-juin 2023",
+      "source_ids": [
+        "SRC-SN-001"
+      ],
+      "evidence": {
+        "study_id": "STU-SN-01",
+        "quote": "RGPH-5 (mai-juin 2023) : 18 126 390 résidents, croissance de 2,9 % par an, 75 % de moins de 35 ans"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "SN-POP-001.F2",
+      "statement": "Un ménage compte en moyenne 8,6 personnes : 7,4 en ville et 10,7 en milieu rural.",
+      "evidence_type": "official_statistic",
+      "attribution": "ANSD, RGPH-5, rapport définitif",
+      "period": "2023",
+      "source_ids": [
+        "SRC-SN-002"
+      ],
+      "evidence": {
+        "study_id": "STU-SN-01",
+        "quote": "Taille moyenne : 8,6 personnes ; 7,4 en ville, 10,7 en rural ; Sédhiou 11,8, Dakar 6,2."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "SN-POP-001.F3",
+      "statement": "61,8 % des ménages sont élargis et 24,5 % sont dirigés par une femme.",
+      "evidence_type": "official_statistic",
+      "attribution": "ANSD, RGPH-5",
+      "period": "2023",
+      "source_ids": [
+        "SRC-SN-002"
+      ],
+      "evidence": {
+        "study_id": "STU-SN-01",
+        "quote": "61,8 % de ménages élargis, 17,8 % nucléaires ; 24,5 % dirigés par une femme (30,7 % en ville, 14,0 % en rural)."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "SN-POP-001.F4",
+      "statement": "Le taux d'urbanisation est de 54,7 % selon l'ANSD.",
+      "evidence_type": "official_statistic",
+      "attribution": "ANSD, RGPH-5",
+      "period": "2023",
+      "source_ids": [
+        "SRC-SN-013"
+      ],
+      "evidence": {
+        "study_id": "STU-SN-01",
+        "quote": "| Taux d'urbanisation | 54,7 % (34,0 % en 1976) | RGPH-5, 2023"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "SN-POP-001.F5",
+      "statement": "DataReportal et l'ONU donnent 50,7 % d'urbains fin 2025.",
+      "evidence_type": "study_result",
+      "attribution": "ONU via DataReportal",
+      "period": "Fin 2025",
+      "source_ids": [
+        "SRC-SN-010"
+      ],
+      "evidence": {
+        "study_id": "STU-SN-01",
+        "quote": "DataReportal/ONU indique 50,7 % d'urbains fin 2025, contre 54,7 % pour l'ANSD"
+      },
+      "source_check": "figures_found"
+    }
+  ],
+  "divergences": [
+    {
+      "topic": "Taux d'urbanisation",
+      "facts": [
+        "SN-POP-001.F4",
+        "SN-POP-001.F5"
+      ],
+      "explanation": "Définitions différentes de l'urbain. L'étude recommande la valeur de l'ANSD."
+    }
+  ],
+  "confidence": "medium",
+  "limitations": [
+    "La prévalence de la polygamie n'a pas été vérifiée.",
+    "Les moyennes nationales masquent de forts écarts régionaux."
+  ],
+  "last_reviewed": "2026-12-28"
+}

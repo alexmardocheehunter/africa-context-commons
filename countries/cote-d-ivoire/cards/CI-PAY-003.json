@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "id": "CI-PAY-003",
+  "country": "CI",
+  "domain": "PAY",
+  "title": "Tontines et espèces",
+  "description": "Place de l'épargne collective et du cash.",
+  "geographic_scope": "Abidjan, Toumodi et enquêtes locales ; pas de mesure nationale",
+  "population_scope": "Surtout des femmes commerçantes",
+  "facts": [
+    {
+      "id": "CI-PAY-003.F1",
+      "statement": "À Toumodi, 40 % des commerçantes enquêtées utilisent les tontines, 30 % les mutuelles d'entraide et 20 % l'épargne individuelle.",
+      "evidence_type": "study_result",
+      "attribution": "Enquête locale",
+      "period": "2025",
+      "source_ids": [
+        "SRC-CI-016"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-01",
+        "quote": "À Toumodi (enquête 2025 auprès de commerçantes), 40 % utilisent les tontines, 30 % les mutuelles d'entraide, 20 % l'épargne individuelle."
+      },
+      "source_check": "not_checked",
+      "check_note": "L'article cité n'est pas accessible et les chiffres n'ont été retrouvés dans aucune autre source."
+    },
+    {
+      "id": "CI-PAY-003.F2",
+      "statement": "À Abidjan, dans les quartiers de Koumassi et de Yopougon, des femmes cotisent chaque jour à des tontines alimentaires. Une organisatrice dit calculer la tontine sur 30 jours et garder la 31e journée comme bénéfice.",
+      "evidence_type": "documented_observation",
+      "attribution": "AIP, reportage",
+      "period": "Décembre 2024",
+      "source_ids": [
+        "SRC-CI-906"
+      ],
+      "evidence": {
+        "study_id": "STU-CI-02",
+        "quote": "des femmes cotisent quotidiennement sur des cycles de 30 jours auprès d'une organisatrice de confiance (rémunérée sur la 31e journée)"
+      },
+      "source_check": "source_differs",
+      "check_note": "La fiche séparait Abidjan et Yopougon et généralisait le calcul. Le reportage de décembre 2024 décrit Koumassi et Yopougon ; le calcul sur 30 jours est celui d'une seule organisatrice."
+    },
+    {
+      "id": "CI-PAY-003.F3",
+      "statement": "Aucune donnée représentative récente sur la part du cash dans les transactions n'a été trouvée.",
+      "evidence_type": "unknown",
+      "attribution": "Constat de l'étude",
+      "period": null,
+      "source_ids": [],
+      "evidence": {
+        "study_id": "STU-CI-01",
+        "quote": "Aucune donnée représentative récente sur la part du cash dans les transactions n'a été trouvée (inconnu)."
+      },
+      "source_check": "not_checked"
+    }
+  ],
+  "divergences": [],
+  "confidence": "low",
+  "limitations": [
+    "Enquêtes locales et qualitatives : aucun taux national de participation aux tontines.",
+    "La part du cash dans les transactions est inconnue."
+  ],
+  "last_reviewed": "2026-12-28"
+}

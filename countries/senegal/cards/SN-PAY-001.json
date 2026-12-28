@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "id": "SN-PAY-001",
+  "country": "SN",
+  "domain": "PAY",
+  "title": "Comptes, mobile money et bancarisation",
+  "description": "Accès aux comptes et place des opérateurs.",
+  "geographic_scope": "National",
+  "population_scope": "Adultes de 15 ans et plus",
+  "facts": [
+    {
+      "id": "SN-PAY-001.F1",
+      "statement": "76,5 % des adultes possèdent un compte, contre 56,0 % en 2021.",
+      "evidence_type": "study_result",
+      "attribution": "Banque mondiale, Global Findex 2025",
+      "period": "2024",
+      "source_ids": [
+        "SRC-SN-046",
+        "SRC-BJ-802"
+      ],
+      "evidence": {
+        "study_id": "STU-SN-01",
+        "quote": "| Possède un compte | 76,5 % (56,0 % en 2021) | Global Findex 2025, enquête 2024"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "SN-PAY-001.F2",
+      "statement": "66,9 % des adultes ont un compte mobile money, contre 6 % en 2014.",
+      "evidence_type": "study_result",
+      "attribution": "Banque mondiale, Global Findex 2025",
+      "period": "2024",
+      "source_ids": [
+        "SRC-SN-007",
+        "SRC-SN-046",
+        "SRC-BJ-802",
+        "SRC-SN-805"
+      ],
+      "evidence": {
+        "study_id": "STU-SN-01",
+        "quote": "| Compte mobile money | 66,9 % (6 % en 2014) | Findex 2025"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "SN-PAY-001.F3",
+      "statement": "48,1 % des adultes ont un compte en institution financière.",
+      "evidence_type": "study_result",
+      "attribution": "Banque mondiale, Global Findex 2025",
+      "period": "2024",
+      "source_ids": [
+        "SRC-SN-046",
+        "SRC-BJ-802"
+      ],
+      "evidence": {
+        "study_id": "STU-SN-01",
+        "quote": "| Compte en institution financière | 48,1 % | Findex 2025"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "SN-PAY-001.F4",
+      "statement": "La bancarisation stricte est de 22,5 % en 2022.",
+      "evidence_type": "official_statistic",
+      "attribution": "BCEAO, citation indirecte",
+      "period": "2022",
+      "source_ids": [
+        "SRC-SN-048"
+      ],
+      "evidence": {
+        "study_id": "STU-SN-01",
+        "quote": "| Bancarisation stricte | 22,5 % en 2022 (19 % en 2018) | BCEAO, cité par Kanteye et al. 2025"
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "SN-PAY-001.F5",
+      "statement": "Fin 2025, Wave détient environ 459 milliards FCFA d'encours sur 571 milliards, à peu près 80 %.",
+      "evidence_type": "official_statistic",
+      "attribution": "Commission bancaire UMOA, relayée par Senego",
+      "period": "Fin 2025",
+      "source_ids": [
+        "SRC-SN-801"
+      ],
+      "evidence": {
+        "study_id": "STU-SN-01",
+        "quote": "Environ 459,9 milliards FCFA d'encours sur 571 milliards fin 2025, soit à peu près 80 % (Commission bancaire UMOA via Senego, août 2026)"
+      },
+      "source_check": "figures_found",
+      "check_note": "La source donne 459 milliards, sans décimale (l'étude écrivait 459,9)."
+    }
+  ],
+  "divergences": [
+    {
+      "topic": "Part de la population bancarisée",
+      "facts": [
+        "SN-PAY-001.F3",
+        "SN-PAY-001.F4"
+      ],
+      "explanation": "48,1 % (Findex, personnes, 2024) contre 22,5 % (BCEAO, strict, 2022)."
+    }
+  ],
+  "confidence": "medium",
+  "limitations": [
+    "La bancarisation stricte de la BCEAO et le compte en institution financière du Findex ne se comparent pas.",
+    "La part de l'encours de Wave n'est ni une part d'utilisateurs ni une part de transactions."
+  ],
+  "last_reviewed": "2026-12-28"
+}

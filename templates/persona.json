@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "id": "PER-XX-000",
+  "country": "XX",
+  "synthetic": true,
+  "disclaimer": "Profil fictif construit à partir de fiches documentées. Il ne décrit aucune personne réelle et ne représente pas statistiquement une population.",
+  "label": "Rôle, sans nom de personne",
+  "socioeconomic_context": [
+    { "text": "Trait appuyé par une affirmation", "basis": "documented", "fact_ids": ["XX-DOM-000.F1"] }
+  ],
+  "occupation": [
+    { "text": "Détail inventé pour l'exercice", "basis": "design_choice", "fact_ids": [] }
+  ],
+  "geography": [],
+  "motivations": [],
+  "constraints": [],
+  "digital_usage": [],
+  "habits": [],
+  "trust_factors": [],
+  "adoption_barriers": [],
+  "card_ids": ["XX-DOM-000"]
+}

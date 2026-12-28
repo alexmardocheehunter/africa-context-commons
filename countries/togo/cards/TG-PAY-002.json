@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "id": "TG-PAY-002",
+  "country": "TG",
+  "domain": "PAY",
+  "title": "Novissi : des transferts publics par mobile money",
+  "description": "Programmes de transferts numériques de l'État.",
+  "geographic_scope": "National, avec un ciblage géographique pour la seconde phase",
+  "population_scope": "Bénéficiaires des programmes",
+  "facts": [
+    {
+      "id": "TG-PAY-002.F1",
+      "statement": "En août 2021, le programme compte 920 000 bénéficiaires, soit 25 % de la population adulte, dont 63 % de femmes.",
+      "evidence_type": "study_result",
+      "attribution": "Banque mondiale, rapport PAD5374",
+      "period": "Août 2021",
+      "source_ids": [
+        "SRC-TG-805"
+      ],
+      "evidence": {
+        "study_id": "STU-TG-01",
+        "quote": "Novissi a apporté un soutien de revenu à 25 % de la population adulte, dont 63 % de femmes, soit 920 000 bénéficiaires en août 2021"
+      },
+      "source_check": "figures_found",
+      "check_note": "Lu dans une copie du rapport hébergée par un site tiers."
+    },
+    {
+      "id": "TG-PAY-002.F2",
+      "statement": "La seconde phase, lancée le 18 décembre 2025, vise environ 700 000 bénéficiaires avec 25 000 FCFA versés via Yas et Moov.",
+      "evidence_type": "documented_observation",
+      "attribution": "Presse et communication publique",
+      "period": "Depuis le 18 décembre 2025",
+      "source_ids": [
+        "SRC-TG-046",
+        "SRC-TG-047",
+        "SRC-TG-048"
+      ],
+      "evidence": {
+        "study_id": "STU-TG-01",
+        "quote": "Environ 700 000 bénéficiaires visés ; 25 000 FCFA versés via Yas et Moov"
+      },
+      "source_check": "figures_found",
+      "check_note": "La presse parle tantôt de 700 000 personnes, tantôt de 700 000 ménages."
+    }
+  ],
+  "divergences": [],
+  "confidence": "low",
+  "limitations": [
+    "Les sources officielles parlent tantôt de personnes, tantôt de ménages.",
+    "Le budget annoncé de la seconde phase ne correspond pas aux montants unitaires."
+  ],
+  "last_reviewed": "2026-12-28"
+}

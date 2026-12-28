@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "id": "CD-PAY-003",
+  "country": "CD",
+  "domain": "PAY",
+  "title": "Dans l'Est, retirer du cash coûte cher",
+  "description": "Commissions informelles après la fermeture des banques.",
+  "geographic_scope": "Goma et Bukavu",
+  "population_scope": "Usagers du mobile money",
+  "facts": [
+    {
+      "id": "CD-PAY-003.F1",
+      "statement": "À Goma, les commissions informelles ont atteint 10 % début 2025, puis 3,5 % en novembre 2025.",
+      "evidence_type": "documented_observation",
+      "attribution": "RFI, 7sur7 et presse locale",
+      "period": "2025",
+      "source_ids": [
+        "SRC-CD-017",
+        "SRC-CD-018",
+        "SRC-CD-049"
+      ],
+      "evidence": {
+        "study_id": "STU-CD-01",
+        "quote": "À Goma, les commissions informelles des agents ont atteint 10 % début 2025 (contre environ 1 % « normalement »), jusqu'à 8 % en avril 2025 (RFI), puis 3,5 % en novembre 2025 (7sur7)."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CD-PAY-003.F2",
+      "statement": "À Bukavu, elles vont jusqu'à 10 % en avril 2025 et un billet de 100 USD abîmé peut être refusé.",
+      "evidence_type": "documented_observation",
+      "attribution": "Presse locale",
+      "period": "Avril 2025",
+      "source_ids": [
+        "SRC-CD-015",
+        "SRC-CD-050"
+      ],
+      "evidence": {
+        "study_id": "STU-CD-01",
+        "quote": "À Bukavu, les commissions vont jusqu'à 10 % en avril 2025. Un billet de 100 USD taché ou légèrement déchiré peut être refusé."
+      },
+      "source_check": "figures_found"
+    },
+    {
+      "id": "CD-PAY-003.F3",
+      "statement": "Un boutiquier de Bukavu dit préférer les espèces, car les agents manquent de liquidités.",
+      "evidence_type": "individual_testimony",
+      "attribution": "Commerçant cité par Libre Grands Lacs",
+      "period": "2025",
+      "source_ids": [
+        "SRC-CD-051"
+      ],
+      "evidence": {
+        "study_id": "STU-CD-01",
+        "quote": "Un boutiquier de Bukavu explique préférer le cash, car les agents manquent de liquidités."
+      },
+      "source_check": "not_checked"
+    }
+  ],
+  "divergences": [],
+  "confidence": "medium",
+  "limitations": [
+    "Situation de crise, à ne pas étendre au reste du pays.",
+    "Relevés de presse ponctuels, dans une situation qui évolue."
+  ],
+  "last_reviewed": "2026-12-28"
+}
